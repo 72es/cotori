@@ -1,17 +1,17 @@
 {
  "edition": {
-  "id": "2026-11-28",
-  "no": 31,
-  "date": "2026-11-28",
-  "label": "11月28日 週六"
+  "id": "2026-12-01",
+  "no": 32,
+  "date": "2026-12-01",
+  "label": "12月1日 週二"
  },
  "intro": "第 {n} 期 cotori，傳送咖啡新知。按星星與留言回饋，讓 cotori 新知搜羅更準確；留言提問的，下一期就回答。",
  "keys": [
-  "墨西哥恰帕斯咖啡農抗議雀巢每公斤 43 披索的收購價，總統薛恩鮑姆要求重談、農業部居中協調。",
-  "美國提議對 14 個經濟體加徵 301 關稅，越南、印尼、台灣在列；名單裡沒有巴西，PDG 週報寫錯了。",
-  "外食漲價續燒：壽司郎 21 品項平均漲 19.7%；墨西哥動保團體檢舉星巴克、Tim Hortons 植物奶加價。",
-  "有趣：越南咖啡產業的起飛跟東德 1977 年的「代用咖啡」危機有關；瑞典 Löfbergs 用杯色解決「加一點奶」。",
-  "ARTs：金點設計獎揭曉台灣拿 16 件、台北當代館整修前最後兩檔、高第特展 12/23 科教館、Rachel Whiteread 打洞獎座。"
+  "印度 2026/27 咖啡估減 6.8%，阿拉比卡少近兩成；毒死蜱殘留讓約 75 批貨被歐洲退。",
+  "巴西農藝師實地看園：冬天不乾、Phoma 病害讓 2027 年阿拉比卡著果率偏低，部分園區估低 2–3 成。",
+  "台灣媒體在傳的「低因咖啡也改善情緒」研究：6 月發表、62 人、由咖啡產業組織 ISIC 贊助，別說成療效。",
+  "餐飲：Eater 問 8 家得獎餐廳怎麼貼標籤；紐約 Park at Kims 專賣韓國烘豆商。",
+  "ARTs：倫敦自然史博物館指標系統、11 月新字體、高雄金馬賓館《在世界之間》、維梅爾兩幅畫遭質疑。"
  ],
  "weekly": null,
  "sections": [
@@ -41,6 +41,665 @@
   }
  ],
  "items": [
+  {
+   "id": "india-usda-2026-27-arabica-down-chlorpyrifos",
+   "sec": "industry",
+   "title": "印度咖啡 2026/27 估減 6.8%：阿拉比卡少近兩成，農藥殘留讓約 75 批貨被歐洲退",
+   "orig": "Coffee Production in India Down Nearly 7% as Arabica Declines",
+   "date": "2026/11/30",
+   "media": "Daily Coffee News（引述 USDA 外國農業局新德里辦公室報告）",
+   "author": "Daily Coffee News Staff",
+   "tier": "T2",
+   "read": 4,
+   "summary": [
+    "美國農業部外國農業局（USDA FAS）新德里辦公室的半年報估計，印度 2026/27 產季咖啡產量 617 萬袋（每袋 60 公斤），比上一季的 662 萬袋少 6.8%。原因主要是天氣：6、7 月雨量不足，打亂了咖啡櫻桃的發育。",
+    {
+     "table": {
+      "cap": "印度 2026/27 預估（萬袋，60 公斤裝）",
+      "cols": [
+       "項目",
+       "數字"
+      ],
+      "rows": [
+       [
+        "總產量",
+        "617（上一季 662，減 6.8%）"
+       ],
+       [
+        "阿拉比卡",
+        "142（5 月估 156，年減近 2 成）"
+       ],
+       [
+        "羅布斯塔",
+        "475（5 月估 458，仍比上一季少 2%）"
+       ],
+       [
+        "出口",
+        "639（年減 9%）"
+       ],
+       [
+        "進口",
+        "167（5 月估 139，上修 2 成）"
+       ],
+       [
+        "國內消費",
+        "130（年增 4%）"
+       ],
+       [
+        "期末庫存",
+        "38.9（5 月估 21.6）"
+       ]
+      ]
+     }
+    },
+    "報告預期阿拉比卡會出現「豆子較小、瑕疵較多、日曬（非水洗）比例較高」。印度阿拉比卡平常約 75% 是水洗。",
+    "另一個問題是農藥：印度用毒死蜱（chlorpyrifos）對付咖啡白莖天牛，但歐盟禁止這種農藥用在農業，殘留上限是每公斤 0.01 毫克。貿易商說過去一年約有 75 批、共 1,500 公噸貨櫃被退，主要在義大利和瑞士，歐洲買家已大幅減少採購印度阿拉比卡，特別是水洗批次。",
+    "相對地，印度水洗羅布斯塔（例如 Robusta Parchment AB）被報告形容為國際公認的精品等級，義大利濃縮配方商願意付溢價。印度也進口印尼、肯亞、越南、烏干達較便宜的生豆，做成即溶咖啡再出口，即溶出口估 263 萬袋。國內精品市場在長，莊園品牌豆的價格已經接近出口水準。"
+   ],
+   "why": "兩個重點跟我們有關。第一，「印度阿拉比卡」今年品質可能不穩、量也少，配方裡用到的話要多杯測新產季樣品。第二，毒死蜱事件說明農藥殘留標準會直接決定一個產地能賣去哪裡：歐盟擋下的貨，可能流向規範較寬的市場。跟客人聊精品羅布斯塔時，印度水洗羅布斯塔是一個常被義大利烘豆商點名的好例子。",
+   "detail": [
+    "阿拉比卡｜年減近 20%，日曬比例可能上升",
+    "退貨｜約 75 批、1,500 公噸，多在義大利、瑞士",
+    "歐盟殘留上限｜毒死蜱 0.01 mg/kg",
+    "羅布斯塔｜上修到 475 萬袋，水洗批次有溢價"
+   ],
+   "watch": "歐洲買家會不會轉向其他亞洲阿拉比卡；印度是否調整白莖天牛防治方式。",
+   "note": "報告是 USDA 駐外人員的估計，不是印度官方咖啡局的數字；兩者常有落差。",
+   "link": "https://dailycoffeenews.com/2026/11/30/coffee-production-in-india-down-nearly-7-as-arabica-declines/",
+   "pub": "2026-12-01"
+  },
+  {
+   "id": "brazil-2027-crop-phoma-warning-ferraresso",
+   "sec": "industry",
+   "title": "巴西農藝師實地看園：2027 年阿拉比卡已帶傷，每節果數只剩 3–4 顆、部分園區估低 2–3 成",
+   "orig": "2027 Warning Signs From Field Observations in Brazil",
+   "date": "2026/11/30",
+   "media": "Daily Coffee News（專欄）",
+   "author": "Jonas Ferraresso",
+   "tier": "T3",
+   "read": 6,
+   "summary": [
+    "巴西農藝師 Jonas Ferraresso 在 Daily Coffee News 專欄分享他走訪巴西主要阿拉比卡產區的觀察：2027 年的收成，跟 5 月中市場的樂觀預估差很多，因為 2026 年整年的氣候不穩已經在樹上留下傷。",
+    {
+     "list": [
+      "採收期大雨：2026 年 5 月以前果實狀況好，但採收一開始就下大雨，熟果大量掉落；地面濕透，人工和機械撿落果都很困難，拖慢進度，也加速真菌和細菌發酵，杯品下滑。",
+      "冬天沒有變乾：巴西產區原本冬季乾燥，讓樹休眠、壓低病害。今年沒有，Phoma 莖枯病、葉鏽病、褐眼斑病、細菌性葉枯病一路延續，造成中度到嚴重落葉；連續降雨也打亂預防噴藥。",
+      "開花像中美洲：沒有明確乾季來同步花芽，很多農場 8 月以來每 10–15 天就開一次花。2027 年果實成熟期會非常不一致，採收難度高，也讓咖啡果小蠹整年都有食物，可多繁殖幾代。",
+      "著果率低：Phoma 侵害花苞和幼果，造成乾縮、早落。他看到很多側枝每節只有 3–4 顆可用果實，健康產季通常是 7–12 顆。重度修剪後原本有每公頃 70–90 袋潛力的區塊，已經比預期低 20–30%。"
+     ]
+    },
+    "他也提醒，部分地區還在開花，11 月底的雨仍可能影響著果；但以目前樹勢、落葉、病害和幼果流產的情況，2027 年產量很可能明顯低於市場原先的樂觀預期。"
+   ],
+   "why": "這是第一線農藝師的田間觀察，不是官方估產，但方向跟近期「巴西大雨傷品質」的報導一致。對我們的意義是：2027 年巴西阿拉比卡的價格和品質可能都不好預測，巴西豆做配方底的話，明年要預留換豆或調配方的彈性。也可以跟同事分享一個生豆知識：成熟期越不一致，採收越難挑熟果，杯中越容易出現青澀或過熟的味道。",
+   "detail": [
+    "正常產季｜每節 7–12 顆果",
+    "今年觀察｜每節 3–4 顆可用果",
+    "重剪區塊｜比潛力低 20–30%",
+    "主要病害｜Phoma、葉鏽病、褐眼斑、細菌性葉枯"
+   ],
+   "watch": "Conab 和 USDA 下一輪 2027 年巴西估產；11 月底到 12 月的降雨對著果的影響。",
+   "note": "作者是個人田間觀察，沒有提供抽樣範圍和統計方法；Daily Coffee News 註明專欄觀點屬於作者本人。",
+   "link": "https://dailycoffeenews.com/2026/11/30/2027-warning-signs-from-field-observations-in-brazil/",
+   "pub": "2026-12-01"
+  },
+  {
+   "id": "nigeria-coffee-sector-afp-2026",
+   "sec": "industry",
+   "title": "奈及利亞想重新種咖啡：2024 年只產 1,808 公噸，創業者把本地豆當「新興產區」賣",
+   "orig": "Massive Nigeria’s Tiny Coffee Sector Wants a Shot",
+   "date": "2026/11/30",
+   "media": "Fresh Cup（引述 AFP）",
+   "author": "",
+   "tier": "T3",
+   "read": 3,
+   "summary": "奈及利亞從 19 世紀就種咖啡，但產量很小，國內喝的多半靠進口。Fresh Cup 週報引述法新社報導：2024 年奈及利亞咖啡產量只有 1,808 公噸，鄰國喀麥隆將近 3 萬公噸，衣索比亞同年超過 50 萬公噸。過去政府重心在石油，對咖啡支持有限；農業部長 Abubakar Kyari 今年 5 月宣布投資咖啡生產，稱它是「很有力的經濟作物」。創業者 Richard Ali 的 Tigray Coffee 一開始進口盧安達咖啡，後來改做本地豆，稱之為「frontier origin」（新興產區）。當地人傳統上喝茶或即溶咖啡，但精品咖啡在長，創業者 Nnenna Samuila 說正因為咖啡文化「幾乎不存在」，「我們可以照自己想要的方式打造」。",
+   "why": "非洲除了衣索比亞、肯亞、烏干達，還有很多國家想進精品市場。之後在生豆商清單看到奈及利亞或其他「新興產區」，可以知道它們的量非常小、穩定度還在建立，適合當話題豆少量試，而不是配方主力。",
+   "detail": [
+    "2024 產量｜奈及利亞 1,808 公噸",
+    "對照｜喀麥隆近 3 萬、衣索比亞逾 50 萬公噸",
+    "政策｜2026/5 農業部宣布投資咖啡"
+   ],
+   "note": "本則依 Fresh Cup 對法新社報導的摘要撰寫，法新社原文這次沒有讀到。",
+   "link": "https://freshcup.com/news-club-week-of-november-30/",
+   "pub": "2026-12-01"
+  },
+  {
+   "id": "coffee-muscle-scoping-review-ictan-2026",
+   "sec": "science",
+   "title": "咖啡能保住肌肉嗎？西班牙 54 篇研究回顧：機制上說得通，但人體證據還不夠",
+   "orig": "Can Coffee Help Preserve Muscle? New Review Finds Clues, Not Proof",
+   "date": "2026/11/30",
+   "media": "Daily Coffee News（引述 Food & Function 期刊）",
+   "author": "Daily Coffee News Staff",
+   "tier": "T2",
+   "read": 4,
+   "summary": [
+    "西班牙國家研究委員會食品科學、技術與營養研究所（ICTAN）的團隊，8 月在《Food & Function》期刊發表一篇範圍回顧（scoping review），整理咖啡和骨骼肌的研究。從 21,108 筆紀錄篩到 54 篇：人體研究 13 篇、動物 19 篇、細胞實驗 21 篇、三者都有的 1 篇。",
+    "最清楚的發現不是「咖啡能長肌肉」，而是咖啡和它的部分成分會影響跟肌肉代謝有關的生理路徑，例如胰島素訊號、粒線體功能、氧化壓力、發炎、血糖和脂質代謝。但這些多半是機制和臨床前研究，不能證明一般喝咖啡就能增加肌肉量、肌力或行動能力。",
+    "作者寫道，觀察性研究顯示喝咖啡可能跟較低的肌少症、衰弱有關，但「無法確立因果」；也缺少用標準化肌肉測量和咖啡成分的人體介入試驗。DCN 補充，2024 年一篇中國團隊用數千名美國成人資料的研究，發現適量咖啡和骨骼肌量有關；荷蘭的研究則發現每天喝超過 4 杯的長者，衰弱機率比喝 0–2 杯的明顯較低。作者聲明沒有利益衝突。"
+   ],
+   "why": "常有客人（尤其長輩或健身族）問「咖啡對肌肉好不好」。比較準確的回答是：有研究看到關聯和可能的機制，但還沒有證據說喝咖啡能增肌或預防肌少症。不要把它講成保健功效。",
+   "detail": [
+    "研究類型｜範圍回顧，不是新實驗",
+    "納入｜54 篇（人體 13、動物 19、細胞 21、混合 1）",
+    "結論｜機制可能，人體證據不足",
+    "作者單位｜西班牙 ICTAN（CSIC）"
+   ],
+   "link": "https://dailycoffeenews.com/2026/11/30/can-coffee-help-preserve-muscle-new-review-finds-clues-not-proof/",
+   "pub": "2026-12-01"
+  },
+  {
+   "id": "ucc-coffee-gut-brain-decaf-recirculating",
+   "sec": "science",
+   "title": "台灣媒體這週又在傳：戒咖啡兩週腸道代謝物就變了，低因咖啡也能改善情緒？研究由咖啡產業組織贊助",
+   "orig": "New research reveals mechanisms behind coffee’s positive effects on the gut-brain axis",
+   "date": "2026/11/30",
+   "media": "愛爾蘭科克大學新聞稿；TVBS 健康 2.0（引述王培寧醫師）",
+   "author": "",
+   "tier": "T1",
+   "read": 5,
+   "summary": [
+    "這幾天TVBS 等多家台灣媒體報導「咖啡改善憂鬱、低因咖啡記憶力更好」，來源是愛爾蘭科克大學（UCC）APC Microbiome Ireland 的研究，發表在《Nature Communications》，Daily Coffee News 在 2026 年 6 月就報導過，不是本週的新研究。",
+    {
+     "table": {
+      "cap": "研究設計",
+      "cols": [
+       "階段",
+       "內容"
+      ],
+      "rows": [
+       [
+        "基線",
+        "31 位每天喝 3–5 杯的咖啡族、31 位不喝咖啡的人；心理測驗、飲食紀錄、糞便和尿液樣本"
+       ],
+       [
+        "戒斷",
+        "咖啡族停喝 14 天（含其他咖啡因來源）"
+       ],
+       [
+        "復飲",
+        "咖啡族盲測分兩組，每天 4 杯即溶咖啡、21 天：含咖啡因 16 人、低因 15 人"
+       ]
+      ]
+     }
+    },
+    "結果：戒斷期間，咖啡族腸道代謝物明顯改變；恢復喝咖啡後，兩組的壓力感、憂鬱和衝動分數都下降，代表這部分可能跟咖啡因無關。只有含咖啡因組焦慮改善、警覺和專注提升；低因組則在學習記憶、身體活動量和睡眠上改善較明顯（依 TVBS 引述）。咖啡族腸道裡 Eggerthella、Cryptobacterium curtum 等菌較多。",
+    "要注意：UCC 新聞稿寫明，這項研究由咖啡科學資訊研究所（ISIC）贊助，ISIC 是歐洲咖啡業者組成的機構；樣本只有 62 人，用的是即溶咖啡，受試者以白人為主。"
+   ],
+   "why": "這兩週有讀者想多看「咖啡、腸道、大腦」這類研究，這篇就是台灣媒體正在傳的那一篇。跟客人聊時可以說：研究顯示低因咖啡也可能有情緒上的好處，對不能多喝咖啡因的人是好消息；但它是小型研究、業界贊助，還不能當成「喝咖啡治憂鬱」的證據。",
+   "detail": [
+    "期刊｜Nature Communications",
+    "樣本｜62 人，復飲 31 人",
+    "贊助｜ISIC（咖啡產業組織）",
+    "咖啡｜每天 4 杯即溶，含咖啡因或低因"
+   ],
+   "note": "「低因組記憶、睡眠改善較多」這一段依 TVBS 對醫師的引述；UCC 新聞稿這次只讀到前半段，沒有讀到這部分原文。",
+   "link": "https://www.ucc.ie/en/research/news/2026/new-research-reveals-mechanisms-behind-coffees-positive-effects-on-the-gut-brain-axis.html",
+   "extra_links": [
+    {
+     "t": "TVBS 健康 2.0：台灣報導",
+     "u": "https://health.tvbs.com.tw/regimen/362915"
+    },
+    {
+     "t": "Daily Coffee News 6/30 報導",
+     "u": "https://dailycoffeenews.com/2026/06/30/study-explores-coffees-gut-brain-effects-in-humans/"
+    }
+   ],
+   "pub": "2026-12-01"
+  },
+  {
+   "id": "eater-restaurant-tape-labels-2026",
+   "sec": "food",
+   "title": "餐廳靠紙膠帶運作：Eater 問 8 家得獎餐廳怎麼貼標籤，有人一個月用掉約 300 公尺",
+   "orig": "The Restaurant Industry Runs on Painter’s Tape",
+   "date": "2026/11/30",
+   "media": "Eater（Pre Shift 電子報）",
+   "author": "",
+   "tier": "T2",
+   "read": 4,
+   "summary": [
+    "用麥克筆在紙膠帶上寫字、貼在保鮮盒上，是每間廚房都在做、卻很少被討論的事。Eater 問了今年 Eater Awards 得獎的 8 個餐廳團隊，他們怎麼貼標籤。",
+    {
+     "table": {
+      "cap": "各家做法",
+      "cols": [
+       "餐廳",
+       "做法"
+      ],
+      "rows": [
+       [
+        "Akoya Omakase（堪薩斯市）",
+        "每月約 330 碼膠帶，一次訂 48 捲；選亮面藍膠帶，碰水不容易暈"
+       ],
+       [
+        "Parachute Bakery（舊金山）",
+        "綠膠帶用尺和切割墊裁成 1 吋正方；只用細字麥克筆；品名在上、日期左下、製作人縮寫右下；另貼「UF」（先用）標籤"
+       ],
+       [
+        "Rye Bunny（華盛頓特區）",
+        "藍色：一般食材；紅色：較脆弱、需小心的備料；粉紅色：外場用"
+       ],
+       [
+        "Emelina（西棕櫚灘）",
+        "一律用剪刀或刀子裁，貼在方盒左下角；換盒或分裝時保留原始日期"
+       ],
+       [
+        "Rosy、Cordelia（克里夫蘭）",
+        "邊緣要切齊，不要撕得亂七八糟"
+       ],
+       [
+        "Creepies（芝加哥）",
+        "奶油色膠帶配黑色麥克筆最好讀；冷藏庫幾乎每天盤點，連沒動過的原料也貼標"
+       ]
+      ]
+     }
+    },
+    "Parachute Bakery 的甜點主廚兼共同老闆 Nasir Armar 說，這是他早年在精緻餐飲學到的習慣：每個可頌、每一層、每種內餡都要求同樣標準，標籤也是。Eater 今年的頒獎視覺，也用這些手寫標籤當主題。"
+   ],
+   "why": "吧台的糖漿、冷萃、奶、甜點備料也一樣靠標籤。統一「位置、格式、顏色」能減少交接時的誤會：誰做的、哪天做的、該先用哪個。我們可以參考 Parachute 的「品名／日期／縮寫」固定位置，加上「先用」標記。",
+   "action": "本週把吧台冰箱的標籤統一成：品名在上、製作日期左下、製作人縮寫右下，快到期的另貼「先用」。",
+   "detail": [
+    "Akoya Omakase｜每月約 330 碼",
+    "分色｜藍＝日常、紅＝易壞、粉紅＝外場",
+    "Emelina｜分裝時保留原始日期",
+    "Parachute｜1 吋正方、UF 先用標籤"
+   ],
+   "link": "https://www.eater.com/pre-shift/1003063/restaurant-tape-organization-pre-shift-eater-awards",
+   "pub": "2026-12-01"
+  },
+  {
+   "id": "park-at-kims-korean-roasters-nyc",
+   "sec": "food",
+   "title": "紐約 Park at Kims 專賣韓國烘豆商：輪替首爾、釜山 8 家以上，矮桌子讓客人放下筆電聊天",
+   "orig": "Korean Roasters Drive the Coffee Program at Park at Kims in Manhattan",
+   "date": "2026/11/30",
+   "media": "Daily Coffee News",
+   "author": "Daria Toptygina",
+   "tier": "T2",
+   "read": 4,
+   "summary": [
+    "曼哈頓下城、Nolita 和中國城交界處的多烘焙商咖啡館 Park at Kims（店家寫成 PARK at KIMS），2025 年底由一群老朋友開設：營運總監 Sejun Park、合夥人 Sujan Ghale，以及擔任創意總監和咖啡總監的 Andrew、Daniel Kim 兄弟。店名取自創辦人姓氏，也是「停在 Kim 家」的邀請。",
+    {
+     "table": {
+      "cap": "咖啡與設備",
+      "cols": [
+       "項目",
+       "內容"
+      ],
+      "rows": [
+       [
+        "濃縮主力",
+        "洛杉磯 Loquat Coffee"
+       ],
+       [
+        "輪替手沖",
+        "首爾 Clarimento、Fritz Coffee Company、Pastel Coffee Works、Travertine、Mudfoot、Cappy；釜山 Momos Coffee；也輪過巴黎 Klover、日本 ULT"
+       ],
+       [
+        "設備",
+        "Victoria Arduino Mythos 磨豆機、La Marzocco Linea、EK43；手沖以 V60 為主"
+       ],
+       [
+        "招牌三明治",
+        "Doenjang Jambon Beurre：自製大醬、生火腿、醃蘿蔔、橄欖油夾法棍"
+       ]
+      ]
+     }
+    },
+    "店幾乎是團隊和朋友自己蓋的，淺色木頭配水泥，放黑膠唱片。Andrew Kim 說，他們刻意做了比較矮的桌子，讓客人把筆電放旁邊、彼此聊天；架上連橄欖油、泰式咖哩都來自朋友和在地社群。他說韓國的環境變化快，品牌必須持續創新、跟上潮流、品質頂尖才能生存，所以他們認為韓國烘豆商是世界最好的一群。目前沒有開第二家店的打算。"
+   ],
+   "why": "兩個可以借鏡的點：一是用「一個國家的烘焙文化」當選豆主題，讓客人有理由一直回來試新豆；二是用家具尺寸引導客人行為（矮桌＝聊天、不久坐辦公），比貼告示溫和。韓國烘豆商這幾年也常在台灣快閃，可以多注意。",
+   "detail": [
+    "開幕｜2025 年底",
+    "地址｜紐約 119 Elizabeth St.",
+    "特色飲品｜仿 Old Fashioned 的柳橙冷萃",
+    "展店｜暫無第二家計畫"
+   ],
+   "link": "https://dailycoffeenews.com/2026/11/30/korean-roasters-drive-the-coffee-program-at-park-at-kims-in-manhattan/",
+   "pub": "2026-12-01"
+  },
+  {
+   "id": "greece-specialty-coffee-beyond-athens",
+   "sec": "fun",
+   "title": "希臘的「咖啡之都」不在雅典：拉里薩咖啡館據報超過一千家，沃洛斯小店一次有 12 支豆",
+   "orig": "Three Cities, Five Cafés: Greek Specialty Coffee Beyond Athens",
+   "date": "2026/11/30",
+   "media": "Barista Magazine",
+   "author": "Vasileia Fanarioti",
+   "tier": "T2",
+   "read": 7,
+   "summary": [
+    "Barista Magazine 駐希臘特派 Vasileia Fanarioti 到塞薩洛尼基參加 All About Café Expo（她是 2024 年成立的國際女性咖啡聯盟希臘分會創辦人之一），回雅典時順路開了約 300 英里，走訪三個城市的精品咖啡館。她最大的感想是：精品咖啡在遠離首都的地方也已經扎根。",
+    {
+     "table": {
+      "cap": "她去的五家店",
+      "cols": [
+       "店",
+       "城市",
+       "看點"
+      ],
+      "rows": [
+       [
+        "Sòrtie",
+        "塞薩洛尼基",
+        "在古蹟圓形大廳（Rotonda）對面；2026 European Coffee Trip Awards 希臘最佳精品咖啡館；霧面綠牆"
+       ],
+       [
+        "Hue",
+        "塞薩洛尼基",
+        "烘豆和咖啡館同一空間；菜單用投影幕降下來投影；當晚由 2023 世界咖啡沖煮大賽亞軍 Savina Giachgia 帶巴拿馬豆杯測"
+       ],
+       [
+        "Wisedog",
+        "拉里薩",
+        "自稱模組化設計空間，咖啡館之外還有共同工作、展覽和工作坊"
+       ],
+       [
+        "30B Espresso Slow Bar",
+        "沃洛斯",
+        "北歐風加不鏽鋼，但保留 1950 年代以來希臘公寓常見的水磨石地板；用 Kalita 沖哥倫比亞 Nestor Lasso 的日曬 Aji Bourbon"
+       ],
+       [
+        "Antheia",
+        "沃洛斯",
+        "在公園裡；每月換菜單，國外客座烘豆商加一家希臘烘豆商，當天有 12 支豆"
+       ]
+      ]
+     }
+    },
+    "拉里薩位在希臘中部平原，常被稱為希臘的咖啡之都，當地媒體說咖啡館遠超過一千家。她一天裡喝到兩支不同烘豆商烘的 Nestor Lasso，說明這位哥倫比亞生產者的豆子流通得有多廣。"
+   ],
+   "why": "幾個小設計可以帶回店裡想：保留老建築原本的地板當記憶點、用投影或可替換的菜單讓品項常換、每月固定換客座烘豆商。另外，Nestor Lasso 這個名字在各國菜單上越來越常見，客人問起時可以知道他是哥倫比亞以實驗處理法出名的生產者之一。",
+   "detail": [
+    "路線｜塞薩洛尼基→拉里薩→沃洛斯，約 300 英里",
+    "拉里薩｜當地媒體說咖啡館逾千家",
+    "Antheia｜當天 12 支豆可選"
+   ],
+   "link": "https://www.baristamagazine.com/three-cities-five-cafes-greek-specialty-coffee-beyond-athens/",
+   "pub": "2026-12-01"
+  },
+  {
+   "id": "nhm-london-wayfinding-dnco-2026",
+   "sec": "design",
+   "title": "倫敦自然史博物館新指標系統：DNCO 用五個色區和簡化平面圖，借舊展示櫃的黃銅框配一級古蹟",
+   "orig": "Why the Natural History Museum’s new wayfinding is signage for the ages",
+   "date": "2026/11/30",
+   "media": "Creative Boom",
+   "author": "",
+   "tier": "T2",
+   "read": 4,
+   "summary": [
+    "倫敦自然史博物館去年參觀人次創紀錄的 710 萬，是英國最多人去的景點。從 1881 年 Alfred Waterhouse 設計開館以來，館舍不斷擴建，變成展廳、走廊、增建交錯的迷宮。設計工作室 DNCO 接下新指標系統，條件是不能削弱建築性格，也不能把「探索」變成規定好的路線。",
+    {
+     "list": [
+      "資訊減量：研究後發現，照實際建築畫的平面圖反而讓人看不懂，改用只留必要資訊的簡化平面圖，告訴參觀者「什麼時候需要知道什麼」。",
+      "分區：像倫敦地鐵一樣用鮮明色彩分成五個區。分區規劃由 Endpoint 做，DNCO 再用一致的地圖和標示系統串起來。",
+      "材質向館藏借：建築是一級登錄古蹟，吊掛指標、方向標和新的展廳識別牌都要配合。DNCO 參考館內歷史展示櫃的黃銅框和深色金屬，搭配 Waterhouse 原本的哥德復興式赤陶外觀。",
+      "可以長大：方向標和 Standard 8 合作，加了一塊可更新的面板宣傳特展，不會弄亂原本的指示；牌面用可拆換的蜂巢板，展覽更換時館內團隊自己就能換。"
+     ]
+    },
+    "DNCO 執行創意總監 Patrick Eley 說，替這座館做指標「有點像在組織一個蟻窩，只是螞蟻都是 7 歲、穿著反光背心，而且全都在找恐龍」。他說博物館不是機場：要幫人找到想看的，也要讓他們不錯過沿途其他值得看的東西。"
+   ],
+   "why": "做空間或品牌的人可以看三件事：指標的「資訊減量」比畫得精準更重要；新元素的材質直接向空間既有的物件借，比另創風格更協調；臨時資訊（特展、活動）另設可換區塊，不要蓋掉長期指示。店裡的動線牌、季節菜單架也是同樣道理。",
+   "detail": [
+    "參觀人次｜去年 710 萬",
+    "分區｜5 區，Endpoint 規劃",
+    "材質靈感｜館內歷史展示櫃的黃銅框",
+    "可替換｜特展面板＋蜂巢板牌面"
+   ],
+   "link": "https://www.creativeboom.com/news/why-the-natural-history-museums-new-wayfinding-is-signage-for-the-ages/",
+   "pub": "2026-12-01"
+  },
+  {
+   "id": "creative-boom-typefaces-nov-2026",
+   "sec": "design",
+   "title": "11 月新字體：車站點陣看板變字型、Hoefler 的手寫家族擴充、Vercel 推 Geist Serif，還有獨立字型索引站",
+   "orig": "The best new typefaces for November 2026",
+   "date": "2026/11/30",
+   "media": "Creative Boom",
+   "author": "",
+   "tier": "T2",
+   "read": 6,
+   "summary": [
+    "Creative Boom 每月整理新字體。這個月先報一則新聞：曼徹斯特動態品牌工作室 Love & Logic 的 Angela Roche，花了幾個月做出獨立字型索引網站 MegaMegaTypeType，把好的獨立字型廠集中在一起；Displaay、CoType、Blaze、OHNO、Pangram Pangram、Suitcase 已加入，Dalton Maag 也剛答應。",
+    {
+     "table": {
+      "cap": "本月介紹的字體（節錄）",
+      "cols": [
+       "字體",
+       "字型廠",
+       "特色"
+      ],
+      "rows": [
+       [
+        "Foundry Lineu",
+        "The Foundry Types",
+        "Stuart de Rozario、David Quay 設計；來自車站資訊看板、LED 和點陣字；7×6 格線，字重可疊加交錯，4 字重各有斜體"
+       ],
+       [
+        "Urca",
+        "Naipe Foundry（巴塞隆納）",
+        "以里約半島命名的高反差無襯線體，設定給美妝、時尚品牌"
+       ],
+       [
+        "Inkwell",
+        "Monotype",
+        "Jonathan Hoefler 2004 年為自己婚禮地圖做的手寫字家族；Jordan Bell 新增 Antique、Formal、Chancery、Ornaments 四款"
+       ],
+       [
+        "Yestagon",
+        "Typeland",
+        "原本是期刊 Contextual Alternate 的封面字；12 款、只有一個字重，最寬款剛好是一般寬的兩倍"
+       ],
+       [
+        "Dato",
+        "Gallery Type（柏林）",
+        "Daniel Perraudin 做了 14 年；取法早期文藝復興與荷蘭字體，分內文和標題兩種光學尺寸，超過 1,100 個字符"
+       ],
+       [
+        "Geist Serif",
+        "Vercel",
+        "開發平台 Vercel 推出的襯線體，致敬 Rolling Stone、Harper’s Bazaar 的雜誌標題；約 894 字符、5.2 萬組字距"
+       ]
+      ]
+     }
+    },
+    "編輯觀察：本月很多新字取材自生活裡的資訊介面（機場、車站看板），也是襯線體的大月份；科技品牌開始找回字體個性，不只回頭找老電腦廣告，Vercel 這次往時尚和雜誌編排借。"
+   ],
+   "why": "做品牌、網站和插畫排版的人，MegaMegaTypeType 是找獨立字型的新入口，比在各家網站逐一翻快。Inkwell 這類手寫家族適合手繪菜單、活動地圖的氛圍；Foundry Lineu 的點陣感適合做價目板或活動主視覺。商用前記得確認授權範圍。",
+   "detail": [
+    "新網站｜MegaMegaTypeType，獨立字型索引",
+    "Foundry Lineu｜7×6 格線點陣字",
+    "Dato｜14 年做成，1,100+ 字符",
+    "Geist Serif｜Vercel，約 894 字符"
+   ],
+   "note": "文中多款字體附廠商折扣碼，屬於推薦清單性質；這裡只摘錄設計特色。",
+   "link": "https://www.creativeboom.com/news/best-new-typefaces-november-2026/",
+   "pub": "2026-12-01"
+  },
+  {
+   "id": "alien-art-centre-everything-in-its-right-place",
+   "sec": "design",
+   "title": "高雄金馬賓館《在世界之間》：劉文瑄把水墨山水切成紙雕、莊昀用回收塑料勾織花田，展到 2027/10/31",
+   "orig": "Everything In Its Right Place",
+   "date": "2026/11/18",
+   "media": "Marie Claire 美麗佳人",
+   "author": "Haremi Huang",
+   "tier": "T3",
+   "read": 5,
+   "summary": [
+    "高雄金馬賓館當代美術館（ALIEN Art Centre）新展《在世界之間 Everything In Its Right Place》，由邵雅曼、連詠心策展，展出台灣藝術家劉文瑄（Mia Liu）和莊昀（Tania Tsong）。展覽分「相遇」「棲居」兩個篇章，兩人的作品穿插在展間和樓梯間，走動、轉身時會看到作品隨角度變化。",
+    {
+     "table": {
+      "cap": "必看作品",
+      "cols": [
+       "作品",
+       "藝術家",
+       "看點"
+      ],
+      "rows": [
+       [
+        "《對畫首爾：四山水》《山水》",
+        "劉文瑄",
+        "從首爾跳蚤市場遇到的四幅無名水墨習作出發，重畫山水構圖，再用切割、捲曲的紙把遠近變成立體"
+       ],
+       [
+        "《向好萊塢道別》",
+        "劉文瑄",
+        "取名自 Billy Joel 同名歌；窗邊三角榕枝葉加彩色紙片，隨自然光變化，呼應十八歲在洛杉磯看到的日落"
+       ],
+       [
+        "《藍白帆布 #2》",
+        "劉文瑄",
+        "熟悉的藍白條紋隨紙面起伏"
+       ],
+       [
+        "《花田錯落》",
+        "莊昀",
+        "2025 年台東都蘭駐地時募集的廢棄塑料，分類後勾織成花朵"
+       ],
+       [
+        "《交纏》系列",
+        "莊昀",
+        "延續向清華大學教職員和新竹市民募集近兩千件閒置衣物的計畫，把不同人的衣料裁切縫合"
+       ],
+       [
+        "《解構幸福－牆》",
+        "莊昀",
+        "呼應童年跟著母親在不同國家搬家的經驗，牆上的幾何塊體落到地面變成家具構件"
+       ]
+      ]
+     }
+    },
+    "金馬賓館建於 1967 年，原本是抽中「金馬獎」的國軍前往離島服役前的驛站，1998 年除役，2016 年由永添藝術接手整修成美術館，館內二樓有咖啡館。"
+   ],
+   "why": "對平面、插畫和空間工作者，這檔展很好看「平面怎麼變成空間」：紙的切割捲曲、條紋圖案的起伏、作品放在樓梯和窗邊怎麼跟光線互動。材料也都是日常的紙、塑膠袋、舊衣，對店裡做季節裝飾或櫥窗很有啟發。展期將近一年，去高雄可以排進行程，看完在館內咖啡館坐一下。",
+   "detail": [
+    "展期｜2026/11/14–2027/10/31",
+    "地點｜金馬賓館當代美術館二樓，高雄鼓山一路 111 號",
+    "交通｜近輕軌壽山公園站",
+    "策展｜邵雅曼、連詠心"
+   ],
+   "note": "票價和開放時間這次沒查到可靠資料，出發前請看美術館官網；媒體報導對藝術家使用的代名詞前後不一，這裡不寫性別。",
+   "link": "https://www.marieclaire.com.tw/lifestyle/art/97142",
+   "extra_links": [
+    {
+     "t": "LINE TODAY：金馬賓館的歷史與整修",
+     "u": "https://today.line.me/tw/v2/article/oq3k6ON"
+    }
+   ],
+   "pub": "2026-12-01"
+  },
+  {
+   "id": "vermeer-waiboer-love-letter-glass-of-wine",
+   "sec": "design",
+   "title": "維梅爾 37 件裡有 2 件是學生仿作？前愛爾蘭國家美術館典藏主管質疑《情書》《一杯酒》",
+   "orig": "Vermeer expert casts doubt on authenticity of two paintings",
+   "date": "2026/11/28",
+   "media": "The Art Newspaper；Hyperallergic",
+   "author": "",
+   "tier": "T2",
+   "read": 5,
+   "summary": [
+    "荷蘭出身的藝術史學者 Adriaan Waiboer，曾任都柏林愛爾蘭國家美術館典藏主管，負責照顧館藏的維梅爾《寫信的女人與女僕》，也是 2017–18 年羅浮宮、華盛頓國家藝廊、愛爾蘭國家美術館《維梅爾與風俗畫大師》展的主策展人。他在最新一期《Journal of Historians of Netherlandish Art》發表文章，認為兩幅公認的維梅爾不是本人畫的。",
+    {
+     "table": {
+      "cap": "被質疑的兩幅",
+      "cols": [
+       "作品",
+       "收藏",
+       "他的判斷"
+      ],
+      "rows": [
+       [
+        "《情書》（約 1669–70）",
+        "阿姆斯特丹國家博物館",
+        "以《女主人與女僕》為主要參考的「野心勃勃的變奏」；構圖擁擠、敘事太說故事、陰影奇怪、色彩圖案互相衝突；簽名可能是第三人加的"
+       ],
+       [
+        "《一杯酒》（約 1658–60）",
+        "柏林畫廊",
+        "直接參考《拿酒杯的女人》；顏料「斑駁厚重而不是細膩清楚」，與已知作品差異「多到讓現有歸屬難以令人信服」，應是複製品"
+       ]
+      ]
+     }
+    },
+    "他認為兩幅都是維梅爾工作室裡身分不明的學生畫的仿作。他說這些差異一開始讓他驚訝，經過幾個月密集分析後「越來越多，並組成一致的模式」。",
+    "兩家美術館都仍認定是真跡。兩幅畫都在 2023 年阿姆斯特丹國家博物館的維梅爾大展展出，那次展覽認定只有 37 件出自維梅爾本人。兩館告訴 The Art Newspaper，會認真看待他的評估，但對自己的研究證據有信心。"
+   ],
+   "why": "作品歸屬的爭議，是藝術史和拍賣市場最核心的問題之一：一幅畫是不是「本人」，價值和美術館的說法會完全不同。這篇也示範了怎麼「看」一幅畫：筆觸、光影、構圖密度、配色是否和同一位畫家的其他作品一致。對畫插畫、做視覺的人，是很好的細看練習。",
+   "detail": [
+    "發表｜Journal of Historians of Netherlandish Art",
+    "2023 大展認定｜37 件真跡",
+    "美術館立場｜仍認定為真跡",
+    "他的推論｜工作室學生仿作"
+   ],
+   "watch": "其他維梅爾研究者和兩館後續是否回應或重新做技術檢測。",
+   "note": "The Art Newspaper 全文只讀到前段，兩館回應依 Hyperallergic 轉述。",
+   "link": "https://www.theartnewspaper.com/2026/11/28/vermeer-expert-casts-doubt-on-authenticity-of-two-paintings",
+   "extra_links": [
+    {
+     "t": "Hyperallergic：Did Vermeer Really Paint \"The Love Letter\"?",
+     "u": "https://hyperallergic.com/did-vermeer-really-paint-the-love-letter/"
+    }
+   ],
+   "pub": "2026-12-01"
+  },
+  {
+   "id": "porsche-la-marzocco-911-rs27-collection",
+   "sec": "skip",
+   "title": "保時捷 × La Marzocco 911 Carrera RS 2.7 聯名機：台灣媒體這週才報，其實 10 月底已開賣",
+   "orig": "Porsche and La Marzocco unveil the 911 Carrera RS 2.7 Collection",
+   "date": "2026/10/29",
+   "media": "Porsche 新聞室",
+   "author": "",
+   "tier": "T1",
+   "read": 3,
+   "summary": "兩家品牌繼 2024 年後第二次合作，推出 Linea Micra 濃縮機（建議售價 5,790 歐元）和 Pico 磨豆機（1,550 歐元）。白綠、橘黑兩款各限量 911 台，白藍款限量 150 台、只在德國賣；10 月 29 日在保時捷博物館發表，10 月 30 日起在 porsche.com 和部分據點販售。",
+   "why": "家用收藏型的聯名機，跟店裡設備和日常沒有關係。",
+   "detail": [
+    "限量｜兩款各 911 台、德國限定 150 台"
+   ],
+   "link": "https://newsroom.porsche.com/en/2026/company/porsche-911-carrera-rs-2-7-collection-la-marzocco-43603.html",
+   "pub": "2026-12-01"
+  },
+  {
+   "id": "lavazza-ivs-eu-clearance-2026",
+   "sec": "skip",
+   "title": "歐盟批准 Lavazza 取得自動販賣機營運商 IVS Group 單獨控制權",
+   "orig": "EU clears coffee giant Lavazza’s vending machine acquisition",
+   "date": "2026/11/29",
+   "media": "Brussels Times；Global Coffee Report",
+   "author": "",
+   "tier": "T2",
+   "read": 2,
+   "summary": "歐盟執委會以簡易程序審查後，批准 Lavazza 取得盧森堡 IVS Group 的單獨控制權（案號 M.12648），理由是雙方合計市占有限、對市場結構影響小。IVS 主要做飲料和零食全自動販賣機的安裝、維護和營運；Global Coffee Report 標題稱它是歐洲第二大販賣機營運商。",
+   "why": "歐洲辦公室販賣機市場的併購，離我們很遠。",
+   "detail": [
+    "程序｜歐盟簡易併購審查"
+   ],
+   "link": "https://www.brusselstimes.com/eu-affairs/2424960/eu-clears-coffee-giant-lavazzas-vending-machine-acquisition",
+   "pub": "2026-12-01"
+  },
+  {
+   "id": "pdg-holiday-gift-guide-2026",
+   "sec": "skip",
+   "title": "PDG 2026 咖啡送禮清單：台灣 All Day Roasting 以 GCA 亞洲區冠軍身分入列",
+   "orig": "The 2026 Perfect Daily Grind holiday coffee gift guide",
+   "date": "2026/11/30",
+   "media": "Perfect Daily Grind",
+   "author": "",
+   "tier": "T2",
+   "read": 12,
+   "summary": "年底送禮清單，從小禮物到雙鍋爐機都有。和台灣有關的是推薦烘豆商段落：寫到台灣 All Day Roasting Company 是 2026 Global Coffee Awards 亞洲區冠軍，提供南美和非洲咖啡的訂閱。另列 Hario V60 Dripper NEO（72 條肋骨收到底部 9 條，拿下 iF 和紅點設計獎）、April Water Minerals 等。",
+   "why": "送禮清單多為品牌推薦，對工作沒影響。",
+   "detail": [
+    "台灣｜All Day Roasting，2026 GCA Asia"
+   ],
+   "note": "送禮清單類文章常與品牌合作，未必是獨立評測。",
+   "link": "https://perfectdailygrind.com/2026/11/2026-holiday-coffee-gift-guide/",
+   "pub": "2026-12-01"
+  },
   {
    "id": "nestle-chiapas-coffee-price-protest-2026",
    "sec": "industry",
@@ -13756,821 +14415,6 @@
    "note": "專欄每則都附購物連結，性質接近商品推薦。",
    "link": "https://sprudge.com/coffee-gear-thats-scary-good-1535418.html",
    "pub": "2026-11-01"
-  },
-  {
-   "id": "china-tea-chains-coffee",
-   "sec": "industry",
-   "title": "中國茶飲連鎖的咖啡化：古茗咖啡占營收最高 2 成，蜜雪冰城約 15%",
-   "orig": "Coffee News Recap, 30 Oct: China’s Pan Wei is the 2026 World Barista Champion, coffee now accounts for up to 20% of sales at China’s leading tea chains & other stories",
-   "date": "2026/10/30",
-   "media": "Perfect Daily Grind（引述 Rabobank 報告）",
-   "author": "",
-   "tier": "T2",
-   "read": 5,
-   "summary": "Perfect Daily Grind 每週新聞回顧引述 Rabobank 新報告：中國兩大茶飲連鎖中，咖啡已占古茗（Goodme）銷售最高約 20%、蜜雪冰城（Mixue）約 15%。報告認為茶和咖啡共享客群、店址和營運模式，加上茶飲市場成熟、單店業績成長放緩，賣咖啡對茶飲品牌很合理。Rabobank 估計中國咖啡市場 2025 年達 369 億美元，是 2020 年 139 億美元的 2.5 倍以上，並預測 2030 年成長到 728 億美元；不過人均消費量仍低於南韓、日本。文中也提到，依 World Coffee Portal，中國按門市數已超過美國，成為全球最大的品牌咖啡館市場，Rabobank 預期中國連鎖會把低價、產品創新和數位點單帶進東南亞。",
-   "why": "台灣手搖飲和咖啡館之間的界線也越來越模糊：手搖店賣咖啡、咖啡館賣抹茶和茶飲。中國的數字提醒我們，同一個客人今天買茶、明天買咖啡，我們真正的競爭對手不只是隔壁咖啡館。吧台可以多想想：客人為什麼要來我們這裡喝，而不是在手搖店順手買一杯？",
-   "detail": [
-    "數字分段看：古茗咖啡占比最高約 20%；蜜雪冰城約 15%。",
-    "市場規模：2020 年 139 億美元 → 2025 年 369 億美元 → 預測 2030 年 728 億美元（Rabobank）。",
-    "中國按門市數已是全球最大品牌咖啡館市場（World Coffee Portal）。",
-    "同一週：中國選手 Pan Wei 在巴拿馬拿下 2026 世界咖啡師大賽冠軍（本刊 10/28 已報導）。"
-   ],
-   "watch": "中國連鎖品牌進入東南亞、甚至台灣的速度。",
-   "note": "這是週報摘要，Rabobank 報告原文這次沒有讀到；數字以 Perfect Daily Grind 轉述為準。",
-   "link": "https://perfectdailygrind.com/2026/10/coffee-news-recap-30-october-2026/",
-   "pub": "2026-10-31"
-  },
-  {
-   "id": "black-sheep-robusta-franchise",
-   "sec": "industry",
-   "title": "主打羅布斯塔的英國連鎖 Black Sheep Coffee：最大加盟商再簽 20 家，9 個月簽超過 100 家",
-   "orig": "Black Sheep Coffee’s largest franchisee agrees 20 more stores",
-   "date": "2026/10/30",
-   "media": "Perfect Daily Grind",
-   "author": "",
-   "tier": "T2",
-   "read": 2,
-   "summary": "Perfect Daily Grind 週報指出，總部在格拉斯哥的 SUR Group（Black Sheep Coffee 最大的加盟商）簽下開發協議，要在西約克郡、英格蘭北部和蘇格蘭南部開至少 20 家店，預計五年內創造約 300 個工作機會。報導稱 Black Sheep 是倫敦的「羅布斯塔專家」，過去九個月已簽下超過 100 家新店的協議。",
-   "why": "之前大家問過「精品羅布斯塔在市場上扮演什麼角色」，這則是一個實際例子：在英國，有連鎖品牌以羅布斯塔為品牌特色，還在快速展店。客人如果問「羅布斯塔是不是比較差」，可以說：品質要看種植和處理，國外已有品牌拿它當招牌。",
-   "detail": [
-    "加盟商：SUR Group（格拉斯哥）。",
-    "新協議：至少 20 家店，涵蓋 Northumberland、Cumbria、Dumfries and Galloway 等地。",
-    "預估五年約 300 個工作機會。"
-   ],
-   "note": "週報摘要，未讀到公司公告原文。",
-   "link": "https://perfectdailygrind.com/2026/10/coffee-news-recap-30-october-2026/",
-   "pub": "2026-10-31"
-  },
-  {
-   "id": "espirito-santo-conilon-exports",
-   "sec": "industry",
-   "title": "巴西聖埃斯皮里圖州 9 月出口 74.8 萬袋，比去年同期多 55%，主力是 conilon",
-   "orig": "Espírito Santo coffee exports pass 5 million bags as conilon volume reaches third-highest level",
-   "date": "2026/10/28",
-   "media": "Perfect Daily Grind",
-   "author": "",
-   "tier": "T2",
-   "read": 2,
-   "summary": "巴西聖埃斯皮里圖州（Espírito Santo）2026 年 9 月咖啡出口共 74.8 萬袋，比 8 月少 16%、營收少 15%。其中 conilon（巴西的羅布斯塔）65.2 萬袋、阿拉比卡 7.3 萬袋、即溶 2.2 萬袋。但和 2025 年 9 月相比，總出口成長 55%，conilon 增加 70%、阿拉比卡增加 14%，即溶減少 40%。標題指出該州出口已超過 500 萬袋，conilon 量達史上第三高。",
-   "why": "這個州的出口幾乎都是 conilon，代表商業咖啡、即溶和部分義式配方的原料供應正在變多。對我們來說，可以留意配方豆裡的羅布斯塔／conilon 報價會不會比阿拉比卡穩定。",
-   "detail": [
-    "月對月：總量 -16%，營收 -15%。",
-    "年對年：總量 +55%；conilon +70%、阿拉比卡 +14%、即溶 -40%。",
-    "9 月組成：conilon 65.2 萬袋、阿拉比卡 7.3 萬袋、即溶 2.2 萬袋。"
-   ],
-   "note": "週報摘要；「超過 500 萬袋」的統計期間原文摘要沒有寫清楚。",
-   "link": "https://perfectdailygrind.com/2026/10/coffee-news-recap-30-october-2026/",
-   "pub": "2026-10-31"
-  },
-  {
-   "id": "simonelli-umami-paper",
-   "sec": "science",
-   "title": "咖啡也有鮮味？Simonelli 發表研究報告，探討鮮味感怎麼形成",
-   "orig": "Simonelli Group publishes second Beyond the Cup paper on umami in coffee",
-   "date": "2026/10/26",
-   "media": "Perfect Daily Grind",
-   "author": "",
-   "tier": "T2",
-   "read": 2,
-   "summary": "義大利咖啡機集團 Simonelli Group 發表「Beyond the Cup」系列第二篇報告〈What if Umami is more than a taste?〉，結合化學、感官分析和後製處理研究，探討咖啡裡類似鮮味（umami）的感受如何形成、如何增強，並把香氣化合物、生化變化和感官知覺連結起來，提出評估杯品質的新方式。",
-   "why": "杯測或跟客人聊風味時，「鹹鮮、湯感、醬油感」常常說不清楚。這份報告想把它變成可以討論的風味方向。發酵處理豆有時會出現這類味道，可以留意是不是被當成缺點。",
-   "detail": [
-    "發表者是設備商 Simonelli Group，不是同儕審查期刊論文。",
-    "方法：化學、感官分析加上後製處理研究。"
-   ],
-   "note": "這次只讀到週報摘要，報告原文沒讀到，具體結論與數據之後再補；屬廠商發表的報告。",
-   "link": "https://perfectdailygrind.com/2026/10/coffee-news-recap-30-october-2026/",
-   "pub": "2026-10-31"
-  },
-  {
-   "id": "sey-200-dollar-cup",
-   "sec": "food",
-   "title": "一杯 200 美元：紐約 Sey 推巴拿馬 Finca Sophia 藝伎，每公斤標價 6,325 美元",
-   "orig": "We’re in the Era of the $200 Cup of Coffee",
-   "date": "2026/10/30",
-   "media": "Eater",
-   "author": "",
-   "tier": "T2",
-   "read": 6,
-   "summary": "紐約布魯克林 Bushwick 的 Sey Coffee 推出巴拿馬奇里基高地 Finca Sophia 的稀有藝伎，一杯約 200 美元。Sey 在競標以 44,275 美元買下這批豆，等於每公斤 6,325 美元。品牌策略總監 Doug Cohen 說，莊園經理告訴他今年產量下降約 95%，買下這批豆是支持合作多年的生產者，也是發展「更高層次的咖啡體驗」。他建議空腹、不加東西、慢慢喝，因為冷卻過程中風味會改變。Cohen 反問：為什麼我們接受某些葡萄酒值幾千美元，卻質疑咖啡能有相同價值？Eater 作者則提出另一個問題：如果咖啡應該更貴，誰還喝得起？",
-   "why": "這是精品咖啡定價的極端案例，但背後的說法很實用：價格來自稀有度、和產地的長期關係、加上喝的方式和體驗。我們推高價單品時，也可以學這套說法——說清楚為什麼貴、建議怎麼喝（放涼一點、不加糖奶），而不是只報分數。",
-   "action": "下次推薦店裡最貴的單品時，試著加一句建議喝法：「放涼一點再喝，味道會變。」",
-   "detail": [
-    "競標價 44,275 美元，每公斤 6,325 美元，約每杯 200 美元。",
-    "Finca Sophia 今年產量下降約 95%（莊園經理說法，經 Cohen 轉述）。",
-    "作者提醒高價化與可負擔性的矛盾。"
-   ],
-   "link": "https://www.eater.com/coffee-shops/994101/sey-200-dollar-coffee-finca-sophia",
-   "pub": "2026-10-31"
-  },
-  {
-   "id": "coffee-cart-pricing",
-   "sec": "food",
-   "title": "外燴咖啡怎麼報價？美國業者：基本費＋時薪＋車馬費，咖啡反而是最便宜的項目",
-   "orig": "How Coffee Carts and Caterers Price Gigs: 4 Operators Share Their Processes",
-   "date": "2026/10/30",
-   "media": "Fresh Cup",
-   "author": "Garrett Oden",
-   "tier": "T2",
-   "read": 8,
-   "summary": "Fresh Cup 訪問四家美國咖啡外燴業者，談活動咖啡吧怎麼報價。報價平台 Flashquotes 的資料顯示，25,860 筆訂單中，一場活動平均約 1,040 美元，一半落在 765 到 1,700 美元，近七成是平日的企業活動。50 人以下的活動平均每位賓客 38.11 美元，500 人以上平均 9.62 美元，因為交通、架設和撤場成本不論人數都差不多。Goodhart Coffee Catering 創辦人建議的公式是：基本費 300–500 美元（涵蓋 4–6 小時的打包、架設、撤場和清潔）＋每服務小時 150–200 美元＋車馬費。Creature Coffee 執行長說，咖啡常是報價裡最便宜的一行，客人真正買的是人力、設備、保險和把一整座義式吧台搬到現場的物流。Valor Coffee 的負責人分享，第一次接大型企業案時報價太低，反而是客戶提醒他要收足夠的錢。",
-   "why": "店裡如果接過或想接活動、企業下午茶的外燴吧台，這篇的報價邏輯可以直接參考：不要用「一杯幾元」算，要把前後的人力時間、搬運、設備損耗都算進去。",
-   "action": "把上一次外燴或外帶大單的實際工時（含準備、搬運、清潔）記下來，對照當時收費，看有沒有算進去。",
-   "detail": [
-    "報價公式：基本費 300–500 美元 ＋ 每小時 150–200 美元 ＋ 車馬費。",
-    "平均一場約 1,040 美元；一半介於 765–1,700 美元。",
-    "人數規模差很多：50 人以下每人 38.11 美元，500 人以上每人 9.62 美元。",
-    "近七成是平日企業活動。"
-   ],
-   "note": "本文由 Flashquotes 贊助，Goodhart 創辦人也是 Flashquotes 共同創辦人，數據來自該平台。",
-   "link": "https://freshcup.com/how-coffee-carts-and-caterers-price-gigs-4-operators-share-their-processes/",
-   "pub": "2026-10-31"
-  },
-  {
-   "id": "outset-coffee-sf-closure",
-   "sec": "food",
-   "title": "舊金山人氣咖啡館 Outset 兩店都關了：欠租遭判賠 20 萬美元、另一店被強制收回",
-   "orig": "Popular San Francisco Coffee Company Closes Both Cafes After Landlord Disputes",
-   "date": "2026/10/30",
-   "media": "Daily Coffee News",
-   "author": "Nick Brown",
-   "tier": "T2",
-   "read": 4,
-   "summary": "開業三年、以榴槤、桂花、柚子等亞洲食材入咖啡飲品聞名的舊金山 Outset Coffee，兩家店都因房東糾紛關門。Valencia 街原始店的房東提告，法院 10 月 7 日對 Outset 和母公司 Fuji Inc. 作出 200,196 美元的缺席判決，包含 166,194 美元損害賠償、21,222 美元利息、10,752 美元律師費和 2,027 美元訴訟費。房東指 Outset 自 2024 年 12 月後沒付房租，到 2025 年 4 月累積約 101,375 美元，店門貼著「因人事異動暫停營業」後便聯絡不上。金融區 90 New Montgomery 店的房東 2025 年 10 月提起遷讓訴訟，指欠租約 121,775 美元，法院 2025 年 12 月 30 日判房東取回，舊金山警長辦公室 2026 年 7 月 29 日完成交還。DCN 表示已聯絡 Outset 經營者，尚未得到回應。",
-   "why": "創意飲品能帶來話題，但店能不能撐下去，還是看租金、人力和現金流。這則提醒大家：門市營運的穩定（人手安排、成本控制）跟菜單創意一樣重要。",
-   "detail": [
-    "原始店：790 Valencia St.，2023 年夏天開業，用 Onyx Coffee Lab 的豆。",
-    "判決金額 200,196 美元（10/7）。",
-    "第二店欠租約 121,775 美元，2026/7/29 交還房東。",
-    "母公司 Fuji Inc. 也擁有水果茶品牌 Zero&。"
-   ],
-   "link": "https://dailycoffeenews.com/2026/10/30/popular-san-francisco-coffee-company-closes-both-cafes-after-landlord-disputes/",
-   "pub": "2026-10-31"
-  },
-  {
-   "id": "blue-bottle-dairy-default",
-   "sec": "food",
-   "title": "Blue Bottle 美國門市預設奶改回牛奶，結束 2022 年起的燕麥奶預設",
-   "orig": "Blue Bottle drops oat milk as its default in the US",
-   "date": "2026/10/29",
-   "media": "Perfect Daily Grind",
-   "author": "",
-   "tier": "T2",
-   "read": 1,
-   "summary": "Blue Bottle 把美國門市的預設奶從燕麥奶改回牛奶，撤回 2022 年 5 月起的燕麥奶預設政策。公司表示，決定反映客人偏好改變和對乳製品的需求提高。",
-   "why": "上一期剛提到台灣星巴克換燕麥奶要加錢；國外大品牌則是把預設改回牛奶。「預設奶」直接影響成本、備料量和客人感受，點單時主動問一句「牛奶還是燕麥奶」，可以減少做錯重做。",
-   "detail": [
-    "燕麥奶預設從 2022 年 5 月實施到這次調整。",
-    "理由：客人偏好改變、乳製品需求提高（公司說法）。"
-   ],
-   "note": "週報摘要，未讀到 Blue Bottle 公告原文。",
-   "link": "https://perfectdailygrind.com/2026/10/coffee-news-recap-30-october-2026/",
-   "pub": "2026-10-31"
-  },
-  {
-   "id": "sanaa-taichung-2027",
-   "sec": "design",
-   "title": "SANAA 史上最大建築展 2027/1/30 在臺中綠美圖：百件以上模型與攝影，首度公開設計過程",
-   "orig": "",
-   "date": "2026/10/30",
-   "media": "Shopping Design（引述臺中市立美術館）",
-   "author": "",
-   "tier": "T2",
-   "read": 6,
-   "summary": "臺中市立美術館將於 2027 年 1 月 30 日到 5 月 9 日，在 SANAA 自己設計的臺中綠美圖推出《妹島和世＋西沢立衛／SANAA 展「環境與建築」》。報導指這是 SANAA 歷來在世界各地展覽中規模最大的一次，集結超過百件建築模型與攝影作品，並首度公開 SANAA 的設計思考過程、展出大量研究模型。SANAA 由妹島和世與西澤立衛於 1995 年創立，2010 年以金澤 21 世紀美術館等作品獲普立茲克獎；妹島和世是首位獲獎的亞洲女性。綠美圖 2025 年完工，同年獲金點設計獎空間設計類年度最佳設計。",
-   "why": "給做空間設計和品牌的夥伴：「研究模型」是最值得看的部分，能看到一個空間從草稿到完成怎麼一步步推。對店裡也有啟發——SANAA 的「透明、流動、模糊室內外界線」，和咖啡館怎麼處理採光、動線、讓街景進到店裡是同一件事。",
-   "detail": [
-    "展期：2027/1/30–2027/5/9。",
-    "地點：臺中綠美圖（臺中市立美術館）。",
-    "內容：百件以上建築模型與攝影，含研究模型。",
-    "票價與預約方式：報導未提，這次沒查到。",
-    "延伸：上期 ARTs 介紹過西澤立衛在瀨戶內的觀景圓錐。"
-   ],
-   "link": "https://www.shoppingdesign.com.tw/post/view/13904",
-   "pub": "2026-10-31"
-  },
-  {
-   "id": "popupasia-10th-songshan",
-   "sec": "design",
-   "title": "POPUPASIA 亞洲手創展十週年 11/12–15 松菸：台日泰 80 多家品牌，陶瓷外帶杯、泰國插畫品牌都來",
-   "orig": "",
-   "date": "2026/10/30",
-   "media": "Shopping Design",
-   "author": "",
-   "tier": "T2",
-   "read": 5,
-   "summary": "POPUPASIA 亞洲手創暨生活展 2026 年 11 月 12 日到 15 日在松山文創園區四、五號倉庫舉辦，主題「EXPO THE WORLD」，集結台灣、日本、泰國等地超過 80 家獨立設計師、職人與生活品牌，並有 7 場手作工作坊。五號倉庫「Local to Local」與日本地方創生團隊 TRUNK DESIGN 合作，呈現日本 14 府縣與台灣各地的工藝；四號倉庫「I AM Asia Craft Fair」與泰國清邁 Jing Jai Market（真心市集）合作。編輯推薦包括：愛知縣瀨戶市陶瓷品牌 Soujuen（双寿園）以外帶咖啡杯為靈感的 LID-CUP 系列（陶瓷杯配矽膠杯蓋與杯套）、大阪八尾市 1951 年創立的金屬廠 FUJITA KINZOKU 的鐵製平底鍋，以及泰國人氣插畫品牌 Chubby Biy Club。",
-   "why": "插畫、品牌設計的夥伴可以看泰國插畫品牌怎麼把一個角色做成公仔、掛飾和 T 恤；喜歡日系陶藝的可以逛五號倉庫。Soujuen 的陶瓷「外帶杯」對我們很有意思：內用杯也可以玩外帶杯的造型，是周邊商品或杯具的靈感。",
-   "action": "想去的人可以排 11/12–15 的休假日，順便看看有沒有適合店裡內用的杯具。",
-   "detail": [
-    "日期：2026/11/12–11/15。",
-    "地點：松山文創園區 四、五號倉庫。",
-    "日本參展 14 府縣：兵庫、大阪、奈良、和歌山、福井、福島、青森、石川、長野、佐賀、愛知、香川、沖繩（原文列出 13 個名稱，與「14 府縣」不一致）。",
-    "票價：有販售「十週年紀念票」，正式票價這次沒查到可靠資料。"
-   ],
-   "link": "https://www.shoppingdesign.com.tw/post/view/13905",
-   "pub": "2026-10-31"
-  },
-  {
-   "id": "sabine-marcelis-zurich",
-   "sec": "design",
-   "title": "荷蘭設計師 Sabine Marcelis 首個美術館個展：8 支 2.56 公尺熔岩燈、IKEA 燈具隧道",
-   "orig": "Sabine Marcelis explores light and color in Zurich",
-   "date": "2026/10/30",
-   "media": "designboom",
-   "author": "",
-   "tier": "T2",
-   "read": 6,
-   "summary": "荷蘭設計師 Sabine Marcelis 的首個美術館展覽《Light and Color》在蘇黎世設計博物館（Museum für Gestaltung Zürich）Toni-Areal 館區展出，展期 2026 年 10 月 30 日到 2027 年 4 月 4 日。展覽結合近年代表作和為展場新做的裝置，涵蓋家具、燈具、鏡面和空間介入，探討玻璃、樹脂、石材如何捕捉和改變光線。她和英國熔岩燈廠牌 Mathmos 合作的《Mathmos Lava Columns》，是 8 支各高 2.56 公尺的熔岩燈立在鏡面空間裡，裡面是泡泡糖粉紅色的熔岩；另一區用她和 IKEA 合作的 VARMBLIXT 系列燈具做成可以走進去的隧道。Marcelis 說，她想做的不是傳統回顧展，而是一系列空間體驗，呈現光和顏色在不同尺度、材料上的表現。",
-   "why": "這是「光和顏色本身就是設計材料」的好例子，做空間、品牌視覺的夥伴可以看她怎麼用半透明材質和反射讓物件「變輕」。對店裡：燈光顏色和材質反光，其實決定了客人拍照和停留的感覺。",
-   "detail": [
-    "展期：2026/10/30–2027/4/4。",
-    "地點：瑞士蘇黎世設計博物館 Toni-Areal。",
-    "Mathmos 合作的粉紅 Astro 限量燈 11 月推出。",
-    "IKEA VARMBLIXT 系列約 20 件，以圓形為主要元素。"
-   ],
-   "link": "https://www.designboom.com/design/sabine-marcelis-light-color-exhibition-museum-gestaltung-zurich/",
-   "pub": "2026-10-31"
-  },
-  {
-   "id": "la-marzocco-porsche",
-   "sec": "skip",
-   "title": "La Marzocco 和 Porsche 推 911 Carrera RS 聯名義式機，德國限量 150 台",
-   "orig": "La Marzocco And Porsche Team Up For A 911 Carrera RS 2.7 Espresso Machine Collection",
-   "date": "2026/10/30",
-   "media": "Sprudge／Perfect Daily Grind",
-   "author": "",
-   "tier": "T2",
-   "read": 2,
-   "summary": "La Marzocco 與 Porsche 推出 911 Carrera RS 2.7 系列限量義式咖啡機，用 Porsche 車色，只透過 Porsche 通路販售；其中一款白配藍只在德國賣，限量 150 台。",
-   "why": "收藏品性質，對吧台工作沒有影響；有人在社群看到可以知道是真的。",
-   "detail": [],
-   "link": "https://sprudge.com/la-marzocco-and-porsche-team-up-for-a-911-carrera-rs-2-7-espresso-machine-collection-1532478.html",
-   "pub": "2026-10-31"
-  },
-  {
-   "id": "tata-starbucks-india-q",
-   "sec": "skip",
-   "title": "印度 Tata 星巴克單季營收成長 15%，505 家店",
-   "orig": "Tata Starbucks India reports its strongest quarter and returns to store growth",
-   "date": "2026/10/27",
-   "media": "Perfect Daily Grind",
-   "author": "",
-   "tier": "T2",
-   "read": 1,
-   "summary": "印度第二大品牌咖啡館經營者 Tata Starbucks 截至 9 月 30 日的季度營收成長 15%，季末在 81 個城市有 505 家店，本季淨增 7 家（含 2 家 Reserve）。",
-   "why": "大型連鎖的財報，離我們的日常工作比較遠。",
-   "detail": [],
-   "link": "https://perfectdailygrind.com/2026/10/coffee-news-recap-30-october-2026/",
-   "pub": "2026-10-31"
-  },
-  {
-   "id": "bodum-french-press-recall",
-   "sec": "industry",
-   "title": "Bodum 在美召回 590 萬支法式濾壓壺：玻璃壺破裂 70 起、燙傷 48 起，主因是用金屬湯匙攪拌",
-   "orig": "Bodum Recalls 5.9 Million French Presses After Burn Reports",
-   "date": "2026/10/29",
-   "media": "Daily Coffee News（引述美國消費品安全委員會 CPSC）",
-   "author": "Daily Coffee News Staff",
-   "tier": "T2",
-   "read": 4,
-   "summary": "美國消費品安全委員會（CPSC）10 月 29 日宣布，Bodum USA 在美國召回約 590 萬支法式濾壓壺，涵蓋 1974 年到 2026 年 10 月賣出的產品。召回起因是 70 起玻璃壺在使用中破裂的通報，其中 48 起造成燙傷。CPSC 指出，用金屬湯匙或其他金屬器具在玻璃壺裡攪拌咖啡，可能讓玻璃受損，之後使用時突然破裂。召回範圍是可替換玻璃壺的 8 杯和 12 杯款，共 8 個型號：Bistro、Brazil、Caffettiera、Chambord、Crema、Java、Jesper、Kenya。這次召回不退款、不換新機，Bodum 提供一支塑膠攪拌匙和一張警示貼紙，並要求使用者立刻停止用金屬器具攪拌、不要再用有裂痕或損傷的玻璃壺。",
-   "why": "店裡如果有法式濾壓壺（不論哪個牌子），這是很好的提醒：玻璃壺不要用金屬湯匙攪，攪拌改用木匙、竹匙或塑膠匙；每次洗壺時看一下有沒有細裂痕，有就直接換。客人問起家裡的 Bodum 能不能用，可以說明召回重點是「不要用金屬攪拌、有裂痕就別用」，台灣是否有類似措施，這篇沒有提到。",
-   "action": "今天把吧台上法式濾壓壺旁的金屬湯匙換成木匙或竹匙，並檢查玻璃壺有沒有裂痕。",
-   "detail": [
-    "召回只限美國市場，由紐約的 Bodum USA 進口；產品在葡萄牙和泰國製造。",
-    "零售價約 15 到 65 美元，在 Target、Walmart、Amazon 和 Bodum 官網等通路販售。",
-    "Bodum 聲明說，以數十年來在美國賣出數百萬支來看，破裂事故比例「極低」，這次召回是為了加強安全使用的提醒。",
-    "之後在美國販售的這些產品，都會附上塑膠攪拌匙和額外警示貼紙。"
-   ],
-   "note": "台灣代理或在台販售的產品是否有對應措施，原文沒有提到，這次也沒查到。",
-   "link": "https://dailycoffeenews.com/2026/10/29/bodum-recalls-5-9-million-french-presses-after-burn-reports/",
-   "pub": "2026-10-30"
-  },
-  {
-   "id": "starbucks-tw-custom-fee",
-   "sec": "food",
-   "title": "台灣星巴克客製化收費兩週：去冰補奶加 15 元、換燕麥奶加 20 元，常客反彈",
-   "orig": "",
-   "date": "2026/10/12",
-   "media": "NOWnews、民報",
-   "author": "",
-   "tier": "T3",
-   "read": 5,
-   "summary": "台灣星巴克自 2026 年 10 月 12 日起調整部分客製化服務收費：冰飲少冰、去冰後要補牛奶或補飲料，加收 15 元；升級特選濃縮或多加一份濃縮咖啡、加風味糖漿（每項限一份）、抹茶液、鮮奶油、可可碎片等，每項加 15 元；換燕麥奶或杏仁堅果奶加 20 元；高蛋白雲朵加 60 元。官方說法是每款飲品的標準配方都經過研發和風味測試，同時保留客製化選擇。消息公布後社群反彈很大，不少常客說手搖飲店去冰都會補滿也不加錢；也有店員發文請客人不要為難第一線。民報分析，這項變化發生在統一美麗生活事業董事長高秀玲接掌台灣星巴克、推動品牌升級的時期；行銷專家王福闓則說，成敗取決於消費者是否仍相信星巴克「值得多付的那份溢價」。",
-   "why": "這是台灣咖啡業最大的一次「客製化收費」實驗，值得觀察。對我們有兩個啟發：一是客製化確實有成本（牛奶、糖漿、時間），收費有道理；二是收費規則要讓客人覺得公平，NOWnews 和民報都記錄了「多加要錢、不加為何不減價」這類質疑。如果我們有任何加價項目，菜單上寫清楚，比讓同事在吧台解釋好得多。",
-   "detail": [
-    "收費標準來自星巴克官網公告的圖卡。",
-    "NOWnews 指出，過去社群流行的醇濃抹茶那堤免費加 6 匙、8 匙抹茶液，新制後要加價，而且每項只能加一份。",
-    "星巴克官方回應：「為維持最佳風味比例與品質，部分飲品不提供客製化調整服務，原飲品甜度可依個人喜好提供減量服務」。",
-    "民報提到，額外補奶收費不是星巴克獨有，其他連鎖咖啡品牌也有類似加價機制。",
-    "民報也提到，高秀玲對星巴克過去頻繁買一送一並不滿意，但這次收費能否改善成本結構，目前沒有具體數據。"
-   ],
-   "note": "新制 10/12 上路，這兩週央廣等媒體持續討論；民報對品牌策略的連結是該報分析，報導也說「不能直接認定每項調整都出自同一套策略」。",
-   "link": "https://www.nownews.com/news/6882564",
-   "extra_links": [
-    {
-     "t": "民報：去冰補奶15元惹怒老客",
-     "u": "https://www.peoplenews.tw/?p=60660"
-    }
-   ],
-   "pub": "2026-10-30"
-  },
-  {
-   "id": "gesha-dna-mislabel",
-   "sec": "science",
-   "title": "買來的藝伎、Sidra 苗不一定是本人：厄瓜多基因檢測，4 群樹有 2 群對不上",
-   "orig": "Genetic Analysis Shows Some Gesha Coffees Aren’t Actually Gesha",
-   "date": "2026/10/20",
-   "media": "Fresh Cup（引述厄瓜多研究）",
-   "author": "",
-   "tier": "T2",
-   "read": 3,
-   "summary": "厄瓜多一座農場上的咖啡樹已經種了大約三年，研究人員因為枝條、葉形等外觀線索起疑，對它們做了基因檢測。他們從 4 個「形態型」（外觀特徵相同的一群樹，各自代表一個品種）採樣，用基因指紋比對後發現，有 2 群和宣稱的品種不符：一棵當作 Sidra（波旁與鐵比卡的雜交）賣的樹，基因上其實比較接近肯亞品種 Batian；從巴拿馬進口轉賣的藝伎苗，和比賽常勝的那個藝伎很像，但不完全相同。研究者提醒，樣本數小，不能推論厄瓜多或其他地方種苗標錯的普遍程度；但這顯示農民需要可負擔的品種驗證方式，否則「特殊品種的溢價無法可靠地連結到它的基因身分」。",
-   "why": "品種名常常是精品豆賣價的關鍵，尤其藝伎。這篇提醒：生豆標示的品種多半是「農民相信自己種的是什麼」，不一定經過基因驗證。跟客人介紹時，可以說「標示為藝伎」，而不是保證它一定是；杯測時如果風味和預期的品種差很多，也值得回頭問生豆商。",
-   "detail": [
-    "咖啡樹要好幾年才能結果，沒有種苗認證的話，農民可能投資多年後才發現種錯。",
-    "Sidra 被基因檢測認為較接近 Batian。",
-    "藝伎樣本與知名藝伎「相似但不完全相同」，原文沒有說明差異大小。"
-   ],
-   "note": "Fresh Cup 是新聞摘要，研究論文的期刊、作者這次沒讀到。",
-   "link": "https://freshcup.com/genetic-analysis-shows-some-gesha-coffees-arent-actually-gesha/",
-   "pub": "2026-10-30"
-  },
-  {
-   "id": "slow-feeding-grind",
-   "sec": "science",
-   "title": "磨豆時一顆一顆慢慢餵：同刻度下顆粒變粗、細粉變少，義式流速明顯變快",
-   "orig": "Can slow feeding really help improve grind consistency?",
-   "date": "2026/10/22",
-   "media": "Perfect Daily Grind",
-   "author": "Alex Zeal",
-   "tier": "T2",
-   "read": 9,
-   "summary": "「慢速餵豆」是先開磨豆機馬達，再把豆子少量、逐步放進去，而不是整份一次倒入。澳洲選手 Simon Gautherin 備戰 2026 世界咖啡沖煮大賽（最後拿第二名）時測試這個方法，他說盲測時一直選慢餵的那杯，「更乾淨、更有層次，較少乾澀和苦味」。ARO Espresso 創辦人 Nate Secinaro 認為差別來自豆子之間的互動：一次倒入時研磨室擁擠，豆子和碎片互相擠壓，容易被「重複研磨」。獨立測試單位 Kaffeemacher 發現，同一刻度下慢餵的平均顆粒較粗、細粉明顯較少；但顆粒分布並沒有單純變得更均勻，把刻度調細以恢復原本義式流速後，細粉比例又上升。Nate 用 100µm 篩網在 Eureka Mignon XL 上測試，慢餵樣本小於 100µm 的粉少很多，不改刻度直接萃義式時流速也一直快很多。",
-   "why": "這代表「餵豆速度」也是一個變因。吧台如果單份研磨，有人一次倒、有人慢慢倒，同一個刻度可能萃出不同流速，造成同一支豆味道不穩。最實際的結論是：快慢不是重點，重點是每個人用一樣的倒法。",
-   "action": "單份研磨時，吧台大家統一倒豆的方式（例如一律整份倒入），先把這個變因固定下來。",
-   "detail": [
-    "文章重點：可重複的餵豆速度，比追求最慢的餵豆速度更重要。",
-    "細粉減少可能提升乾淨度，但可能犧牲醇厚度和濃郁感。",
-    "2024 年 Samo Smrke、André Eiermann、Chahan Yeretzian 的研究發現，細粉比例越高，粉餅透水性越低、流速越慢；這份研究沒有測慢餵，但說明了細粉多寡為什麼會影響義式流速。",
-    "Eureka 的 Rona Ramadani 說，餵豆速度是磨豆系統的變因之一，另外還有刀盤幾何、馬達轉速、對位和刻度。",
-    "Jonathan Gagné 2019 年研究「爆米花效應」（磨豆機快空時豆子在裡面彈跳）時，發現單顆餵入的豆子磨得比較粗。"
-   ],
-   "note": "文中的測試多為業界或個人測試，不是同儕審查研究。",
-   "link": "https://perfectdailygrind.com/2026/10/slow-feeding-coffee-grinding/",
-   "pub": "2026-10-30"
-  },
-  {
-   "id": "ice-stocks-low-futures",
-   "sec": "industry",
-   "title": "巴西豐收了，期貨為什麼還是高？交易所認證庫存降到 1999 年來最低",
-   "orig": "Coffee Warehouse Stockpiles Are Low, Keeping Futures High",
-   "date": "2026/10/29",
-   "media": "Fresh Cup（引述 Bloomberg）",
-   "author": "",
-   "tier": "T2",
-   "read": 3,
-   "summary": "原本預期巴西大豐收會讓去年創新高的國際咖啡價格回落，但期貨價格仍然偏高。Fresh Cup 引述 Bloomberg 記者 Cole Martin 的報導指出，原因之一是洲際交易所（ICE，經營阿拉比卡期貨市場）監管的倉庫庫存很低：過去兩年收成偏少、價格高，把認證庫存消耗到 1999 年以來最低，許多農民也還在囤貨等更高價。分析師說，生產者現在把豆子交到交易所的誘因很小，因為賣給私人買家可以賺更多；Archer Consulting 分析師 Marcelo Moreira 說，部分巴西咖啡在某些市場「真的拿到溢價」。不過一旦巴西和其他產地預期中的供給過剩真正到貨，C 價格可能大跌，帶來更多波動。",
-   "why": "這解釋了為什麼新聞說「巴西豐收」，生豆報價卻沒有馬上降：期貨看的是交易所倉庫裡能交割的豆子，不是田裡的收成。對我們的意思是，短期內進貨成本不要預期會明顯下降；但價格可能突然轉向，簽長約或大量囤豆前，最好先和生豆商聊聊他們怎麼看。",
-   "detail": [
-    "巴西雷亞爾 2026 年對美元走強，巴西農民出口賺得比較少，更不急著賣。",
-    "巴西總統大選結果可能影響匯率，進而影響咖啡價格。",
-    "10 月 4 日首輪投票，右派參議員 Flávio Bolsonaro 表現優於預期，雷亞爾當時對美元上漲超過 4%。"
-   ],
-   "watch": "巴西新產季豆子實際到港的時間，以及 ICE 認證庫存是否開始回升。",
-   "note": "Fresh Cup 是摘要 Bloomberg 的報導，Bloomberg 原文需付費，這次沒讀到。上期提到大選後雷亞爾「重挫」，這篇講的是首輪投票時雷亞爾上漲，兩者是不同時間點。",
-   "link": "https://freshcup.com/need-a-headline/",
-   "pub": "2026-10-30"
-  },
-  {
-   "id": "wcr-variety-trial-climate",
-   "sec": "science",
-   "title": "沒有萬用抗氣候品種：17 國 30 個試驗點比 32 個阿拉比卡，雜交種表現最好",
-   "orig": "There May Not Be One “Cure-All” Climate-Resilient Coffee, New Research Shows",
-   "date": "2026/10/21",
-   "media": "Barista Magazine（引述《Scientific Reports》研究）",
-   "author": "",
-   "tier": "T2",
-   "read": 5,
-   "summary": "一篇 2026 年 10 月刊登在《Scientific Reports》、由世界咖啡研究組織（World Coffee Research）會員企業資助的研究，在 17 個國家、30 個試驗點評估 32 個阿拉比卡品種，比較產量和對葉鏽病的感受性。最大發現是「基因型與環境的交互作用」：同一個品種在不同地方表現可能差很多。產量穩定度和溫度密切相關，有些品種適合較涼的環境，有些則在溫暖且溫度穩定的地方表現較好；葉鏽病嚴重程度則受溫度、雨量、濕度和溫度變化共同影響。整體來說，F1 雜交種 H1 Centroamericano 和 EC16 的產量與抗葉鏽組合最好，其次是含有其他咖啡物種基因的 Parainema。研究者指出，這類導入外來基因的品種「一致地優於純阿拉比卡」，純阿拉比卡產量較低、也較容易得葉鏽病。",
-   "why": "這讓「找一個能救咖啡的品種」的說法變得不那麼簡單：重點是把適合的品種種在適合的地方。對台灣產區也一樣，國外表現好的品種，搬到台灣不一定好。跟客人聊到氣候變遷和咖啡未來時，這是很好的研究依據。",
-   "detail": [
-    "研究預測在 2025–2055 年的氣候下，咖啡產區會偏向較溫暖的條件，烏干達 Buginyanya、宏都拉斯 Copán、薩爾瓦多 Flor Amarilla 等試驗點的氣候，會越來越接近未來產區的樣子。",
-    "研究者說，這些表現好的品種仍有「各自的氣候偏好，以及產量穩定度上的取捨」。",
-    "Barista Magazine 也提到，今年稍早《Sustainable Development》期刊一篇研究挑戰了「羅布斯塔比阿拉比卡更耐氣候變化」的看法。"
-   ],
-   "note": "這次讀的是 Barista Magazine 的報導，論文原文沒有讀到。",
-   "link": "https://www.baristamagazine.com/there-may-not-be-one-cure-all-climate-resilient-coffee/",
-   "pub": "2026-10-30"
-  },
-  {
-   "id": "matcha-pricing-specialty",
-   "sec": "food",
-   "title": "手沖漲不了價，抹茶卻能賣到 10 美元？精品咖啡館怎麼用特調補毛利",
-   "orig": "Are matcha & customised drinks actually helping specialty coffee shops?",
-   "date": "2026/10/13",
-   "media": "Perfect Daily Grind",
-   "author": "",
-   "tier": "T2",
-   "read": 9,
-   "summary": "Perfect Daily Grind 分析，咖啡館成本上升但很難漲價：英國咖啡價格五年漲約 35%，生豆和商用電費各漲約 60%；客人對一杯拿鐵或手沖「該多少錢」有固定印象，小幅調漲也很明顯。抹茶、奶蓋（cold foam）和客製拿鐵則沒有固定的價格參考，可以賣更高。星巴克財務長 Cathy Smith 在 2026 年 4 月第二季財報會議說，美國直營店的奶蓋品項銷售年增超過 40%，也是美國客單價成長近 3% 的推手之一；風味奶蓋約占所有飲品客製化的三分之一，通常加價約 1.25 美元。Rumble Coffee Roasters 的 Joe Molloy 說，一杯抹茶或加奶蓋的特調，「突然就變成 10 或 12 澳幣的飲料，而不是 5、6 澳幣」。",
-   "why": "這篇和今天的星巴克收費新聞剛好對照：客人對「咖啡」價格很敏感，對「特調」比較能接受。我們如果要調整價格結構，與其把美式漲 10 元，不如把心力放在有故事、有辨識度的招牌飲品，價格也比較好說明。",
-   "detail": [
-    "The Matcha Report 2026：Blank Street Coffee 約一半客人選抹茶而不是咖啡；Black Sheep Coffee 加入抹茶後，冰飲類別年增 227%；部分業者賣到 10 美元一杯抹茶，沒有引來咖啡漲價時常見的反彈。",
-    "英國烘豆商 Lincoln & York 的調查：年輕咖啡族最多 75% 會加糖漿、奶蓋等配料。",
-    "美國咖啡協會（NCA）：18 到 24 歲族群每天喝的飲料中，49% 是冷飲、冰飲或冰沙類。",
-    "抹茶也能帶進年輕、成群的新客人；但喝抹茶的人之後會不會轉喝手沖，文章說目前很少數據能證明。",
-    "文章也承認純粹派的擔憂：顏色和配料可能蓋過咖啡本身。"
-   ],
-   "link": "https://perfectdailygrind.com/2026/10/matcha-customised-drinks-helping-specialty-coffee/",
-   "pub": "2026-10-30"
-  },
-  {
-   "id": "recipes-copied",
-   "sec": "food",
-   "title": "你的招牌飲品一定會被抄，但抄不走的是客人對你的感覺",
-   "orig": "Your Coffee Shop’s Recipes Will Be Copied, but It Doesn’t Matter",
-   "date": "2026/10/21",
-   "media": "Fresh Cup",
-   "author": "Garrett Oden",
-   "tier": "T2",
-   "read": 5,
-   "summary": "Fresh Cup 發行人 Garrett Oden 從 2014 年起做咖啡行銷。他管咖啡館時推出一套類似無酒精調酒的招牌飲品菜單，幾個月後另一家店推出很像的菜單。他的結論是：同業幾乎什麼都能抄，飲品、文案、菜單都是，但抄不走客人對你的感覺。他建議三件事：經營關係與社群（讓常客彼此認識、辦活動、在社群介紹客人）；讓招牌飲品有故事；讓咖啡師成為飲品的一部分。",
-   "why": "這篇說的就是我們每天在吧台做的事。新飲品上市時，與其擔心被抄，不如想好一句「為什麼有這杯」的故事，讓每位同事都講得出來；需要咖啡師說明的飲品，反而是熟客最喜歡的。",
-   "action": "下一支新品上市前，大家一起寫一句這杯飲品的由來，讓每個人點餐時都能說。",
-   "detail": [
-    "芝加哥 Fairgrounds Craft Coffee 的濃縮版古典雞尾酒（espresso old fashioned），是為了紀念創辦人 Michael Schultz 愛喝古典雞尾酒的祖父。",
-    "威奇托 Adelitas Coffee Company 的墨西哥摩卡，向老闆 Oscar Pineda 從小吃的 Carlos V 巧克力致意。",
-    "奧克蘭 Caffè by Mr. Espresso 的超濃沖煮咖啡 Sugo 需要咖啡師解釋，成了在地人「懂的就懂」的飲品。"
-   ],
-   "note": "這是專欄觀點文章。",
-   "link": "https://freshcup.com/your-coffee-shops-recipes-will-be-copied-but-it-doesnt-matter/",
-   "pub": "2026-10-30"
-  },
-  {
-   "id": "uchida-masayasu-pontoon",
-   "sec": "design",
-   "title": "97歲仍在撕紙：內田正泰台灣首展《人の詩》朋丁展到11/22",
-   "orig": "",
-   "date": "2026/10/29",
-   "media": "Shopping Design",
-   "author": "張妤瑄",
-   "tier": "T2",
-   "read": 4,
-   "summary": "日本洋紙撕貼藝術家內田正泰（1922年生）的首場海外個展《人の詩》，2026/10/23 起在台北朋丁 pon ding 三樓展出，展到 11/22。他戰後投入平面設計、八度獲日本印刷工業會長獎；1960 年在橫濱市成人學校帶學員「撕報紙」，從此鑽研洋紙，花十年才確立自己的撕貼技法，51 歲辭去設計工作專心創作。他替永谷園「あさげ」做的包裝累計銷售突破 87 億份；直到 97 歲生命末期，病榻前仍握著紙材創作。展場唯一一幅原作是 2014 年、他 92 歲時的《蟲聲（虫の声）》，其餘為高精細版畫（PiezoGraph）；策展人為陳寶淇。",
-   "why": "週末想看一檔安靜、小而精的展，朋丁就在中山站一帶，適合下班或休假順路去。對插畫、包裝與品牌工作的人，最值得看的是「一個人同時是商業包裝設計師與純藝術創作者」：あさげ包裝陪伴日本家庭半世紀，說明溫暖、有手感的圖像能撐很久。洋紙撕開的毛邊被他拿來表現初雪、晨光、浪花——這種「材質本身就是筆觸」的思路，也能用在咖啡館的菜單、季節飲品海報、豆袋貼紙上：用紙張紋理和撕邊做出季節感，而不是只靠電腦濾鏡。",
-   "action": "週二到週日 12:00–19:00 去朋丁三樓，靠近看唯一原作《蟲聲》的紙張毛邊與疊層。",
-   "detail": [
-    "展期：2026/10/23–11/22，每週一公休；時間 12:00–19:00",
-    "地點：朋丁 pon ding 三樓（台北市中山區中山北路一段 53 巷 6 號）",
-    "票價：原文未載明",
-    "預約方式：原文未載明",
-    "展出內容：唯一原作《蟲聲（虫の声）》（2014，92 歲作）；其餘為 PiezoGraph 高精細版畫，可看《境內蟬聲如雨》《雪停了喲》《初雪》《坡道小鎮》《手壓水井》等",
-    "創作特點：洋紙撕貼不可逆，膠水落定、紙片貼偏就得整幅重來，他自己說「這是一決勝負」",
-    "生平：1922 年生，建築科畢業後做平面設計；1971 年首次個展；2015 年（93 歲）鎌倉「内田正泰はり絵美術館」落成",
-    "代表商業作品：永谷園「あさげ」包裝，累計銷售突破 87 億份"
-   ],
-   "note": "票價與是否需預約，Shopping Design 原文未寫；朋丁官網首頁這次沒找到展覽頁，出發前請到朋丁官方 IG 確認。",
-   "link": "https://www.shoppingdesign.com.tw/post/view/13901",
-   "extra_links": [
-    {
-     "t": "朋丁 pon ding 官方 IG 展覽貼文（原文引用）",
-     "u": "https://www.instagram.com/p/DdyzUCWk8vi/?img_index=1"
-    }
-   ],
-   "pub": "2026-10-30"
-  },
-  {
-   "id": "taipei-digital-art-fest-2026",
-   "sec": "design",
-   "title": "2026臺北數位藝術節10/31開幕：機械白鯨進駐植物園，首日開到凌晨2點",
-   "orig": "",
-   "date": "2026/10/23",
-   "media": "Shopping Design",
-   "author": "鄭芝鈺",
-   "tier": "T2",
-   "read": 4,
-   "summary": "第二十一屆臺北數位藝術節以「灰色自動體」（Gray Autonomous Entity）為題，2026/10/31–11/15 舉行，首度進駐花博未來生活館內的臺北典藏植物園，並串連圓山周邊場館與店家，超過 30 組臺灣及國際團隊參展。主展區有 11 件作品放進溫室與戶外；另有 14 件「藝術入店」作品分散在北美館、飯店、花店、咖啡廳等地。亮點包括美國藝術家 Jed Berk 會追光、群聚、「唱歌」的機器白鯨群《Belugas’ Sphere》、C-LAB 未來視覺實驗室的沉浸穹頂《Mini Dome》、林書瑜在新生公園的月亮切片光體《皓夜》、奧地利團體 Assocreation 不靠電網供電的陽光互動遊戲《Solar Pink Pong》。開幕日適逢白晝之夜，植物園延長開放到 11/1 凌晨 2:00，當晚 20:00–23:00 有「音像之夜」開幕演出。",
-   "why": "這是本週最好排的週末行程：10/31 晚上可以白晝之夜加深夜植物園一起走。做品牌、網站、空間的人可以看兩件事：一是《Belugas’ Sphere》《皓夜》這類「光＋環境」裝置，示範燈光如何跟植物、霧氣、人影互動，對咖啡館的夜間照明、櫥窗陳列很有參考價值；二是「藝術入店」把作品放進咖啡廳、花店——如果店家想跟藝術節或策展合作，可以實地看看別人怎麼把作品放進營業空間又不干擾動線。",
-   "action": "10/31 晚上 20:00 前到花博未來生活館，看完「音像之夜」再逛夜間植物園；平日場週一休館。",
-   "detail": [
-    "展期：2026/10/31–11/15；週一休館",
-    "開放時間：週二至週日 09:00–17:00；10/31 延長至 11/1 凌晨 02:00（官網）",
-    "地點：花博公園新生園區 臺北典藏植物園（花博未來生活館，臺北市中山區濱江街 16 號）",
-    "票價：原文未載明（Shopping Design 與官網參觀資訊頁都沒寫）",
-    "預約方式：原文未載明",
-    "音像之夜：10/31 20:00–23:00，花博未來生活館一樓大廳，演出者為加拿大藝術家 Félix-Antoine Morin 與臺灣團隊噪流",
-    "交通：捷運圓山站、中山國小站可步行；活動期間新生公園平面停車場設 WeMo 專屬租還區（官網）",
-    "藝術入店範例：謝佩庭《科技幽靈》在北美館 Wild Open Space、余柏霆《十立方公分的殖民》在米窩飯店中山館"
-   ],
-   "watch": "藝術入店合作店家名單在官網 shops / district-map 頁，可看有沒有咖啡廳參與。",
-   "note": "Shopping Design 圖說寫「2026 臺北科技藝術節」，但標題與官網皆為「臺北數位藝術節」，以官網為準。",
-   "link": "https://www.shoppingdesign.com.tw/post/view/13887",
-   "extra_links": [
-    {
-     "t": "2026 臺北數位藝術節官網",
-     "u": "https://festival.dac.taipei/"
-    },
-    {
-     "t": "官網：臺北典藏植物園地圖與參觀資訊",
-     "u": "https://festival.dac.taipei/map/"
-    },
-    {
-     "t": "官網：藝術入店地圖",
-     "u": "https://festival.dac.taipei/district-map/"
-    }
-   ],
-   "pub": "2026-10-30"
-  },
-  {
-   "id": "arabica-shanghai-mesh",
-   "sec": "design",
-   "title": "% Arabica上海店用白色網帶做「隧道」：越南NKAA的179㎡安靜咖啡空間",
-   "orig": "Design Details: The Calming Mesh Tunnel at % Arabica Shanghai",
-   "date": "2026/10/28",
-   "media": "Daily Coffee News",
-   "author": "Daily Coffee News Staff",
-   "tier": "T2",
-   "read": 3,
-   "summary": "Daily Coffee News「Design Details」專欄介紹 % Arabica Shanghai EXPO World：面積 179 平方公尺（1,927 平方英尺），2025 年完工，由越南 Nguyen Khai Architects & Associates（NKAA，主持建築師 Nguyen Quang Khai）設計，攝影 Runzi Zhu。店在商辦大樓之間，設計團隊以「亭子」（pavilion）概念加上品牌哲學，用一系列尺寸、形狀不斷變化的白漆網帶，圍出半透明的隧道，給走進來的人安全、舒適的感覺。網帶鬆鬆地分隔室內外座位，但視線仍彼此相通。兩個相對的入口自然把店分成吧台區和座位區，中間放一張弧形等候長椅當作空間轉換的記號；吧台用聚焦照明，室內座位區掛一盞 Chemex 造型的吊燈。網帶尺寸的變化讓顧客走動時看到的隧道樣子跟著改變；戶外則用格紋花盆種小植物，把座位分組但不封閉。",
-   "why": "這是一個用「一種材料」說完整個空間故事的例子，很適合小店參考：網帶同時是隔間、立面、品牌識別，又不擋視線，比砌牆便宜也比較有彈性。對咖啡館來說，幾個細節可以直接借：兩個入口自然分出吧台／座位區，用一張弧形長椅當等候區和轉場；吧台打重點光、座位區用跟咖啡器具有關的燈具（Chemex 造型吊燈）呼應品牌；戶外用花盆分組座位而不是圍欄。做品牌與空間設計的人也可以看 % Arabica 如何在不同城市維持一致的白色極簡識別，又讓每間店有自己的造型語彙。",
-   "detail": [
-    "專案：% Arabica Shanghai EXPO World，中國上海；179 ㎡（1,927 sq ft），含室內與戶外座位；2025 年完工",
-    "設計：越南 Nguyen Khai Architects & Associates（NKAA），主持建築師 Nguyen Quang Khai；攝影 Runzi Zhu",
-    "材料：白漆網帶（mesh strips），每條尺寸與形狀都不同，層層疊出半透明隧道",
-    "動線：兩個相對入口，把店分成吧台區與座位區，中間弧形等候長椅作為空間轉換",
-    "室內配置對稱，分三層：家具、隧道結構、綠植",
-    "照明：吧台聚焦照明；室內座位區吊掛 Chemex 造型燈",
-    "戶外：家具刻意退居次要；格紋花盆種小植物，分隔座位群組但不封閉"
-   ],
-   "note": "原文只寫「EXPO World」專案名與上海，沒有寫詳細地址或所在商場名稱。",
-   "link": "https://dailycoffeenews.com/2026/10/28/design-details-the-calming-mesh-tunnel-at-arabica-shanghai/",
-   "extra_links": [],
-   "pub": "2026-10-30"
-  },
-  {
-   "id": "glico-running-man-2027",
-   "sec": "design",
-   "title": "道頓堀格力高跑跑人看板11月底熄燈，第七代2027年春登場",
-   "orig": "大阪・道頓堀の「道頓堀グリコサイン」2026年11月末に６代目掲出終了 27年春に７代目へリニューアル",
-   "date": "2026/10/29",
-   "media": "Shopping Design（引述 江崎グリコ株式会社新聞稿）",
-   "author": "劉子維",
-   "tier": "T2",
-   "read": 4,
-   "summary": "江崎格力高 2026/10/14 發布新聞稿：大阪道頓堀的「道頓堀グリコサイン」第六代看板將在 2026 年 11 月底結束掲出，12 月起施工，第七代預定 2027 年春天亮相。第六代 2014 年 10 月啟用，用約 14 萬顆（143,976 顆）LED，高 20 公尺、寬 10.38 公尺，點燈時間為日落後到 24 時。Shopping Design 整理，更新原因是設備老化、零件取得逐年困難，加上 LED 在影像與節能上進步；品牌也把過去稱為「衝線標誌」（ゴールインマーク）的圖案改稱「Glico 跑者」（Glicoのランナー），意思是企業使命沒有終點、要持續往前跑。文章並回顧歷代看板：1935 年 33 公尺霓虹塔、1955 年砲彈型霓虹塔附舞台、1963 年噴水霓虹塔、1972 年田徑場跑道霓虹、1998 年背景放進大阪城等四大地標，以及 2014 年施工期間由綾瀨遙扮成跑者的布幕特別版。",
-   "why": "這是一個活了九十年的品牌符號怎麼「更新但不換臉」的教材：跑者姿勢不變，背景、發光技術、觀看方式一直換；這次連名字都從「衝到終點」改成「持續奔跑」，用改名替老圖像換上新的品牌故事。做品牌、插畫的人可以想：自家的 logo 或吉祥物，哪些元素是不能動的、哪些可以隨季節或活動換裝（像跑者曾穿阪神虎球衣、日本田徑隊服）。對咖啡館來說，施工期間用同尺寸布幕或特別版圖像維持拍照點的做法，也適用在店面整修時的圍籬設計。",
-   "detail": [
-    "時程（官方）：2026 年 11 月底第六代結束；12 月起施工；第七代預定 2027 年春掲出",
-    "第六代規格（官方）：2014 年設置，LED 約 14 萬顆（143,976 顆），高 20.00m × 寬 10.38m，日落後至 24 時點燈；地址大阪市中央區道頓堀1丁目10-4",
-    "跑者標誌（官方）：1920 年誕生，1922 年隨「栄養菓子グリコ」包裝廣為人知；2003 年 4 月被指定為大阪市景觀形成物",
-    "歷代：初代 1935–1943（33m 霓虹塔，6 色變化，1943 年因鐵材供出拆除）；2代 1955–1963（21.75m 砲彈型，附 5.26m 舞台）；3代 1963–1972（噴水霓虹塔，12 噸水、150 支噴嘴、400 盞 12 色燈）；4代 1972–1996（17m × 10.85m，田徑跑道霓虹）；5代 1998–2014（背景為大阪城、海遊館、大阪巨蛋、通天閣）；6代 2014–2026（LED）",
-    "特別版（Shopping Design 整理）：2014 年施工布幕由綾瀨遙扮跑者；2003 年 8 月與 DESCENTE 合作穿阪神虎球衣；2007 年大阪世界田徑錦標賽穿日本代表隊服；2021 年補修則用同尺寸同設計布幕",
-    "第七代的外觀、尺寸、技術規格：官方尚未公開",
-    "施工期間會不會推出限定布幕：尚未公開，Shopping Design 稱要到 11 月底才知道"
-   ],
-   "watch": "11 月底拆除前後，看施工期間圍幕設計與第七代視覺何時公布。",
-   "note": "官方新聞稿沒有提到改名的理由與綾瀨遙特別版，這兩點來自 Shopping Design 的整理；跑者誕生年份官方寫 1920 年，Shopping Design 寫 1922 年首次出現在包裝上，兩者不矛盾。",
-   "link": "https://www.shoppingdesign.com.tw/post/view/13891",
-   "extra_links": [
-    {
-     "t": "江崎グリコ 官方新聞稿（PR TIMES，2026/10/14）",
-     "u": "https://prtimes.jp/main/html/rd/p/000000671.000001124.html"
-    },
-    {
-     "t": "江崎記念館（初代至五代看板模型與 Web-VR）",
-     "u": "https://www.glico.com/jp/enjoy/experience/ezakikinenkan/"
-    }
-   ],
-   "pub": "2026-10-30"
-  },
-  {
-   "id": "kerry-pennsylvania-plant",
-   "sec": "skip",
-   "title": "食品原料大廠 Kerry 在美國賓州開咖啡烘焙萃取廠，年產能 2,200 萬磅",
-   "orig": "Kerry Opens Massive Roasting and Extraction Plant in Pennsylvania",
-   "date": "2026/10/29",
-   "media": "Daily Coffee News",
-   "author": "Howard Bryman",
-   "tier": "T2",
-   "read": 3,
-   "summary": "愛爾蘭食品原料公司 Kerry 9 月在美國賓州 Bethlehem 附近啟用一座 48,600 平方英尺的咖啡烘焙與萃取廠，每年可烘 2,200 萬磅咖啡，有冷熱萃取、濃縮、調配和包裝設備，做的是給即飲咖啡、冷萃、冰品甚至醬料用的咖啡原料，客戶是企業（B2B）。",
-   "why": "離我們很遠，是工業原料生意；唯一值得知道的是，大廠正把咖啡往高蛋白、能量飲、減糖飲品這些方向做。",
-   "detail": [
-    "廠房原屬植物原料商 Martin Bauer Group，Kerry 在 2025 年 4 月以 1,480 萬歐元買下部分資產。",
-    "目前員工超過 50 人。"
-   ],
-   "link": "https://dailycoffeenews.com/2026/10/29/kerry-opens-massive-roasting-and-extraction-plant-in-pennsylvania/",
-   "pub": "2026-10-30"
-  },
-  {
-   "id": "breville-spiral-luxe",
-   "sec": "skip",
-   "title": "Breville 推家用自動手沖機 Spiral Luxe：Barista Magazine 試用",
-   "orig": "Test Drive: The Spiral Luxe Auto Pour Over by Breville",
-   "date": "2026/10/16",
-   "media": "Barista Magazine",
-   "author": "Sarah Allen",
-   "tier": "T2",
-   "read": 5,
-   "summary": "Barista Magazine 編輯 Sarah Allen 試用 Breville 新的家用自動手沖機 Spiral Luxe。她說這台機器傳達的訊息是「你不用會沖，我來」，對不會沖咖啡的她來說，可能比會沖的家人更有吸引力。",
-   "why": "是家用器材的開箱，對店裡工作沒影響；客人問起「自動手沖機好不好用」時知道有這台就好。",
-   "detail": [
-    "文章是個人試用心得，不是對照測試。"
-   ],
-   "note": "原文是使用心得，沒有萃取數據。",
-   "link": "https://www.baristamagazine.com/test-drive-the-spiral-luxe-auto-pour-over-by-breville/",
-   "pub": "2026-10-30"
-  },
-  {
-   "id": "kilo-coffee-dallas",
-   "sec": "skip",
-   "title": "達拉斯新店 Kilo Coffee：冷凍豆庫、每份 15 克，手沖分成三種風味路線",
-   "orig": "Kilo Coffee Weighs Every Detail at New Dallas Cafe",
-   "date": "2026/10/28",
-   "media": "Daily Coffee News",
-   "author": "",
-   "tier": "T2",
-   "read": 4,
-   "summary": "9 月在達拉斯開幕的 Kilo Coffee，把熟豆以單份 15 克分裝進小瓶冷凍保存，目標隨時備有 8 到 10 支單品。慢沖吧台把豆子分成三類：Expressive（特殊後製、風味鮮明）、Refined（稀有或高分批次）、Balanced（熟悉、舒服的單品和配方），讓沒喝過手沖的客人也能從熟悉的開始。",
-   "why": "離我們很遠，但「把手沖菜單分成三種風味路線」是很好借的點子：客人不用看懂產區和處理法，只要選想喝哪一種感覺。",
-   "detail": [
-    "吧台設備：Meticulous 義式機、Weber Workshops EG-1 磨豆機、Orea Z1 濾杯。",
-    "熟豆向 Onyx Coffee Lab 以 5 磅包裝採購，再分裝冷凍。"
-   ],
-   "link": "https://dailycoffeenews.com/2026/10/28/kilo-coffee-weighs-every-detail-at-new-dallas-cafe/",
-   "pub": "2026-10-29"
-  },
-  {
-   "id": "nb-coffee-sneaker",
-   "sec": "skip",
-   "title": "New Balance 和 Todd Snyder 出咖啡色球鞋：Espresso 和 Milk 兩色",
-   "orig": "New Balance And Todd Snyder Team Up For A New Coffee Sneaker",
-   "date": "2026/10/28",
-   "media": "Sprudge",
-   "author": "Zac Cadwalader",
-   "tier": "T3",
-   "read": 2,
-   "summary": "New Balance 和設計師品牌 Todd Snyder 推出「Coffee Pack」，以 T500 網球鞋為底，出 Espresso（深咖啡色毛面麂皮）和 Milk（奶油色麂皮）兩色，售價 130 美元。",
-   "why": "純粹好玩的周邊新聞；咖啡元素越來越常出現在時尚聯名裡。",
-   "detail": [
-    "Nike 在 2021 年也出過同名的「Coffee Pack」系列。"
-   ],
-   "link": "https://sprudge.com/new-balance-and-todd-snyder-team-up-for-a-new-coffee-sneaker-1524009.html",
-   "pub": "2026-10-29"
-  },
-  {
-   "id": "third-wave-water-10",
-   "sec": "skip",
-   "title": "沖煮用礦物質包 Third Wave Water 滿 10 年，和 Onyx 推紀念禮盒",
-   "orig": "Third Wave Water Celebrates A Decade Of Better Coffee",
-   "date": "2026/10/27",
-   "media": "Sprudge（品牌新聞稿）",
-   "author": "",
-   "tier": "T3",
-   "read": 2,
-   "summary": "讓蒸餾水變成沖煮用水的礦物質包 Third Wave Water，2016 年 10 月 27 日在芝加哥上市，今年滿 10 年，推出限量紀念禮盒，內含 Onyx Coffee Lab 的咖啡和四盒不同礦物質配方。",
-   "why": "品牌新聞稿，參考就好。但它提醒一件事：水是沖煮變數之一，店裡的濾水和水質也值得定期檢查。",
-   "detail": [],
-   "note": "這是品牌自己提供的新聞稿。",
-   "link": "https://sprudge.com/third-wave-water-celebrates-a-decade-of-better-coffee-with-limited-edition-anniversary-box-featuring-onyx-coffee-lab-1530132.html",
-   "pub": "2026-10-29"
-  },
-  {
-   "id": "milksha-bito-rebrand",
-   "sec": "design",
-   "title": "迷客夏 20 年最大品牌升級：Bito 重做識別，信義示範店 10/28 開幕",
-   "orig": "",
-   "date": "2026/10/28",
-   "media": "Shopping Design",
-   "author": "",
-   "tier": "T2",
-   "read": 5,
-   "summary": "手搖飲品牌迷客夏（milksha）為了全球布局，推出創立 20 年來最大規模的品牌升級「milksha 3.0」，品牌識別、門市空間、產品和包裝一起換。品牌識別由設計團隊 Bito 操刀，另外找了同樣來自台南的印花設計品牌「錦源興」設計專屬印花窗貼。首間「迷客夏全球示範店」在台北市信義區松山路，2026 年 10 月 28 日開幕，作為之後在全球拓點的範本。",
-   "why": "這是一個很完整的飲料品牌改版案例：從大家最熟的那隻「牛」出發，不換掉辨識度，而是修圓曲線、換字形、加上動態和聲音。對做品牌設計的人，可以看「保留什麼、改什麼」；對店裡，杯身、杯套、窗貼這些小地方怎麼延伸同一套視覺語言，是我們做包裝和菜單時可以參考的。",
-   "action": "路過信義區可以去示範店看看杯身、杯套和窗貼印花怎麼用同一套圖樣串起來。",
-   "detail": [
-    "Bito 保留原 logo 裡的「牛」，讓曲線更圓潤，搭配更有人文感的字形，並把風、草的意象融進筆畫：尖角呼應草，收尾比較柔和。",
-    "動態識別讓字標「milksha」像草一樣隨風搖擺，延伸成一套「聲音具象化」的識別系統。",
-    "用陽光穿過樹葉縫隙的「光漏」意象做成多款圖樣，用在杯身、杯套等包裝。",
-    "品牌動畫用手繪逐格繪製，配上大自然環境音和柔和的 Jingle。",
-    "新理念是「為了你嚴選每一杯」；同步推出以「娜杯紅茶」為基底的「娜杯糖燻奶霜」，頂層用乳牛斑點裝飾。"
-   ],
-   "note": "內容來自設計媒體報導與品牌、設計團隊說法。",
-   "link": "https://www.shoppingdesign.com.tw/post/view/13898",
-   "pub": "2026-10-29"
-  },
-  {
-   "id": "tainan-art-biennale-2026",
-   "sec": "design",
-   "title": "首屆臺南藝術雙年展 10/31 開展：32 個展館散在全城，展到明年 3/1",
-   "orig": "",
-   "date": "2026/10",
-   "media": "Bella 儂儂（引述臺南市美術館）",
-   "author": "",
-   "tier": "T2",
-   "read": 6,
-   "summary": "第一屆「臺南藝術雙年展」主題「迴圈．超展開」，2026 年 10 月 31 日到 2027 年 3 月 1 日，官方確認有 16 個核心展館和 16 個衛星展館，把臺南市美術館、臺灣文學館、司法博物館、臺南孔廟等場域串起來。共有 12 國、85 組藝術家與創作團隊，合計 93 位藝術家和 3 個文件展，由 7 位策展人各自發展一條「迴圈」：被消逝、環．境、歷史、集結、再生、風景、移動。",
-   "why": "這檔最適合做設計的人：其中一條迴圈重看 1895 年到 1960 年代的臺灣美術與設計史，名單有石川欽一郎、郭雪湖、顏水龍、廖未林、龍思良，以及中華民國設計協會，是平常很難一次看到的台灣設計史材料。展場散在古蹟、戲院、廟宇和街道，排一個南下的休假日邊走邊看，也順便逛台南的咖啡館。",
-   "detail": [
-    "展期：2026/10/31–2027/3/1；售票透過 ibon。",
-    "有官方「藝術護照」，可在展期內參觀展館，並享超過百家合作店家優惠。",
-    "搭配限定版 NFC「巷仔Niau」，走訪各迴圈相關場域用手機感應收集「迴圈圈」。",
-    "建築師藤本壯介也在藝術家名單內；湯德章紀念公園的作品是報導中關注度最高的一件。",
-    "國際藝術家來自澳洲、印度、尼泊爾、越南、英國等地。"
-   ],
-   "note": "票價這篇報導沒寫，以臺南市美術館和 ibon 公告為準。",
-   "link": "https://www.bella.tw/articles/movies&culture/60058/2026-tainan-art-biennale-unfolding-circuits-guide",
-   "pub": "2026-10-29"
-  },
-  {
-   "id": "nishizawa-setouchi-observatory",
-   "sec": "design",
-   "title": "西澤立衛在垃圾掩埋場蓋了一座橘色觀景圓錐：瀨戶內「藝術與產業」首屆",
-   "orig": "Luminous viewpoint by Ryue Nishizawa rises within Japanese landfill site",
-   "date": "2026/10/28",
-   "media": "Dezeen",
-   "author": "",
-   "tier": "T2",
-   "read": 4,
-   "summary": "SANAA 共同創辦人西澤立衛在愛媛縣東溫市的回收處理廠 Oono Associates，做了一座名為「Observatory」的橘色圓錐觀景台，直徑 33 公尺、高 4 公尺，尺度模仿一座人造小丘，讓民眾俯看平常不開放的掩埋場。作品屬於首屆「瀨戶內藝術與產業 2026」（Setouchi Art and Industry 2026）的〈Landscapes of Waste〉展，由妹島和世監修，展期到 10 月 31 日，分布在岡山與愛媛的 7 個產業場域。",
-   "why": "空間藝術的有趣做法：不是在美術館裡展，而是把工廠、掩埋場這些封閉的地方打開，讓觀眾換上工作服、搭專車進場，自己也成為風景的一部分。對店裡來說，是「把後台變成體驗」的思路，例如讓客人看見烘豆或生豆處理的過程。",
-   "detail": [
-    "橘色是刻意選的，用來和掩埋場防滲布的藍綠色、遠方地景形成對比。",
-    "觀眾必須搭 Suzuko Yamada Architects 設計的巴士進場，並穿上他們設計的工作服；巴士站由 Shingo Masuda + Katsuhisa Otsubo 設計。",
-    "其他場域包括製鹽廠、紡織廠、造船廠和電池製造商。",
-    "主辦單位是日本產業藝術財團（Japan Industrial Art Foundation）。"
-   ],
-   "watch": "這是首屆，10/31 結束，之後是否續辦值得關注。",
-   "link": "https://www.dezeen.com/2026/10/28/ryue-nishizawa-viewpoint-setouchi-art-industry/",
-   "pub": "2026-10-29"
-  },
-  {
-   "id": "used-roaster-checklist",
-   "sec": "industry",
-   "title": "買二手烘豆機前要問的 10 個問題；美國二手平台一年賣出 65 台",
-   "orig": "Questions to Ask Before Buying a Used Coffee Roaster",
-   "date": "2026/10/28",
-   "media": "Daily Coffee News（CoffeeTec 供稿）",
-   "author": "",
-   "tier": "T2",
-   "read": 6,
-   "summary": "二手烘豆機平台 CoffeeTec 整理買家最常問的 10 個問題和業界建議，並公布自家一年的交易數據：2025 年 9 月到 2026 年 8 月共 59 個刊登、賣出 65 台烘豆機。2026 年 1–8 月賣出 44 台，比 2025 年同期的 6 台大增；其中 5 到 20 公斤以下的中型機從 0 台增加到 16 台，成長最多。",
-   "why": "小店自己烘豆，常從二手機開始。文章最有用的是檢查清單：先要保養紀錄、請不相關的技師檢查、預算要留給安裝、排煙和運費。不過這是二手平台自己的文章和數據，「需求大增」的結論要打個折看。",
-   "detail": [
-    "10 個常見問題包括：沒有保固會不會變成無底洞、能不能看實機試烘、零件和手冊找不找得到、誰安裝誰維修、多老算太老、搬運和排煙管線、後燃器或排放法規的隱藏成本、需要多大的容量。",
-    "致命缺陷：鑄件有裂痕修不好，直接放棄。",
-    "容量依「現在」的產量買，不要依「希望未來」的產量買。",
-    "價格帶：成交量幾乎都在 1 萬美元以下和 1 萬到 5 萬美元兩段；10 萬美元以上只賣出 1 台，是 45 公斤的 Probat，售價 14.5 萬美元。",
-    "全站訂單一年 503 件；全站訂購量年增 80%、完成結帳數年增 94%。"
-   ],
-   "note": "作者為二手設備平台 CoffeeTec，屬廠商觀點，數據也來自該平台。",
-   "link": "https://dailycoffeenews.com/2026/10/28/questions-to-ask-before-buying-a-used-coffee-roaster/",
-   "pub": "2026-10-29"
-  },
-  {
-   "id": "kenya-flavor-map",
-   "sec": "fun",
-   "title": "肯亞咖啡不只黑醋栗？300 位杯測師要評 500 支豆，做全國風味地圖",
-   "orig": "New Flavor Map Seeks to Center Local Voices in Kenyan Coffee",
-   "date": "2026/10/28",
-   "media": "Fresh Cup（引述聯合國糧農組織 FAO）",
-   "author": "",
-   "tier": "T2",
-   "read": 5,
-   "summary": "「五十年來，肯亞咖啡總是被同樣三個詞形容：黑醋栗、明亮、酸。」奈洛比 Spring Valley Coffee 老闆 Ritesh Doshi 說。11 月 14–16 日的 Kenya Coffee Flavor & Origin Expo，約 300 位專業杯測師將評鑑最多 500 支肯亞咖啡，結果會做成公開的全國咖啡風味地圖，預計 2027 年發布。主辦是肯亞咖啡局、FAO 肯亞辦公室和 Kenya Coffee Platform。",
-   "why": "跟客人介紹肯亞豆時，我們也常只講「黑醋栗、明亮」。這個計畫提醒我們，肯亞也有 Mount Elgon 的日曬、Ruiru 的厭氧批次。下次杯測肯亞豆，試著用自己的詞描述，不要被刻板印象帶著走。",
-   "detail": [
-    "杯測評鑑在 11 月 15–16 日，國內外專業杯測師可免費報名。",
-    "參與者包括四屆肯亞咖啡師冠軍、2021 世界咖啡師大賽決賽選手 Martin Shabaya，以及 Q Grader Edwin Mwangi。",
-    "根據肯亞 2024–2029 咖啡發展策略，2020–2021 年約 95% 的肯亞咖啡以生豆出口。",
-    "肯亞農業與食品管理局資料：咖啡館從 2019 年的 231 家增加到 2023 年的 791 家。",
-    "背景：肯亞咖啡業在英國殖民時期發展，非洲農民一度被限制種植，1930 年代才開始有限度開放。"
-   ],
-   "watch": "2027 年風味地圖發布後，看看描述詞會怎麼改變。",
-   "link": "https://freshcup.com/new-flavor-map-seeks-to-center-local-voices-in-kenyan-coffee/",
-   "pub": "2026-10-29"
-  },
-  {
-   "id": "yelp-fake-reviews",
-   "sec": "food",
-   "title": "灌假評論的代價：被 Yelp 掛警示的餐廳，來客數掉 8%",
-   "orig": "Even for Desperate Restaurants, Fake Reviews Just Aren't Worth It",
-   "date": "2026/10/28",
-   "media": "Eater（引述 George Mason 大學研究）",
-   "author": "",
-   "tier": "T2",
-   "read": 5,
-   "summary": "一篇工作論文分析被 Yelp 標記「刷評論」的商家：2023 年以來超過 4,900 家被掛上「Consumer Alert」警示橫幅（為期 90 天）。研究者、George Mason 大學會計系助理教授 Yi Cao 把 Yelp 資料和實際人流資料交叉比對，發現被標記的餐廳來客數下降 8%，節慶期間掉得更多，影響也比 90 天警示期更長。",
-   "why": "台灣主要是 Google 評論，不是 Yelp，但道理一樣：用折扣換五星、請人寫好評，被抓到的代價遠大於好處，而平台偵測 AI 寫的評論越來越準。我們能做的是把服務做好，並且認真回覆真實評論。",
-   "detail": [
-    "Yelp 的判斷大量依賴消費者和業者檢舉，也有演算法篩檢疑似 AI 生成的評論文字。",
-    "節慶前後是客人最常查評論的時候，被掛警示的傷害也最大。"
-   ],
-   "note": "Eater 文章只節錄研究重點，論文全文未讀；研究以美國 Yelp 為對象。",
-   "link": "https://www.eater.com/dining-out/996325/restaurants-fake-yelp-reviews-penalties",
-   "pub": "2026-10-29"
   }
  ],
  "qa": [
