@@ -116,12 +116,13 @@ Google Drive `read_file_content`，file id 見 sources.json（試算表名稱「
 ## 10. 檢查
 1. `python3 -c "import json;json.load(open('data.json'))"` 能讀。
 2. 每則都有必要欄位、`id` 不重複、`weekly` 的 id 都存在。
-3. 在 repo 目錄開 `python3 -m http.server 8765`，用 Playwright 開 http://localhost:8765/ ，先在 localStorage 設 `k-name` 為 `"測試"`，確認沒有 pageerror、列表出現新文章。
-4. 數字和原文再對一次。
+3. 數字和原文再對一次。
+（畫面檢查改在發佈後做，見第 11 步。不要在本機架 http.server、也不要在 localStorage 設假名字：2026/12/4 這樣做被系統安全判斷擋下。）
 
 ## 11. 發佈
 - `git add -A`、commit（訊息例：「第 3 期：…」），`git push origin main`。
 - 每 20 秒 curl 一次 https://72es.github.io/cotori/data.json ，直到 `edition.no` 更新，最多等 3 分鐘。
+- 上線後等 3 分鐘，做畫面檢查（2026/12/4 Ben 定案）：用 Playwright 直接開正式網站 https://72es.github.io/cotori/ （不設讀者名字），確認沒有 pageerror、首頁顯示新期數，幾則新文章的標題關鍵字有出現在頁面上。有錯就修 data.json 再 push，再檢查一次。
 
 ## 12. 回報
 用幾句話說：本期幾則、重點是什麼、回答了哪幾題、有沒有抓不到的來源、有沒有需要 Ben 決定的事。
