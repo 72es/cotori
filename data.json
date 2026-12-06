@@ -1,17 +1,16 @@
 {
  "edition": {
-  "id": "2026-12-06",
-  "no": 37,
-  "date": "2026-12-06",
-  "label": "12月6日 週日"
+  "id": "2026-12-07",
+  "no": 38,
+  "date": "2026-12-07",
+  "label": "12月7日 週一"
  },
  "intro": "第 {n} 期 cotori，傳送咖啡新知。按星星與留言回饋，讓 cotori 新知搜羅更準確；留言提問的，下一期就回答。",
  "keys": [
-  "越南前 11 月咖啡出口量多 18.3%，但均價跌兩成、出口值反減 5.4%，產地價格已從高點回落。",
-  "Keurig Dr Pepper 已買下 JDE Peet's，Peet's、Jacobs 等咖啡品牌將在 2027 年初分拆成獨立的 Global Coffee Co.。",
-  "低因濃縮 30 分鐘後反應變快？31 人、無對照組的小研究，證據還很弱。",
-  "路易莎白霧時光進駐高雄鹽埕圖書館；明年元旦小吃漲價潮，牛腱心一年漲三次。",
-  "ARTs：幾米原作首度赴泰在曼谷展到 1/28；藤本壯介〈打開的環〉台南湯德章公園啟用；Refik Anadol 的 AI 莫內睡蓮在倫敦皮卡迪利大螢幕，首映傳取消。"
+  "「咖啡讓鐵吸收少 39%」出自 1983 年研究：先喝咖啡、一小時後再吃飯才沒影響，飯後一小時喝照樣打折。",
+  "Julius Meinl 史上最大收購，買下義大利兩家咖啡公司；Caribou 關掉喬治亞 10 家兩年內新開的得來速。",
+  "日本單人家庭占 41.4%，餐廳改裝迎一人客；王品、瓦城等餐飲集團搶進冷凍零售。",
+  "ARTs：屏東落山風藝術季開展到 3/1；the MEDIAN《不可能物件》免費展到 12/24；邁阿密巴塞爾為市場復甦年收尾；《文訊》要搬家，童子賢捐 1,200 萬。"
  ],
  "weekly": null,
  "sections": [
@@ -41,6 +40,747 @@
   }
  ],
  "items": [
+  {
+   "id": "julius-meinl-daroma-neronobile-italy-2026",
+   "sec": "industry",
+   "title": "維也納老牌 Julius Meinl 史上最大收購：買下義大利 Daroma、Neronobile，擠進義大利餐飲用咖啡前五",
+   "orig": "Julius Meinl Coffee Group completes largest acquisition in its history",
+   "date": "2026/11/26",
+   "media": "Pulse 2.0、Vienna.at（引述 Julius Meinl 公告）",
+   "author": "",
+   "tier": "T2",
+   "read": 4,
+   "summary": [
+    "1862 年在維也納創立的 Julius Meinl 咖啡集團 11 月 26 日宣布，完成收購兩家義大利咖啡公司的事業：做飯店、餐廳、咖啡館（HoReCa）供豆的烘豆商 Daroma，以及做咖啡膠囊的 Neronobile。公司說這是集團史上最大的一筆收購，收購價沒有公開。",
+    {
+     "table": {
+      "cap": "這筆收購的規模",
+      "cols": [
+       "項目",
+       "內容"
+      ],
+      "rows": [
+       [
+        "新增年營收",
+        "約 3,200 萬歐元"
+       ],
+       [
+        "新增咖啡量",
+        "每年約 1,500 公噸"
+       ],
+       [
+        "占集團營收",
+        "約 9%（集團 2025 年營收 3.51 億歐元）"
+       ],
+       [
+        "收購後地位",
+        "公司自稱進入義大利 HoReCa 咖啡供應商前五"
+       ],
+       [
+        "新名稱",
+        "併入 Julius Meinl Italia"
+       ]
+      ]
+     }
+    },
+    "這筆交易其實醞釀了一陣子：Julius Meinl 從 2025 年起就以租賃方式經營這兩家公司，期間把流程改成集團的品質標準，生豆採購也換成集團自己的「Responsibly Selected Coffee」計畫；公司說兩家公司現在採購的咖啡，都來自 Global Coffee Platform 認可的永續計畫農友。公司也表示還在找下一個收購對象，特別是年營收 500 萬到 5,000 萬歐元、能補強既有市場或幫它走向國際的區域型烘豆商。"
+   ],
+   "why": "這是歐洲咖啡業「大廠收中型烘豆商」的又一例：買的不是品牌名氣，而是餐廳、咖啡館的供豆合約和膠囊產能。對我們來說，觀察重點是業務用咖啡（店家、飯店）這塊市場越來越集中，大集團靠規模壓採購成本、統一永續認證；小型烘豆商要嘛被收、要嘛得靠風味和服務做出差異。跟熟客聊到「為什麼咖啡館用的豆子越來越像」時，這是個好例子。",
+   "detail": [
+    "集團規模｜約 1,200 名員工、70 國、逾 5 萬家飯店咖啡館餐廳",
+    "收購目標｜年營收 500 萬–5,000 萬歐元的區域烘豆商",
+    "交易顧問｜DC Advisory 財務、Freshfields 法律、PwC 查核"
+   ],
+   "note": "World Coffee Portal 以美元換算寫「3,500 萬美元淨銷售、約占 2025 年營收 10%」，和公司歐元數字（3,200 萬歐元、約 9%）是換算與四捨五入差異。DCN 週報寫「約 150 萬公斤」，即 1,500 公噸。Julius Meinl 原始新聞稿（PR Newswire／Morningstar）擋自動程式，未讀到原文，改用兩家媒體交叉核對。",
+   "link": "https://pulse2.com/julius-meinl-acquires-daroma-and-neronobile-adding-e32-million-in-net-sales/",
+   "extra_links": [
+    {
+     "t": "Vienna.at：Julius Meinl 買下義大利兩家咖啡公司",
+     "u": "https://www.vienna.at/viennese-coffee-giant-julius-meinl-buys-two-companies-in-italy/11619755"
+    },
+    {
+     "t": "World Coffee Portal：164 年來最大收購",
+     "u": "https://www.worldcoffeeportal.com/news/julius-meinl-completes-largest-acquisition-in-its-164-year-history/"
+    },
+    {
+     "t": "DCN 週報（12/4，含 Weber REN、Fairtrade Fairer Futures）",
+     "u": "https://dailycoffeenews.com/2026/12/04/weekly-coffee-news-new-from-weber-workshops-fairtrades-fairer-futures/"
+    }
+   ],
+   "pub": "2026-12-07"
+  },
+  {
+   "id": "biocuba-cafe-record-vs-cuba-coffee-shortage",
+   "sec": "industry",
+   "title": "古巴合資咖啡公司喊產量創新高，國內卻還是買不到咖啡：半公斤黑市價最高 1,800 披索",
+   "orig": "BioCuba Café presume de producción récord, pero Cuba sigue sin garantizar café a consumidores nacionales",
+   "date": "2026/12/05",
+   "media": "CiberCuba（引述古巴官方《Venceremos》、美國農業部）",
+   "author": "",
+   "tier": "T3",
+   "read": 4,
+   "summary": [
+    "古巴與義大利合資的 BioCuba Café 在關塔那摩舉辦的第五屆 BioCuba 展上宣布：2026 年要供應國內 1,300 萬包咖啡，比 2025 年的近 500 萬包多一倍多，合作農友完成了 105% 的採收計畫。公司總裁 Michele Curto 說它是古巴第一個以本國貨幣賣咖啡的生產者，價格是市面最便宜的。",
+    "但古巴的咖啡供應數字很難看。CiberCuba 整理的資料如下：",
+    {
+     "table": {
+      "cap": "古巴咖啡：公司說法 vs. 全國狀況",
+      "cols": [
+       "項目",
+       "數字"
+      ],
+      "rows": [
+       [
+        "BioCuba 國內供應",
+        "2025 年近 500 萬包 → 2026 年計畫 1,300 萬包"
+       ],
+       [
+        "2025 上半年全國產量",
+        "2,887 公噸，只達計畫 23.7%"
+       ],
+       [
+        "全國年需求估計",
+        "約 24,000 公噸"
+       ],
+       [
+        "美國農業部估 2025/26 產量",
+        "約 6,000 公噸"
+       ],
+       [
+        "1960 年代初年產量",
+        "超過 60,000 公噸"
+       ],
+       [
+        "黑市價格",
+        "半公斤 1,500–1,800 披索"
+       ]
+      ]
+     }
+    },
+    "報導也提到：今年 6 月古巴食品工業部長承認哈瓦那一整年只配給過一輪咖啡；維拉克拉拉一家烘焙廠因為沒有生豆，改烘玉米、高粱和米來替代；2025 年 10 月颶風 Melissa 重創東部咖啡產區。BioCuba Café 成立於 2023 年，股東包括古巴農林企業集團與義大利 Lavazza 家族的基金會，出口到 40 多個國家，2027 年計畫參加 World Coffee 2027 推廣。"
+   ],
+   "why": "這是「出口亮眼、國內喝不到」的典型案例：產地把好豆拿去賺外匯，本地人只能喝摻料的咖啡。客人問古巴咖啡時可以聊：古巴曾年產 6 萬噸以上，現在不到十分之一，東部（占全國產量 92%）是主要產區；也能順便帶到我們熟悉的「產地國內消費」話題，像肯亞國內消費十年從 1% 升到 4%。",
+   "detail": [
+    "三個內銷品牌｜Santiago 510、Guantánamo 155、Granma 50",
+    "東部產區｜占古巴全國咖啡產量 92%",
+    "2027 計畫｜循環經濟、農業生態、永續旅遊"
+   ],
+   "note": "CiberCuba 是在海外、對古巴政府批判立場鮮明的媒體，文末註明「由 AI 協助生成或編輯，經編輯審閱」；BioCuba 的數字引自古巴官方《Venceremos》報導。「包」的重量原文沒寫。",
+   "link": "https://www.cibercuba.com/noticias/2026-12-05-u1-e209363-s27061-nid347453-biocuba-cafe-presume-produccion-record-cuba-sigue",
+   "extra_links": [
+    {
+     "t": "World Coffee Portal：Bio Cuba Café 如何重建古巴咖啡業（背景）",
+     "u": "https://www.worldcoffeeportal.com/feature/how-bio-cuba-cafe-is-rebuilding-cubas-coffee-industry/"
+    }
+   ],
+   "pub": "2026-12-07"
+  },
+  {
+   "id": "coffee-iron-absorption-39pct-timing-morck-1983",
+   "sec": "science",
+   "title": "「咖啡讓鐵吸收少 39%」出處是 1983 年研究：飯前 1 小時喝沒影響，飯後 1 小時喝照樣打折",
+   "orig": "Inhibition of food iron absorption by coffee",
+   "date": "2026/12/06",
+   "media": "三立新聞（引述營養師蕭瑋霖）；原始研究 American Journal of Clinical Nutrition",
+   "author": "",
+   "tier": "T1",
+   "read": 3,
+   "summary": [
+    "三立新聞 12 月 6 日報導，營養師蕭瑋霖提醒喝咖啡不要配補鐵保健品或甲狀腺素藥物，因為「一杯咖啡會讓那一餐的鐵吸收下降 39%」，茶更高達 64%，建議喝咖啡和正餐、服藥間隔一小時。",
+    "39% 和 64% 這兩個數字有出處：1983 年 Morck、Lynch、Cook 發表在《美國臨床營養學期刊》的研究。研究用雙同位素法測鐵質充足的受試者，結論如下：",
+    {
+     "table": {
+      "cap": "1983 年研究結果（非血基質鐵）",
+      "cols": [
+       "情境",
+       "鐵吸收"
+      ],
+      "rows": [
+       [
+        "漢堡餐配一杯咖啡",
+        "少 39%"
+       ],
+       [
+        "漢堡餐配一杯茶",
+        "少 64%"
+       ],
+       [
+        "半純化標準餐（無飲料）",
+        "5.88%"
+       ],
+       [
+        "半純化標準餐配滴濾咖啡",
+        "1.64%"
+       ],
+       [
+        "半純化標準餐配即溶咖啡",
+        "0.97%"
+       ],
+       [
+        "即溶咖啡濃度加倍",
+        "0.53%"
+       ],
+       [
+        "飯前 1 小時喝咖啡",
+        "沒有下降"
+       ],
+       [
+        "飯後 1 小時喝咖啡",
+        "和同時喝一樣下降"
+       ]
+      ]
+     }
+    },
+    "所以「隔一小時」要看順序：研究裡是「先喝咖啡、一小時後才吃飯」才沒影響；吃完飯一小時才喝，抑制程度和配餐一起喝一樣。研究也發現抑制作用跟咖啡濃度有關，越濃影響越大。"
+   ],
+   "why": "客人常問「飯後來杯咖啡會不會影響吸收」。比較準確的說法是：對一般人影響有限，但缺鐵、正在補鐵、素食者或孕期的人，咖啡最好在飯前一小時喝，而不是飯後一小時；補鐵劑和咖啡錯開。這個研究講的是蔬菜、豆類裡的「非血基質鐵」。甲狀腺藥物的服用時間請客人照醫師或藥師指示，不要由我們給建議。",
+   "action": "把「先咖啡、一小時後再吃飯」這個順序記下來，客人問到時用這句回答，別說成「飯後隔一小時就好」。",
+   "detail": [
+    "研究對象｜鐵質充足的受試者，雙同位素法",
+    "受影響的鐵｜非血基質鐵（植物性、補充劑）",
+    "濃度效應｜即溶咖啡加倍濃度，吸收再降到 0.53%",
+    "維生素 C｜營養師建議搭配可幫助植物性鐵吸收"
+   ],
+   "note": "三立的報導沒有寫出研究出處和「飯後一小時仍會抑制」這個結果，是我們對照 PubMed 摘要補上的。研究是 1983 年的小型實驗，結果屬單餐吸收率，不等於長期會缺鐵。",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/6402915/",
+   "extra_links": [
+    {
+     "t": "三立新聞：喝咖啡別配「這保健品」！效果大降39%",
+     "u": "https://www.setn.com/news/1950297"
+    }
+   ],
+   "pub": "2026-12-07"
+  },
+  {
+   "id": "naples-coffee-culture-day-caffe-sospeso-1210",
+   "sec": "fun",
+   "title": "12 月 10 日是拿坡里咖啡文化日，也是「待用咖啡日」：市政廳要表揚老咖啡館和烘豆職人",
+   "orig": "Naples celebrates its coffee culture on 10 December",
+   "date": "2026/12/05",
+   "media": "inITALY",
+   "author": "Redazione",
+   "tier": "T3",
+   "read": 2,
+   "summary": "義大利拿坡里市政府 12 月 10 日（週四）上午 11 點，在市政廳 Palazzo San Giacomo 議事廳舉行「拿坡里咖啡文化日」典禮，表揚保存、推廣這項傳統的店家、職人和公眾人物，包括手工烘豆商與歷史咖啡館，例如 Gran Caffè Gambrinus。這個節日 2023 年設立，固定在 12 月 10 日，同一天也是國際人權日和「待用咖啡日」（Suspended Coffee Day）。待用咖啡（caffè sospeso）是拿坡里的老習慣：多付一杯的錢，留給付不起的人。典禮出席者包括作家 Maurizio de Giovanni、人類學家 Marino Niola，以及咖啡講師、咖啡師等業界人士。",
+   "why": "拿坡里市政府把咖啡當成「文化遺產＋就業＋觀光」來經營，是很好的聊天題材。待用咖啡這個概念台灣也有店家在做，12/10 前後可以跟客人聊聊它的由來；店裡要不要做類似的活動，是另一回事，可以先當成故事分享。",
+   "detail": [
+    "時間｜2026/12/10（四）11:00",
+    "地點｜拿坡里市政廳 Palazzo San Giacomo 議事廳",
+    "設立年份｜2023 年"
+   ],
+   "link": "https://www.initaly.it/en/articolo/napoli-celebra-la-cultura-del-caff-il-10-dicembre-46130",
+   "extra_links": [
+    {
+     "t": "維基百科：Caffè sospeso（待用咖啡）",
+     "u": "https://en.wikipedia.org/wiki/Caff%C3%A8_sospeso"
+    }
+   ],
+   "pub": "2026-12-07"
+  },
+  {
+   "id": "weber-workshops-ren-matcha-maker",
+   "sec": "fun",
+   "title": "磨豆機品牌 Weber Workshops 做了一台抹茶器 REN：先篩粉進水，再用黃銅旋鈕上下壓打",
+   "orig": "The REN Matcha Maker Swaps Wrist Flicks for a Brass Knob",
+   "date": "2026/11/30",
+   "media": "Yanko Design；Daily Coffee News 週報",
+   "author": "",
+   "tier": "T3",
+   "read": 3,
+   "summary": [
+    "以高價磨豆機、手沖器材出名的美國 Weber Workshops 推出手動抹茶器 REN。DCN 週報說它 11 月 27 日在日本系島發表，是創辦人 Douglas Weber 和日本茶公司 En Tea 的丸若裕俊（Hirotoshi Maruwaka）合作，靈感來自 Weber 的手沖器 Bird。",
+    "做法和傳統茶筅相反：先倒水，再把篩網架在杯口，轉動羊毛氈壓片，把抹茶粉壓過不鏽鋼篩網落進水裡（篩網旁有三個孔讓蒸氣排出）；接著換上攪拌蓋，上下按壓黃銅旋鈕，帶動不鏽鋼攪拌頭旋轉，不會刮到杯壁。打完可以直接拿同一個硼矽玻璃杯喝。組裝後高度不到 4 吋，另有帶嘴的倒杯和一組 5 個標準杯給咖啡館用，攪拌蓋可以換杯使用，但每杯還是得各自打。"
+   ],
+   "why": "抹茶在咖啡館菜單越來越常見，大家卡在「茶筅打得穩不穩」。REN 的思路是把手腕技巧換成固定動作，讓每杯一致，這和咖啡界用器材降低變因的邏輯一樣。目前是三百多美元的器材，比較像參考：店裡如果做抹茶飲，先把「先篩粉、水溫、打的時間」這幾個變因固定下來。",
+   "detail": [
+    "售價｜DCN 寫 320 美元；Yanko Design 寫美國售價 325 美元",
+    "材質｜羊毛氈壓片、不鏽鋼篩網與攪拌頭、黃銅旋鈕、硼矽玻璃",
+    "合作｜En Tea 丸若裕俊"
+   ],
+   "note": "兩家媒體的售價差 5 美元，可能是不同時間或含不含配件，原文都沒說明；官方頁面未讀取。",
+   "link": "https://www.yankodesign.com/2026/11/30/the-ren-matcha-maker-swaps-wrist-flicks-for-a-brass-knob/amp/",
+   "extra_links": [
+    {
+     "t": "DCN 週報：New from Weber Workshops",
+     "u": "https://dailycoffeenews.com/2026/12/04/weekly-coffee-news-new-from-weber-workshops-fairtrades-fairer-futures/"
+    }
+   ],
+   "pub": "2026-12-07"
+  },
+  {
+   "id": "caribou-coffee-closing-10-georgia-stores",
+   "sec": "food",
+   "title": "Caribou Coffee 關掉喬治亞州 10 家店，多半是近兩年才開的得來速：當地店數從 18 剩 8",
+   "orig": "Caribou Coffee is closing almost half its locations in key market",
+   "date": "2026/12/05",
+   "media": "TheStreet（AOL 轉載）",
+   "author": "",
+   "tier": "T3",
+   "read": 4,
+   "summary": [
+    "美國連鎖咖啡 Caribou Coffee 12 月要關掉喬治亞州 10 家店，大部分是 2024 年以後才開的得來速、外帶窗口型店面：最舊的一家 2024 年 1 月開，最新的 2026 年 1 月才開。關完後，喬治亞州店數（不含兩家機場店）從 18 家剩 8 家。",
+    {
+     "table": {
+      "cap": "關店時程",
+      "cols": [
+       "日期",
+       "地點"
+      ],
+      "rows": [
+       [
+        "12/15",
+        "Athens、Woodstock、Milton、Kennesaw"
+       ],
+       [
+        "12/22",
+        "Augusta、Lawrenceville、Loganville、Snellville、Griffin"
+       ],
+       [
+        "未定",
+        "Cumming"
+       ]
+      ]
+     }
+    },
+    "諷刺的是，2025 年 4 月 Caribou 才宣布要在喬治亞再開最多 8 家，當時開發長 Matthew Walls 說州內 9 家店「表現超乎預期」。很多新店是承租 Checkers、Hardee's、Sonic、Del Taco 等速食店留下的建物改裝。不過 Caribou 沒有全面撤出：還有 3 家附內用座位加得來速的新店在開發中。全球來看，Caribou 在 11 國有 800 多家店。"
+   ],
+   "why": "快速展店、拿速食店舊址改成純得來速，兩年內就收掉一半，說明「便宜好開」不等於「好經營」。報導也觀察到，留下或新開的店多半有內用座位。對我們來說，這提醒展店時要算的是長期客流和停留價值，而不是只看租金和改裝成本。",
+   "detail": [
+    "先例｜10 月底南卡 North Augusta 店開約一年就關",
+    "開發中新店｜Kennesaw、Canton、McDonough，皆有內用座位",
+    "開發商｜亞特蘭大 D&G Development"
+   ],
+   "note": "原刊 TheStreet 擋自動程式，改讀 AOL 轉載全文（註明原刊 TheStreet 12/5）。Caribou 官方對關店原因沒有說明，報導也未引述公司回應。",
+   "link": "https://www.aol.com/articles/caribou-coffee-closing-almost-half-171300000.html",
+   "extra_links": [
+    {
+     "t": "TheStreet 原文",
+     "u": "https://www.thestreet.com/restaurants/caribou-coffee-closures-georgia"
+    }
+   ],
+   "pub": "2026-12-07"
+  },
+  {
+   "id": "japan-solo-diners-41pct-restaurant-design",
+   "sec": "food",
+   "title": "日本單人家庭占 41.4%，餐廳改裝迎「一人樣」：一蘭隔間、一人份燒肉爐，近六成每月獨自吃午餐",
+   "orig": "",
+   "date": "2026/12/06",
+   "media": "VOCO News（引述 BBC）",
+   "author": "",
+   "tier": "T3",
+   "read": 4,
+   "summary": [
+    "日本 2025 年單人家庭已占全國私人家庭的 41.4%。BBC 12 月 6 日報導，「一人樣」（お一人様，獨自享受用餐與活動的人）文化正在改變餐廳的空間和服務。2020 年時還有人因為怕被看到一個人吃飯，躲進廁所隔間吃午餐（「廁所飯」）；現在獨食、一人卡拉 OK、獨旅已經成為「超級獨行」（super solo）文化。",
+    "訂位平台 Gurunavi 對 20–69 歲會員的問卷：約 84% 認為獨食者看起來不孤單，約 58% 每月至少一次在餐廳獨自吃午餐，約 40% 晚餐也是。",
+    {
+     "list": [
+      "一蘭拉麵：兩側隔板、前方竹簾的「風味集中隔間」，先買券、在紙上勾選硬度與辣度，幾乎不用開口",
+      "新宿龜屋：八席吧台上方貼著「請將對話減至最低，專注於您的餐點」",
+      "Gusto：部分分店設單人隔間",
+      "Yakiniku Like：把烤爐縮成一人份，裝在吧台座位",
+      "築地壽司岩：吧台讓客人看得到食材櫃和師傅手部動作"
+     ]
+    },
+    "設計壽司吧台的建築師岩佐宏明說，獨自用餐的人需求也不同：有人想專心吃、有人想跟老闆聊、有人只想安靜感受氣氛，能讓人選擇怎麼度過時間的餐廳，就會讓人覺得被歡迎。"
+   ],
+   "why": "咖啡館本來就是一人客最多的場所之一。可以檢視店裡：一個人來的客人有沒有好坐的吧台或單人位、會不會被安排到四人桌而尷尬、想聊天的和想安靜的客人能不能各得其所。點餐流程是否讓一人客也自在，也是門市可以想的細節。",
+   "detail": [
+    "學者觀點｜詹姆斯麥迪遜大學田中君子：獨食像一個人去圖書館、博物館",
+    "日語用法｜店家問「お一人様ですか」，敬語讓一人客受同等禮遇"
+   ],
+   "note": "BBC 原文未讀取，以 VOCO News 中文整理為準；41.4% 為 2025 年數據。",
+   "link": "https://news.vocofm.com/%E5%9C%8B%E9%9A%9B%E6%96%B0%E8%81%9E/216257/",
+   "extra_links": [],
+   "pub": "2026-12-07"
+  },
+  {
+   "id": "taiwan-restaurant-groups-retail-frozen-foods-2026",
+   "sec": "food",
+   "title": "王品、瓦城、八方雲集、揚秦搶進零售：餐廳菜色做成冷凍品，從「餐桌財」賺到「冰箱財」",
+   "orig": "",
+   "date": "2026/12/07",
+   "media": "工商時報",
+   "author": "",
+   "tier": "T2",
+   "read": 4,
+   "summary": [
+    "工商時報 12 月 7 日報導，連鎖餐飲集團為了突破門店座位數、營業時間和人力成本的天花板，積極把餐廳菜色商品化、跨足食品零售，從「即時現做的單次消費」延伸到「預先囤貨的居家需求」。點名的集團包括王品、漢來美食、八方雲集、豆府、揚秦、瓦城泰統。",
+    {
+     "table": {
+      "cap": "各集團的零售做法",
+      "cols": [
+       "集團",
+       "做法"
+      ],
+      "rows": [
+       [
+        "王品",
+        "成立萬鮮公司，新品牌「王品嚴選」，賣水餃、餛飩、肉包"
+       ],
+       [
+        "瓦城",
+        "子公司泰味國際操盤，沿用「瓦城」品牌，冷凍調理食品由中壢研發中心自製"
+       ],
+       [
+        "八方雲集",
+        "自有高度自動化中央工廠，自己研發生產"
+       ],
+       [
+        "漢來美食",
+        "「漢來宅美食」，由電商營運部門負責"
+       ],
+       [
+        "豆府",
+        "「涓豆腐」「帕泰家」延伸，挑明星口味委託食品大廠代工（輕資產）"
+       ],
+       [
+        "揚秦",
+        "麥味登、炸雞大獅、涮金鍋、REAL真‧烘焙坊四品牌，委外代工，用近千家門市銷售數據挑品項"
+       ]
+      ]
+     }
+    },
+    "報導指出，除少數另創零售品牌外，多數業者沿用既有餐飲品牌，借門市累積的信任降低行銷成本。同版另有「餐飲業跨足零售 先克服五挑戰」一文，本次未讀全文。"
+   ],
+   "why": "這股趨勢對咖啡館也適用：濾掛、咖啡豆、甜點、禮盒都是讓品牌延伸到客人家裡的「冰箱財」。重點是挑門市已經被驗證的熱銷品，不是重新開發；量產可以自建也可以代工。年節禮盒季就要到了，是觀察各家零售品項的好時機。",
+   "detail": [
+    "零售目的｜突破座位數、營業時間、人力成本天花板",
+    "品牌策略｜多數沿用餐飲品牌，少數另創零售品牌",
+    "生產模式｜自建工廠（瓦城、八方雲集）vs. 代工（豆府、揚秦）"
+   ],
+   "note": "同版「五挑戰」一文未讀到。",
+   "link": "https://www.ctee.com.tw/news/20261207700133-439901",
+   "extra_links": [],
+   "pub": "2026-12-07"
+  },
+  {
+   "id": "pingtung-luoshanfeng-art-festival-2026",
+   "sec": "design",
+   "title": "屏東落山風藝術季開展到 3/1：8 國 14 位藝術家 17 件作品，韓國插畫雙人組 INAPSQUARE 做 6 米高充氣狗",
+   "orig": "",
+   "date": "2026/12/04",
+   "media": "蕃新聞（報新聞）、ETtoday 旅遊雲（引述屏東縣政府）",
+   "author": "王靚慧（蕃新聞）",
+   "tier": "T3",
+   "read": 4,
+   "summary": [
+    "2026 屏東落山風藝術季 12 月 5 日在車城海口開展，主題「平行呼吸」，邀請台灣、澳洲、墨西哥、法國、丹麥、日本、韓國、馬來西亞等 8 國 14 位藝術家，展出 17 件作品，把恆春半島冬季強勁的落山風當成創作材料。",
+    {
+     "table": {
+      "cap": "三大展區",
+      "cols": [
+       "展區",
+       "看點"
+      ],
+      "rows": [
+       [
+        "沙灘展區「風，在此留下形狀」",
+        "8 件作品，用竹、金屬、鏡面把風變成地景；馬來西亞朱威龍用可轉動的鏡面鋼片模擬海浪；西班牙 Llobet 和 Pons〈逆風而行〉16 組不同高度的籃球框排成網格"
+       ],
+       [
+        "港灣展區「海的那一邊」",
+        "韓國插畫雙人組 INAPSQUARE 新作 6 公尺高〈擁抱愛心的 INAP 狗〉，黑白風格，現場可挑圖案做潮 T"
+       ],
+       [
+        "村落展區「與風一起過日子」",
+        "墨西哥藝術家 LUA（LUA RIVERA）〈星雲〉在老屋現地創作"
+       ]
+      ]
+     }
+    },
+    {
+     "table": {
+      "cap": "看展資訊",
+      "cols": [
+       "項目",
+       "內容"
+      ],
+      "rows": [
+       [
+        "展期",
+        "2026/12/5–2027/3/1"
+       ],
+       [
+        "地點",
+        "屏東車城海口沙灘、港灣、看海美術館與周邊村落"
+       ],
+       [
+        "點燈",
+        "沙灘展區每日 17:00–20:00"
+       ],
+       [
+        "表演",
+        "〈逆風的船〉2027/1/2 17:00，法國 Remue Ménage 夜光馬戲團等"
+       ],
+       [
+        "預約",
+        "潮 T 製作、海口食堂採網路預約"
+       ],
+       [
+        "票價",
+        "報導未提，未能從官網核對"
+       ]
+      ]
+     }
+    },
+    "另有期間限定的「海口15號」老屋咖啡廳，牆上是日本插畫家山內庸資畫的貓和日常風景，推出貓造型麵包；「海口食堂」由哥倫比亞主廚結合恆春食材與拉美料理。"
+   ],
+   "why": "這一檔適合插畫、空間和品牌工作者：INAPSQUARE 示範插畫角色怎麼放大成 6 公尺的立體裝置、再延伸成可客製的潮 T；沙灘作品則是「把看不見的風變成形狀」的空間練習。寒假去墾丁的同事可以順路，傍晚 5 點後點燈最好看。老屋咖啡廳把插畫家作品和店內甜點（貓造型麵包）綁在一起，也是我們做聯名、做季節菜單的參考。",
+   "detail": [
+    "主題｜平行呼吸",
+    "插畫家駐店｜山內庸資的貓插畫，在海口15號老屋咖啡廳"
+   ],
+   "note": "兩家報導點名的沙灘作品不同（ETtoday 寫朱威龍、蕃新聞寫 Llobet 和 Pons），都收錄；〈逆風的船〉演出地點 ETtoday 寫海口沙灘、蕃新聞寫海口公園，以官網為準。自由時報原文擋自動程式未讀；官網票價與交通未核對。",
+   "link": "https://n.yam.com/Article/20261204186484",
+   "extra_links": [
+    {
+     "t": "ETtoday 旅遊雲：落山風藝術季 12/5 登場",
+     "u": "https://travel.ettoday.net/article/3282262.htm"
+    }
+   ],
+   "pub": "2026-12-07"
+  },
+  {
+   "id": "the-median-ghosting-objects-2026",
+   "sec": "design",
+   "title": "免費看展：the MEDIAN《不可能物件》把新媒體藝術放進枯山水，台日韓 16 組創作者，到 12/24",
+   "orig": "Ghosting Objects",
+   "date": "2026/12/04",
+   "media": "聯合新聞網 500輯",
+   "author": "陳宜慧（編輯）",
+   "tier": "T3",
+   "read": 4,
+   "summary": [
+    "台北南京東路的 the MEDIAN 推出新媒體藝術跨國聯展《Ghosting Objects 不可能物件》，由台灣視覺設計團隊 POM（Project On Museum）和創意科技團隊 Cinder 共同策劃，策展人是彭冠傑和李祥裕。展場不走新媒體展常見的「黑盒子」，而是做成枯山水庭園：先穿過有天幕的未來感廊道，再走進鋪滿白色卵石的裝置庭園，觀眾可以坐臥其中，被影像和超大型投影包圍。",
+    {
+     "table": {
+      "cap": "看展資訊",
+      "cols": [
+       "項目",
+       "內容"
+      ],
+      "rows": [
+       [
+        "展期",
+        "2026/12/4–12/24（12/20、12/22、12/23 不開放）"
+       ],
+       [
+        "時間",
+        "12:00–20:00"
+       ],
+       [
+        "地點",
+        "the MEDIAN，台北市中山區南京東路二段174號5樓之1"
+       ],
+       [
+        "票價",
+        "免費"
+       ],
+       [
+        "預約",
+        "報導未提"
+       ]
+      ]
+     }
+    },
+    {
+     "list": [
+      "eziraros〈書寫自由〉：用程式寫成，觀眾可自由輸入文字，但可能被遠端使用者抹除，談書寫與話語權",
+      "李祥裕〈機器會冥想嗎？〉：用遊戲引擎做「指尖輕觸水面」的瞬間，用演算瑕疵生成身體結構",
+      "劉承杰〈光場〉：捕捉光線聚散與聲響波動的音像裝置（報導介紹他曾操刀金曲獎視覺統籌）",
+      "彭冠傑〈新維度盆栽13號〉：實體日式盆栽和數位畫作並置",
+      "the MEDIAN 主理人 Svara（石岱芸）：為枯山水區創作環境聲響，導覽時帶冥想作品〈意識的演算〉"
+     ]
+    },
+    "參展名單共 16 組：Alvis Lee、Choi Gunhyuk、eziraros、Iver Kim、Jay Guan-Jie Peng、Jeong Yunsu、Jie Liou、Kaoru Tanaka、Kitasenju Design、MISOLA (Misola Nomura)、Nsyme、Saeko Ehara、SEOHYO、Shin Hyoheun (HYOZ)、Svara Soma、Zoon。報導點名韓國的 SEOHYO、Jeong Yunsu，日本的 MISOLA、Saeko Ehara。"
+   ],
+   "why": "這是本期最容易去的一檔：免費、在台北市區、展到聖誕前夕。對數位插畫、網站和視覺設計的同事，可以看設計團隊（POM）怎麼策新媒體展、怎麼把螢幕作品放進「庭園」的空間敘事；對空間設計的人，白色卵石加投影是很好的「沉浸但安靜」示範，跟咖啡館想營造的氛圍有共通點。",
+   "detail": [
+    "策展團隊｜POM × Cinder",
+    "場館｜the MEDIAN（南京東路二段）"
+   ],
+   "note": "只讀到聯合新聞網 500輯一篇報導，展期、地址、免費資訊未能和 the MEDIAN 官方頁面核對，出發前建議再確認。名單中多位創作者的國籍、作品名稱報導未載明。",
+   "link": "https://500times.udn.com/wtimes/story/12672/9920842",
+   "extra_links": [],
+   "pub": "2026-12-07"
+  },
+  {
+   "id": "art-basel-miami-beach-2026-market-recovery",
+   "sec": "design",
+   "title": "邁阿密巴塞爾藝博會為藝術市場復甦的一年收尾：畢卡索 1,200 萬美元售出，但畫廊說成本「殘酷」",
+   "orig": "Art Basel Miami Beach caps a year of recovery for the art market",
+   "date": "2026/12/04",
+   "media": "The Art Newspaper",
+   "author": "",
+   "tier": "T2",
+   "read": 6,
+   "summary": [
+    "今年最後一場大型藝博會邁阿密巴塞爾（Art Basel Miami Beach），多家畫廊向 The Art Newspaper 說，今年秋天藏家信心明顯回升，有人認為美國期中選舉是轉折點。但買家出手更謹慎、成交拉長，經營成本持續上升，沒人期待回到疫情後那種瘋狂搶購。",
+    {
+     "table": {
+      "cap": "報導中的成交",
+      "cols": [
+       "作品",
+       "價格"
+      ],
+      "rows": [
+       [
+        "畢卡索作品（Hauser & Wirth）",
+        "1,200 萬美元"
+       ],
+       [
+        "Alex Katz〈Flowers 2〉2010（Gladstone）",
+        "150 萬美元"
+       ],
+       [
+        "Alice Neel〈Broadway in Rain〉1965（Xavier Hufkens）",
+        "140 萬美元"
+       ],
+       [
+        "Henry Taylor 2006 年畫作、Pat Steir 作品（Hauser & Wirth）",
+        "各 100 萬美元"
+       ],
+       [
+        "George Condo〈Uncle Henry〉2024（Sprüth Magers）",
+        "70 萬美元"
+       ],
+       [
+        "John Baldessari 雕塑〈Penguin〉2018（Sprüth Magers）",
+        "65 萬美元"
+       ],
+       [
+        "LoVid〈Digital Tapestry〉兩件（Zero 10 數位藝術區）",
+        "6,500、18,000 美元"
+       ]
+      ]
+     }
+    },
+    "年輕藝術家市場：Olney Gleason 與 Victoria Miro 合作的 Emil Sands 九件畫作每件 2.5 萬–4 萬美元售罄；衛星展 Untitled Art 上 Palo Gallery 作品多在 1.5 萬美元左右，2002 年生的希臘藝術家 Leda Tsoutreli 一件 2 萬美元賣給當地藏家；NADA 上 Dimin 畫廊的作品 3,500–約 4 萬美元。",
+    "結構性壓力：Art Basel 今年把邁阿密展場面積比 2025 年縮小約 12%，主展區畫廊從 226 家減到 204 家，並延長新參展畫廊前兩年的折扣。Art Basel 全球總監 Vincenzo de Bellis 說市場「高度兩極化」。也有畫廊主說今年 40 歲以下買家明顯增加，呼應 Art Basel 與 UBS 藏家調查中 Z 世代高資產藏家支出最高的結果。"
+   ],
+   "why": "想了解藝術市場的同事，這篇是年底的溫度計：頂端照樣有千萬美元成交，中段畫廊靠「慢慢賣」撐著，新興藝術家價格帶落在幾千到幾萬美元。數位藝術在 Art Basel 有了專區 Zero 10，價格帶比繪畫低很多，是觀察數位收藏的入口。畫廊主說「最後真正屬於人的，是用手做東西的能力」，也是 AI 時代創作者會共鳴的一句話。",
+   "detail": [
+    "展場縮小｜比 2025 年少約 12%",
+    "主展區畫廊｜226 家 → 204 家",
+    "同期展覽｜Baldessari 回顧展在 Pérez 美術館到 2027/5/9",
+    "年輕買家｜Palo Gallery 稱 40 歲以下買家明顯增加"
+   ],
+   "note": "成交多為畫廊自行回報，非獨立查證。報導中畫廊主談政治與選舉的看法屬個人觀點，這裡只摘對市場的影響。",
+   "link": "https://www.theartnewspaper.com/2026/12/04/art-basel-miami-beach-caps-year-recovery-art-market",
+   "extra_links": [
+    {
+     "t": "The Art Newspaper：南佛州畫廊在邁阿密巴塞爾的成績",
+     "u": "https://www.theartnewspaper.com/2026/12/03/south-florida-galleries-make-sales-and-a-big-splash-at-art-basel-miami-beach"
+    }
+   ],
+   "pub": "2026-12-07"
+  },
+  {
+   "id": "wenhsun-relocation-robert-tung-12m-donation",
+   "sec": "design",
+   "title": "《文訊》得在 2027 年底前搬家，童子賢捐 1,200 萬元：11 萬冊作家作品、3 萬件手稿要找新家",
+   "orig": "",
+   "date": "2026/12/04",
+   "media": "中央社",
+   "author": "邱祖胤",
+   "tier": "T2",
+   "read": 3,
+   "summary": [
+    "累積大量台灣文學典藏的《文訊》雜誌社，1999 年起落腳張榮發基金會大樓，現在必須在 2027 年 12 月 31 日前搬離。發行人封德屏 12 月 3 日晚間在臉書轉貼她寫在最新一期的文章〈我們必須搬家了──「文學」何處立命安身？〉，消息傳出後，和碩董事長童子賢當晚致電表示要捐款 1,200 萬元（個人 1,000 萬、和碩 200 萬），預計一週內到位。",
+    {
+     "table": {
+      "cap": "文藝資料中心典藏（1982 年成立）",
+      "cols": [
+       "項目",
+       "數量"
+      ],
+      "rows": [
+       [
+        "涵蓋時間",
+        "1945–2026 年"
+       ],
+       [
+        "作家",
+        "1 萬多位"
+       ],
+       [
+        "作品",
+        "11 萬餘冊"
+       ],
+       [
+        "雜誌期刊",
+        "800 餘種"
+       ],
+       [
+        "手稿與書信",
+        "3 萬餘件"
+       ]
+      ]
+     }
+    },
+    "童子賢 2017 到 2026 年已連續 10 年每年支應 200 萬元租金，加上這次累計達 3,200 萬元。他說文藝資料中心是「我們的公共財」，希望拋磚引玉。封德屏說最大問題是地點，目前沒有著落，希望有銀行或企業能提供幾層樓、「加起來有 300 坪就好」。",
+    "同一個週末的文學消息：第 47 屆時報文學獎 12/5 頒獎，新設「家族故事組」由國小教師李寬宏〈入境事由：家宅平安〉獲首獎，短篇小說組首獎是賴俊儒〈水母之夢〉；第 15 屆台中文學獎「文學貢獻獎」頒給《臺灣漫遊錄》作者楊双子。"
+   ],
+   "why": "喜歡文學、出版的同事會關心：台灣戰後文學的手稿、期刊大量集中在這裡，搬家不只是換地址，是典藏能不能完整保存。這也提醒我們，文化空間常靠企業和個人長期贊助在撐。店裡的書架、讀書會如果想選台灣文學，楊双子的《臺灣漫遊錄》是好入口。",
+   "detail": [
+    "期限｜2027/12/31 前搬離張榮發基金會大樓",
+    "空間需求｜封德屏估約 300 坪",
+    "時報文學獎｜第 47 屆，首創家族故事組",
+    "台中文學獎｜楊双子 2011 年首屆即以小說獲佳作"
+   ],
+   "link": "https://www.cna.com.tw/news/acul/202612040277.aspx",
+   "extra_links": [
+    {
+     "t": "中央社：時報文學獎頒獎 章魚法官張瑜鳳籲創作回歸人性",
+     "u": "https://www.cna.com.tw/news/acul/202612050199.aspx"
+    },
+    {
+     "t": "中央社：第15屆台中文學獎頒獎 楊双子獲文學貢獻獎",
+     "u": "https://www.cna.com.tw/news/acul/202612050178.aspx"
+    }
+   ],
+   "pub": "2026-12-07"
+  },
+  {
+   "id": "rapide-group-indonesian-robusta-otc-pr",
+   "sec": "skip",
+   "title": "美國場外掛牌公司 Rapide Group 宣布要做印尼羅布斯塔：還在收購中，數字多是自家預估",
+   "orig": "Rapide Group Sets Its Sights on the US$185.7 Billion Coffee Market, Starting With Indonesian Robusta",
+   "date": "2026/12/03",
+   "media": "Newsfile 新聞稿（Global Coffee Report 12/6 也報導）",
+   "author": "",
+   "tier": "T3",
+   "read": 4,
+   "summary": "Rapide Group（OTC 代號 RAPI）宣布「正在收購」一家印尼咖啡加工與貿易公司（2026 年前 9 個月營收逾 900 萬美元），鎖定楠榜省羅布斯塔，並說近期有機會做到年營收 3,000 萬美元。新聞稿引用：楠榜約 15.5 萬公頃、年產約 10.8 萬噸；2026 年 4 月未分級乾豆每公斤 2.57–2.81 美元，分級出口豆 2.92–3.39 美元。",
+   "why": "這是場外交易小公司的自家新聞稿，收購還沒完成、營收目標是預估，跟羅布斯塔精品化的實際進展關係不大，所以路過。楠榜的價格數字倒是可以當參考。",
+   "detail": [],
+   "link": "https://www.tradingview.com/news/tmx_newsfile:4617339ec094b:0-rapide-group-sets-its-sights-on-the-us-185-7-billion-coffee-market-starting-with-indonesian-robusta/",
+   "extra_links": [
+    {
+     "t": "Global Coffee Report：US-listed company bets big on Indonesian Robusta",
+     "u": "https://www.gcrmag.com/us-listed-company-bets-big-on-indonesian-robusta"
+    }
+   ],
+   "pub": "2026-12-07"
+  },
+  {
+   "id": "sprudge-stroke-study-repeat-dec-2026",
+   "sec": "skip",
+   "title": "Sprudge 報「適量咖啡降低中風風險」：11/22 已報過的台灣團隊研究",
+   "orig": "New Study Finds Moderate Coffee Intake Decreases Stroke Risk",
+   "date": "2026/12/04",
+   "media": "Sprudge（引述 Medical News Today）",
+   "author": "Zac Cadwalader",
+   "tier": "T3",
+   "read": 3,
+   "summary": "Sprudge 轉述台灣團隊用英國生物銀行近 50 萬人資料、刊在《美國心臟協會期刊》的研究：每天約 0.6–1.67 杯中風風險低 14%，1.68–3 杯低 8%，CYP1A2 基因型沒有明顯差別。這是我們 11 月 22 日已整理過的同一篇研究。",
+   "why": "同一篇研究的二手轉述，沒有新資料，所以路過。另外 Sprudge 寫追蹤「至少 30 年」，和原研究中位數約 11.5–12.8 年不符，以原研究為準。",
+   "detail": [],
+   "link": "https://sprudge.com/new-study-finds-moderate-coffee-intake-decreases-stroke-risk-1720099.html",
+   "extra_links": [],
+   "pub": "2026-12-07"
+  },
   {
    "id": "vietnam-coffee-exports-11m-2026-volume-up-value-down",
    "sec": "industry",
@@ -15074,582 +15814,6 @@
    "detail": [],
    "link": "https://perfectdailygrind.com/2026/11/coffee-news-recap-6-november-2026/",
    "pub": "2026-11-07"
-  },
-  {
-   "id": "george-howell-boston-starbucks-closures",
-   "sec": "industry",
-   "title": "星巴克關波士頓門市，George Howell 鄰近兩店特調飲品銷量增 30–35%",
-   "orig": "George Howell Cafes Near Closed Starbucks Stores See Specialty Drink Sales Jump 30% to 35%",
-   "date": "2026/11/05",
-   "media": "Fresh Cup（引述 Inc.）",
-   "author": "Fionn Pooler",
-   "tier": "T2",
-   "read": 2,
-   "summary": [
-    "星巴克執行長 Brian Niccol 推動「Back to Starbucks」復興計畫，在美國持續關閉表現不佳的門市：2025 年 9 月宣布關 400 家，上個月再宣布 250 家。據 Inc. 記者 Nikita Osadchiy、Samuel A. Church 報導，過去一年星巴克在大波士頓地區關了將近 20 家（其中 5 家有工會），波士頓市中心只剩一家。",
-    "獨立咖啡館因此受惠。George Howell Coffee 總裁 Rebecca Fitzgerald 對 Inc. 表示，離已關閉星巴克最近的兩家門市，特調飲品銷量比去年平均增加 30–35%，南瓜香料拿鐵漲得特別多。",
-    "不過其他店家雖然也感覺客流增加，但說很難斷定就是星巴克關店造成的。市中心咖啡店 Espresso Love 的 Thomas McManus 說：「確實看到新面孔，但這也是波士頓人潮的起伏。」星巴克則表示計畫在 2026 會計年度「恢復增加門市數」。"
-   ],
-   "why": "大型連鎖退場時，最先流過來的客人點的往往是他們熟悉的東西，例如南瓜香料拿鐵這類季節調味飲品，而不是單品手沖。如果附近有連鎖店變動，吧台可以先把熟悉款做好、做穩，再慢慢帶客人認識我們的豆子。另外也要注意：店家自己都說很難把成長歸因於競爭者關店，看到業績變化時別太快下結論。",
-   "detail": [
-    "關店規模｜2025/09 宣布 400 家；2026/10 再宣布 250 家。",
-    "波士頓｜一年內關近 20 家（5 家有工會），市中心剩 1 家。",
-    "數字來源｜George Howell 總裁 Rebecca Fitzgerald，比較基準是去年。",
-    "範圍｜只限離關閉星巴克最近的兩家門市、特調飲品。",
-    "星巴克｜計畫 2026 會計年度恢復增加門市數。"
-   ],
-   "note": "Fresh Cup 是摘要轉述 Inc. 的報導；Inc. 原文抓取被擋，未能核對原文。30–35% 是店家自述數字。",
-   "link": "https://freshcup.com/george-howell-cafes-near-closed-starbucks-stores-see-specialty-drink-sales-jump-30-to-35/",
-   "extra_links": [
-    {
-     "t": "Inc. 原始報導",
-     "u": "https://www.inc.com/samuel-a-church/starbucks-is-disappearing-from-downtown-boston-local-coffee-shops-are-cashing-in/91424733"
-    }
-   ],
-   "pub": "2026-11-06"
-  },
-  {
-   "id": "organic-certification-not-black-white-part-1",
-   "sec": "industry",
-   "title": "有機認證值得嗎？哥倫比亞產區：成本高、溢價常到不了農民手上",
-   "orig": "Organic Certification in Coffee: Why the Issue Isn't Black & White (Part One)",
-   "date": "2026/11/05",
-   "media": "Barista Magazine",
-   "author": "Melina Devoney",
-   "tier": "T2",
-   "read": 7,
-   "summary": [
-    "Barista Magazine 兩集專題的第一集，探討咖啡有機認證越來越難拿、生產者和烘豆商開始質疑標章到底多重要。受訪者是美國南卡羅來納州 Methodical Coffee 的生豆與茶採購 Austin Bowers，以及哥倫比亞 Véntola Coffee 的生產者、出口商兼經理 Felipe Trujillo。",
-    "背景：精品不等於有機，有些精品生產者也會用農藥化肥提高產量、防病蟲害，程度因地而異。文中舉例，哥倫比亞慣行農場化學品使用量大；衣索比亞估計約 90% 的咖啡「預設就是有機種植」，但因為缺乏支援與可追溯系統，拿到認證的很少。Austin 強調，非有機的主要問題不是農藥殘留進杯子，而是對環境的影響。",
-    "美國農業部（USDA）有機認證的門檻：",
-    {
-     "list": [
-      "申請前要經過三年轉換期，不得使用合成農藥、除草劑、化肥。",
-      "要找獨立且經認可的第三方驗證機構。",
-      "每年稽核，並可能有未事先通知的抽查；認證名單可在 USDA 資料庫查到，冒用會被罰款。"
-     ]
-    },
-    "反對認證的理由：轉換期產量可能下降、成本上升，有機農場往往需要長期增加人力；而且認證不保證有溢價，因為認證咖啡供給常大於需求，生產者有時只能用一般市價賣。氣候變遷讓病蟲害分布改變，有些生產者寧可用藥保住整片農場，也不想冒險。Véntola 取得有機認證超過 15 年，近年也拿了 Rainforest Alliance 認證，但 Felipe 說：「我們不覺得認證提升了永續性，因為價格沒有變好……感覺是別人拿走了認證的好處，不是農民。」他們會認證，是因為出口商要求；做精品或差異化咖啡反而賣得更好。文中也引用國際糧食政策研究所（IFPRI）研究：2014 年衣索比亞生產者只拿到出口商就永續認證咖啡所獲品質溢價的三分之一。",
-    "替代做法是直接貿易：Methodical 定期拜訪合作生產者（很多沒有有機認證），親眼看土壤復育、生物多樣性、堆肥、乾淨水源、農林混作等做法。Austin 說：「世界上有些最好的咖啡，出自負擔不起認證的農民。」Felipe 也說，要確定農民沒用農藥，最好的方法是直接貿易關係，「我的客戶在這裡待了一整週，可以自己查證」。第二集預告隔天刊出。"
-   ],
-   "why": "客人問「這支有沒有有機」時，可以不只回答有或沒有。很多好豆子沒有認證，原因常是認證費用、稽核和人力負擔，而不是農民用藥；反過來，有標章也不代表農民真的拿到比較好的價格。我們能說清楚的是：這支豆子來自哪個產區、哪位生產者或合作社、是不是長期合作。豆袋和菜單上的產地資訊寫得越完整，越能回答這類問題。",
-   "action": "挑一支店裡的豆子，練習用 30 秒向客人說明它的產地、生產者和處理方式，取代「有機／非有機」的回答。",
-   "detail": [
-    "受訪者｜Austin Bowers（Methodical Coffee 生豆與茶採購）。",
-    "受訪者｜Felipe Trujillo（哥倫比亞 Véntola Coffee 經理）。",
-    "衣索比亞｜約 90% 咖啡天然有機種植，但取得認證者少。",
-    "USDA 門檻｜三年轉換期＋每年稽核＋不預告抽查。",
-    "Véntola｜有機認證 15 年以上，另有 Rainforest Alliance。",
-    "IFPRI｜2014 年衣索比亞農民只拿到出口端認證溢價的 1/3。",
-    "給消費者｜選會標出生產者、年年向同一批農民買豆的烘豆商。"
-   ],
-   "watch": "第二集（Part Two）支持認證的一方怎麼說。",
-   "link": "https://www.baristamagazine.com/organic-certification-in-coffee-why-the-issue-isnt-black-white-part-one/",
-   "pub": "2026-11-06"
-  },
-  {
-   "id": "tainan-world-culinary-asia-hospitality-coffee",
-   "sec": "industry",
-   "title": "台南美食之都世界餐飲藝術挑戰賽：亞洲餐旅奪 24 牌，教師黃詠聰咖啡飲調組最高分",
-   "orig": "",
-   "date": "2026/11/05",
-   "media": "聯合新聞網",
-   "author": "吳淑玲",
-   "tier": "T3",
-   "read": 2,
-   "summary": [
-    "亞洲餐旅職業學校師生參加「2026 台南美食之都世界餐飲藝術挑戰賽」，共拿下 24 面獎牌。教師黃詠聰在咖啡飲調組拿到最高分。",
-    {
-     "table": {
-      "cap": "亞洲餐旅成績",
-      "cols": [
-       "項目",
-       "結果"
-      ],
-      "rows": [
-       [
-        "金牌",
-        "3 面"
-       ],
-       [
-        "銀牌",
-        "13 面"
-       ],
-       [
-        "銅牌",
-        "8 面"
-       ],
-       [
-        "合計",
-        "24 面"
-       ],
-       [
-        "咖啡飲調組",
-        "黃詠聰（教師）最高分"
-       ]
-      ]
-     }
-    },
-    "比賽項目包括現場烹調、藝術果醬畫盤、糖霜餅乾、創意麵包、造型菠蘿麵包、靜態料理展示、台南在地食材、原住民料理、咖啡飲調及傳統調酒。中餐由主任鄭勝忠、烘焙由教師楊文秀指導。",
-    "各報對黃詠聰成績的寫法不太一樣：聯合報、中華日報寫「全場最高分」，ETtoday 寫「該組最高分、奪得冠軍」。依 ETtoday 的寫法推測，應是咖啡飲調組內的最高分，但聯合報內文看不出來，以主辦單位公告為準。"
-   ],
-   "why": "台南本地的餐飲賽有咖啡飲調組，而且拿最高分的是技職學校老師。報導只說評審肯定他的「調製技術和風味掌控」，沒寫作品內容、評分標準或參賽人數，所以比較像一則地方賽事消息。想參考的話，可以留意明年這個比賽的咖啡飲調組簡章，看看適不適合我們的吧台夥伴練手。",
-   "detail": [
-    "賽事｜2026 台南美食之都世界餐飲藝術挑戰賽。",
-    "學校｜亞洲餐旅職業學校，校長林士哲、主任吳家銓。",
-    "咖啡項目｜咖啡飲調組，另有傳統調酒組。",
-    "報導差異｜ETtoday 寫「造型鳳梨麵包」，聯合報、中華日報寫「造型菠蘿麵包」。"
-   ],
-   "note": "報導都是學校提供的得獎消息，沒有咖啡飲調組的參賽人數、評分方式與其他名次。",
-   "link": "https://udn.com/news/story/6885/9858574",
-   "extra_links": [
-    {
-     "t": "ETtoday：亞洲餐旅勇奪3金13銀8銅",
-     "u": "https://www.ettoday.net/news/20261105/3266912.htm"
-    },
-    {
-     "t": "中華日報：世界餐飲藝術賽抱回24面獎牌",
-     "u": "https://www.cdns.com.tw/articles/1485429"
-    }
-   ],
-   "pub": "2026-11-06"
-  },
-  {
-   "id": "kew-robusta-climate-review",
-   "sec": "science",
-   "title": "Kew 研究團隊：羅布斯塔「耐氣候」是迷思，主要產區靠大量灌溉撐著",
-   "orig": "Researchers Challenge the Climate-Resilient Robusta Narrative",
-   "date": "2026/11/05",
-   "media": "Daily Coffee News",
-   "author": "Nick Brown",
-   "tier": "T2",
-   "read": 4,
-   "summary": [
-    "業界常說：氣候變遷讓阿拉比卡越來越難種，耐熱的羅布斯塔（robusta）可以接手撐住全球咖啡產量。英國皇家植物園邱園（Royal Botanic Gardens, Kew）的 Aaron Davis 領軍、與印度 SICC Labs 的 Akshay Dashrath、Kew 研究員 Justin Moat 合寫的一篇文獻回顧直接反駁這個說法，結論是「農場種植的羅布斯塔具有氣候韌性，這種說法是誤導」。論文 8 月 27 日刊在期刊《Sustainable Development》，開放取用。",
-    "他們回顧了超過一個世紀的研究，並新做了非洲野生羅布斯塔周邊的水分分析。野生羅布斯塔演化自熱帶非洲溫暖地區，那裡一年大部分時間土壤都有水；野生族群多分布在除了降雨之外還有河流、濕地、地下水或高地下水位補水的地方。作者認為，只用溫度和雨量做的「氣候適宜度」模型，可能把灌溉農場或天生潮濕的地點誤當成「羅布斯塔耐乾」的證據。",
-    {
-     "table": {
-      "cap": "論文引用的產業數字",
-      "cols": [
-       "項目",
-       "數字"
-      ],
-      "rows": [
-       [
-        "羅布斯塔占全球咖啡貿易",
-        "約 43%"
-       ],
-       [
-        "巴西＋越南占羅布斯塔出口",
-        "約 65%"
-       ],
-       [
-        "巴西聖埃斯皮里圖州北部灌溉比例",
-        "約 90%"
-       ]
-      ]
-     }
-    },
-    "作者指出越南、巴西、印度這些主要產區並不具備「靠天然降雨種羅布斯塔」的條件，因此高度依賴灌溉；再加上遮蔭樹少、合成肥料用量高，與生態、生物多樣性保育和低碳經濟的目標相衝突。",
-    "他們不是叫業界放棄羅布斯塔，而是主張擴種到水分與溫度真正符合它天性的地方，同時改變栽培方式、做以氣候為重點的品種開發；也需要更細的氣候地圖，才能找出哪裡能永續地靠雨水種。研究由英國 Calleva Foundation 與 Amar-Franses Foster-Jenkins Trust 資助，作者聲明無利益衝突。"
-   ],
-   "why": "客人或同事聊到「阿拉比卡以後會不會被羅布斯塔取代」時，這篇是很好的反例：羅布斯塔不是天生耐旱，它原本長在水很多的地方，現在的大產區很多是靠灌溉撐起來的。所以「換成羅布斯塔」不等於「解決氣候問題」，水資源和肥料的成本只是被藏起來。烘豆或選豆時看到「耐氣候」這類行銷說法，可以多問一句：是靠什麼種出來的？",
-   "detail": [
-    "作者｜Aaron Davis（Kew）、Akshay Dashrath（SICC Labs）、Justin Moat（Kew）。",
-    "論文｜The Sustainability of Robusta Coffee Under Global Change—A Review。",
-    "刊登｜2026/08/27，《Sustainable Development》，開放取用。",
-    "核心主張｜野生羅布斯塔偏好河流、濕地、地下水等額外水源的環境。",
-    "模型盲點｜只看溫度、雨量的模型會把灌溉農場誤判成耐乾證據。",
-    "相關研究｜Kew 去年確立 liberica、excelsa 為不同物種；今年提出雜交種名 Coffea × libex。"
-   ],
-   "watch": "作者呼籲的細緻氣候地圖，以及 Kew 對 liberica、excelsa 等其他物種的後續研究。",
-   "link": "https://dailycoffeenews.com/2026/11/05/researchers-challenge-the-climate-resilient-robusta-narrative/",
-   "extra_links": [
-    {
-     "t": "論文原文（Wiley，開放取用）",
-     "u": "https://onlinelibrary.wiley.com/doi/10.1002/sd.71568"
-    }
-   ],
-   "note": "摘要依據 Daily Coffee News 報導；論文標題、作者、刊登日期已用 DOI 登錄資料核對，論文全文未逐字讀過。",
-   "pub": "2026-11-06"
-  },
-  {
-   "id": "drip-coffee-rebound-monterey",
-   "sec": "food",
-   "title": "拉花、調味拿鐵之後，美國黑咖啡回溫：近四分之一人偏好黑咖啡",
-   "orig": "After years of flavored lattes and decorated foam, regular drip coffee makes a rebound.",
-   "date": "2026/11/05",
-   "media": "Monterey County Weekly（引述 Drive Research）",
-   "author": "Dave Faries",
-   "tier": "T3",
-   "read": 2,
-   "summary": "加州地方媒體 Monterey County Weekly 的短文指出，過去幾十年咖啡潮流偏向手工特調、咖啡藝術與產地風土；一年前的報告還顯示滴濾咖啡點單持續下滑，比 2024 年少 3%。但根據消費者研究公司 Drive Research，2026 年至今近四分之一美國人偏好黑咖啡，高於原本的 18%。\n\nDrive 的調查認為經濟壓力是主因，超市端的數據也顯示 Folgers 目前賣得比 Starbucks、Dunkin' 好。但蒙特雷 Six Over Coffee & Company 店主 TJ Ellis 認為咖啡館裡的原因更單純：很多店的特調只比一般咖啡貴一塊美元，客人選滴濾是因為「滴濾咖啡會讓人坐下來好好享受」、「大家想回到生活中比較簡單的事」。文章也說，這不代表客人放棄精品豆，產地、烘焙和風味仍然重要。",
-   "why": "如果黑咖啡真的回溫，批次滴濾（batch brew）就是門市最容易被忽略的強項：出杯快、價格親民，又能展現豆子風味。吧台可以檢查批次滴濾的新鮮度與保溫時間，並準備一兩句介紹今天這壺用的是哪支豆，讓點「一般咖啡」的客人也喝得到我們的用心。",
-   "action": "記錄一週批次滴濾的杯數，跟上個月比，看看我們店裡是不是也有這個趨勢。",
-   "detail": [
-    "調查來源｜Drive Research：2026 年近 1/4 美國人偏好黑咖啡（原 18%）。",
-    "前一年｜滴濾咖啡點單比 2024 年少 3%（文中未註明報告來源）。",
-    "超市端｜Folgers 目前銷量超過 Starbucks、Dunkin'。",
-    "店家觀點｜TJ Ellis（Six Over Coffee & Company，蒙特雷）。"
-   ],
-   "note": "這是地方媒體的短篇趨勢文，主要依據 Drive Research 的消費者調查和單一店家看法，沒有附調查原文連結。今年 3 月 Toast 的點單數據則顯示拿鐵上升、滴濾下滑，兩者衡量的東西不同（偏好調查 vs. 實際點單），不能直接說趨勢已經反轉。",
-   "link": "https://www.montereycountynow.com/eat_drink/chill/after-years-of-flavored-lattes-and-decorated-foam-regular-drip-coffee-makes-a-rebound/article_c2a2f95d-2b49-4dc4-9b3a-93ed7b6872be.html",
-   "extra_links": [
-    {
-     "t": "對照：Toast 報告顯示拿鐵上升、滴濾下滑（DCN，2026/03）",
-     "u": "https://dailycoffeenews.com/2026/03/11/toast-report-shows-lattes-rising-as-drip-coffee-and-cold-brew-slip/"
-    }
-   ],
-   "pub": "2026-11-06"
-  },
-  {
-   "id": "japan-customer-harassment-law",
-   "sec": "food",
-   "title": "日本 10 月起企業有義務防範奧客騷擾：要設諮詢窗口、保護拒絕奧客的員工",
-   "orig": "",
-   "date": "2026/10/01",
-   "media": "公視新聞網（引述 NHK）",
-   "author": "徐家仁",
-   "tier": "T3",
-   "read": 3,
-   "summary": [
-    "日本修正後的《勞動施策綜合推進法》（労働施策総合推進法）在 2026 年 10 月 1 日施行，把防範「顧客騷擾」（日文「カスハラ」，也就是奧客對員工的騷擾）列為企業的義務。這次修法在 2025 年 6 月 11 日公布。",
-    "公視引述 NHK 報導，企業的義務包括：",
-    {
-     "list": [
-      "明確保護堅定拒絕奧客的員工；員工自己處理不了的狀況，要盡量讓其他員工知道、一起處理。",
-      "設立諮詢窗口，給受害員工精神上的照顧與輔導。",
-      "研擬防止再發生的對策。"
-     ]
-    },
-    "什麼算騷擾？NHK 整理專家意見：身體攻擊當然算；只有言語的話，要看說話的態度和是否持續。言語內容跟商品、服務完全無關，或手段是身體、精神上的攻擊，以及威嚇、壓迫性的言語，都算騷擾。NHK 舉了一個例子：一名男子買微波便當請店員加熱，因為外盒變形就對店員拍桌大吼，他受訪時說當時完全不知道這樣已經算騷擾。",
-    "NHK 也引述厚生勞動省「3 年前」的調查：受訪的 7,700 多家企業與機構中，四分之一曾遇過這類騷擾；醫療機構過半最高，其次是餐飲旅館業 46%，汽車出租業 43% 以上。部分航空公司從 2024 年起陸續取消服務人員制服上的名牌。"
-   ],
-   "why": "日本把「保護員工不受奧客騷擾」寫成企業的法律義務，重點不是叫店員忍，而是公司要有制度：誰出面接手、員工可以跟誰說、事後怎麼避免再發生。台灣沒有同樣的法律，但道理一樣。站吧台或門市遇到客人拍桌、吼叫、要求跟商品無關的事，不需要一個人硬撐，可以先請同事或店長接手。日本這套界線（身體攻擊、威嚇、跟服務無關的言語、持續糾纏）也可以拿來當我們自己判斷「客訴」還是「騷擾」的參考。",
-   "action": "店內約定一句暗號或手勢，遇到騷擾型客人時，第二個人馬上過來接手。",
-   "detail": [
-    "法律｜修正《勞動施策綜合推進法》（労働施策総合推進法）。",
-    "公布｜2025 年 6 月 11 日。",
-    "施行｜2026 年 10 月 1 日（部分規定在公布日或 2026 年 4 月 1 日先施行）。",
-    "企業義務｜保護員工、設諮詢窗口、精神照顧、防止再發生。",
-    "餐飲旅館業｜厚生勞動省調查中 46% 遇過顧客騷擾，僅次於醫療機構。"
-   ],
-   "note": "任務線索的標題「奧客鬧事不能只叫店員忍耐！日本新法要求企業保護員工」這次沒找到原報導，改用公視 10/1 引述 NHK 的報導，施行日與公布日用日本法律資訊網站 Keiyaku Watch 核對，兩者一致（2026/10/1）。公視寫成「厚生勞動省新規定」，實際上是修正法律、由厚生勞動省主管。調查的「3 年前」原文沒寫年份。",
-   "link": "https://news.pts.org.tw/article/829537",
-   "extra_links": [
-    {
-     "t": "Keiyaku Watch：労働施策総合推進法改正（日文）",
-     "u": "https://keiyaku-watch.jp/media/hourei/roudou-shisaku-2026/"
-    }
-   ],
-   "pub": "2026-11-06"
-  },
-  {
-   "id": "wowprime-hanlai-q3-2026",
-   "sec": "food",
-   "title": "連鎖餐飲前三季報喜：王品 EPS 14.32 元創新高，漢來美食已賺贏去年全年",
-   "orig": "",
-   "date": "2026/11/06",
-   "media": "工商時報",
-   "author": "姚舜",
-   "tier": "T3",
-   "read": 3,
-   "summary": [
-    "王品（2727）和漢來美食（1268）公布前三季財報，漢來前三季營收創歷史新高，王品則是第三季單季營收 66.1 億元和前三季 EPS 14.32 元創新高，連續四年賺超過一個股本；漢來美食前三季獲利已超過去年全年。",
-    {
-     "table": {
-      "cap": "前三季（累計）",
-      "cols": [
-       "公司",
-       "營收",
-       "年增",
-       "稅後純益",
-       "年增",
-       "EPS"
-      ],
-      "rows": [
-       [
-        "王品",
-        "195.2 億元",
-        "12.71%",
-        "11.9 億元",
-        "19.16%",
-        "14.32 元"
-       ],
-       [
-        "漢來美食",
-        "54.65 億元",
-        "18.36%",
-        "4.73 億元",
-        "45.5%",
-        "11.20 元"
-       ]
-      ]
-     }
-    },
-    {
-     "table": {
-      "cap": "第三季（單季）",
-      "cols": [
-       "公司",
-       "營收",
-       "稅後純益",
-       "年增",
-       "EPS"
-      ],
-      "rows": [
-       [
-        "王品",
-        "66.1 億元（歷史新高）",
-        "3.7 億元",
-        "7.75%",
-        "4.46 元"
-       ],
-       [
-        "漢來美食",
-        "17.89 億元（同期新高）",
-        "0.84 億元",
-        "28.7%",
-        "1.99 元"
-       ]
-      ]
-     }
-    },
-    "王品第三季靠暑假學生聚餐、父親節、七夕和中秋檔期；漢來美食則受惠台中漢神洲際購物廣場開幕與新餐廳展店。",
-    "第四季展望：王品牛排、夏慕尼、石二鍋都有新店計畫，天氣轉涼帶動和牛涮、青花驕、聚日式鍋物、尬鍋等鍋物品牌，加上「王品嚴選」零售的冷凍、常溫鍋物；漢來美食宴會廳尾牙訂單合計近 1.5 萬桌，自助餐「島語」第五店 11 月底前進駐台北大巨蛋 Garden City。報導也提到百貨週年慶與政府普發一萬元現金，法人看好第四季。"
-   ],
-   "why": "大型連鎖今年賺得多，主要靠節慶聚餐、尾牙和展店，也就是「把人聚在一起吃飯」的需求很強。對咖啡館來說，可以注意兩件事：一是年底尾牙、聚餐、耶誕跨年是客人預算比較鬆的時候，門市可以準備團體外帶、禮盒這類方便帶走的品項；二是王品把鍋物做成冷凍、常溫零售商品，餐廳品牌延伸到零售是大集團正在做的事，我們的掛耳包、豆子禮盒也是同一條路。",
-   "detail": [
-    "王品｜連續四年前三季賺逾 1 個股本。",
-    "漢來美食｜前三季獲利已超越去年全年。",
-    "漢來尾牙｜北、高三個宴會廳合計訂單近 1.5 萬桌。",
-    "島語｜全台第五店 11 月底前進駐台北大巨蛋 Garden City。"
-   ],
-   "note": "工商時報紙本日報，網頁標示 2026/11/06 03:00（任務線索寫 11/5）。第四季看好是報導與法人的說法，不是公司財測。報導寫漢來「北、高三個宴會廳」，沒說明分布。",
-   "link": "https://www.ctee.com.tw/news/20261106700279-439901",
-   "pub": "2026-11-06"
-  },
-  {
-   "id": "ay-o-prints-380-780nm-hiro-hiro",
-   "sec": "design",
-   "title": "靉嘔版畫展「380–780nm」11/14 台北開展：20 餘件彩虹絹印",
-   "orig": "",
-   "date": "2026/11/05",
-   "media": "非池中藝術網（Hiro Hiro Art Space 新聞稿）",
-   "author": "",
-   "tier": "T2",
-   "read": 8,
-   "summary": [
-    "台北中正區的 Hiro Hiro Art Space 將在 2026 年 11 月 14 日到 12 月 19 日推出「靉嘔版畫展：380–780nm」，展出日本激浪派（Fluxus）藝術家靉嘔（Ay-O）20 餘件絹印版畫。展名取自人眼可見光的波長範圍（約 380 到 780 奈米），呼應他一輩子用彩虹光譜作畫。這是畫廊 2024 年「虹的激浪狂熱分子」個展之後，再次介紹靉嘔，這次聚焦他產量最多、也最容易收藏的版畫。",
-    "靉嘔本名飯島孝雄，1931 年生於茨城縣，童年在日治時期的台灣念小學校（二年級和五年級），他形容在台灣的時光像一道彩虹。1958 年赴紐約，經小野洋子引薦加入激浪派；1966 年 35 歲代表日本參加第 33 屆威尼斯雙年展，展出可以用手觸摸的《彩虹環境 No.3》（牆上嵌了 65 個《手指盒》）。",
-    "他的方法是「借圖、上彩虹」：不自己發明形象，而是拿既有圖像（北齋、克利等）用光譜色帶重新覆蓋，色帶順著平行線走、有方向性。本展亮點之一是「彩虹克利」系列，以 Paul Klee 的畫為底本重新覆上光譜；另有〈Mr. & Mrs. Rainbow〉、〈RAINBOW HOLE〉、〈伊呂波歌〉、〈孔雀回首〉等。",
-    {
-     "table": {
-      "cap": "展覽資訊",
-      "cols": [
-       "項目",
-       "內容"
-      ],
-      "rows": [
-       [
-        "展期",
-        "2026/11/14–12/19"
-       ],
-       [
-        "地點",
-        "Hiro Hiro Art Space，台北市中正區紹興南街 10 號"
-       ],
-       [
-        "開放時間",
-        "原文沒寫"
-       ],
-       [
-        "票價",
-        "原文沒寫"
-       ],
-       [
-        "預約",
-        "原文沒寫"
-       ],
-       [
-        "開幕",
-        "原文沒寫（頁面標示 coming soon）"
-       ]
-      ]
-     }
-    }
-   ],
-   "why": "這檔幾乎是一堂「色彩系統」課：靉嘔用固定規則（光譜順序、平行色帶、有方向性）把任何圖像變成自己的風格，同一套規則可以套在北齋、克利、老虎或兔子上。做品牌或插畫的人可以想一想：自己的作品有沒有一條這麼清楚、別人一眼就認得的規則？\n\n絹印的工法也值得看實品：油性油墨一色一版逐色套印，一般 24 色，每色要乾大約三天，〈勸善懲惡〉用了 28 色、28 張網版。看漸層怎麼一格一格疊出來，對做包裝、菜單或海報特別色印刷很有參考價值。展期到 12/19，週末可以排進去，出發前先向畫廊確認開放時間。",
-   "action": "去看展時拍一張色帶交界的特寫，回來試著用同樣的「固定色序」規則重畫一張店內菜單插圖。",
-   "detail": [
-    "藝術家｜靉嘔（Ay-O），本名飯島孝雄，1931 年生於茨城縣。",
-    "台灣淵源｜日治時期在台灣念小學校（二年級、五年級）。",
-    "威尼斯｜1966 年第 33 屆，《彩虹環境 No.3》，牆上 65 個《手指盒》。",
-    "版畫獎｜1970 年〈彩虹北齋〉獲東京國際版畫雙年展東京國立近代美術館賞。",
-    "〈彩虹北齋〉｜版畫師做了 500 個絲網版、耗時一年。",
-    "製作時間｜複雜作品要三到六個月；版畫師和靉嘔對半分印好的作品。",
-    "名字由來｜「靉」取雲氣之意，「嘔」取自沙特《嘔吐》。",
-    "典藏｜大英博物館、史密森尼國立亞洲藝術博物館、東京國立近代美術館等。"
-   ],
-   "note": "資料來自非池中藝術網刊登的畫廊展覽介紹，頁面沒有標示刊登日期，也沒有寫開放時間、票價、預約方式；出發前請先向畫廊確認。〈彩虹北齋〉文中有介紹，但沒說是否在本展展出。 非池中頁面沒有刊登日期，這裡的日期是我們抓到的日期。",
-   "link": "https://artemperor.tw/tidbits/20622",
-   "extra_links": [
-    {
-     "t": "非池中：Hiro Hiro Art Space 展覽頁",
-     "u": "https://artemperor.tw/gallery/exhibitions/867"
-    }
-   ],
-   "pub": "2026-11-06"
-  },
-  {
-   "id": "tate-modern-ink-2027",
-   "sec": "design",
-   "title": "泰特現代首檔水墨展《Ink》2027/4/22 開幕，台港中藝術家同台",
-   "orig": "Ink",
-   "date": "2026/03/16",
-   "media": "Tate 官網；The Art Newspaper；FAD Magazine",
-   "author": "Gareth Harris（The Art Newspaper）",
-   "tier": "T1",
-   "read": 4,
-   "summary": [
-    "倫敦泰特現代美術館（Tate Modern）將在 2027 年 4 月 22 日到 8 月 30 日推出《Ink》，這是 Tate 史上第一次以水墨畫為主題的展覽。展覽在 2026 年 3 月 16 日隨 Tate 2027 年展覽計畫公布。",
-    "展覽約 80 件作品，分成「Life（生命）」、「the Garden（庭園）」、「Breath（氣息）」三個主題。Tate 說，水墨雖然遍及東亞與海外華人社群，這檔展覽聚焦中國大陸、香港和台灣在二十世紀重新發明水墨的關鍵藝術家，追溯他們之間的連結，呈現一個活躍的區域網絡，並挑戰西方現代藝術敘事裡「原創性、表現主義、前衛」這些熟悉的概念。",
-    "目前公布的參展者只有一位：宣傳主圖是台灣畫家袁旃 1999 年的絹本設色作品〈Jadeite Cabbage〉（96 × 170 公分）。完整藝術家名單還沒公布。",
-    {
-     "table": {
-      "cap": "展覽資訊",
-      "cols": [
-       "項目",
-       "內容"
-      ],
-      "rows": [
-       [
-        "展期",
-        "2027/4/22–8/30"
-       ],
-       [
-        "地點",
-        "Tate Modern，Eyal Ofer Galleries"
-       ],
-       [
-        "開放時間",
-        "週日到週四 10:00–18:00；週五、六 10:00–21:00"
-       ],
-       [
-        "票價",
-        "官網寫「Price to be confirmed」（未定）"
-       ],
-       [
-        "研究支持",
-        "Hyundai Tate Research Centre: Transnational（與 Hyundai Motor 合作）"
-       ]
-      ]
-     }
-    }
-   ],
-   "why": "展還沒開，所以現在沒有評論可讀；但這則值得記下來，因為台灣水墨被放進「二十世紀現代藝術」的主舞台，而不是放在「東方傳統」的角落。Tate 把題目定成生命、庭園、氣息，對做空間或品牌的人是很好的關鍵字：留白、筆墨的呼吸感、跟自然的關係，都是可以轉進店面陳設、包裝或菜單版面的語言。\n\n明年如果有人去倫敦，可以預先排進行程；在台灣，也可以趁這個機會回頭看看袁旃等台灣水墨畫家的作品。",
-   "detail": [
-    "定位｜Tate 第一檔水墨畫專題展（Tate 自稱「first ever」）。",
-    "規模｜約 80 件作品。",
-    "範圍｜中國大陸、香港、台灣的二十世紀藝術家。",
-    "主圖｜袁旃〈Jadeite Cabbage〉，1999，絹本設色，96 × 170 公分。",
-    "同年 Tate Modern｜首檔 Monet 展 2027/2/25–6/27。"
-   ],
-   "watch": "完整參展藝術家名單、票價，以及開幕後 The Art Newspaper、Guardian 等的評論。",
-   "note": "展覽 2027 年 4 月才開幕，目前沒有任何評論，參展名單也還沒公布。Time Out London 的展覽頁顯示「Thursday 10 September 2026」，和 Tate 官網展期不符，以官網為準。",
-   "link": "https://www.tate.org.uk/whats-on/tate-modern/ink",
-   "extra_links": [
-    {
-     "t": "The Art Newspaper：Tate 2027 年展覽計畫",
-     "u": "https://www.theartnewspaper.com/2026/03/16/tate-announces-major-david-hockney-edvard-munch-and-sonia-boyce-exhibitions-for-2027"
-    },
-    {
-     "t": "FAD Magazine：Tate 2027 exhibitions",
-     "u": "https://fadmagazine.com/2026/03/16/tate-2027-exhibitions-hockney-monet-munch/"
-    }
-   ],
-   "pub": "2026-11-06"
-  },
-  {
-   "id": "designart-tokyo-2026-highlights",
-   "sec": "design",
-   "title": "Designart Tokyo 十週年：紙盒個展、森林紙展、油炸紙花器",
-   "orig": "Six standout projects unveiled at Designart Tokyo 2026",
-   "date": "2026/11/05",
-   "media": "Dezeen",
-   "author": "Jane Englefield",
-   "tier": "T2",
-   "read": 4,
-   "summary": [
-    "第十屆 Designart Tokyo 在 10 月 30 日到 11 月 8 日舉行，約 150 個專案、來自 13 個國家的參展者分散在東京各地藝廊和快閃空間。今年主場在銀座的舊東京高速道路（KK Line）原址，現在一部分已改成高架公園；現場也開了 Designart Tokyo 第一家設計選物店，賣 Nendo、Alessi、Ronan Bouroullec、Kwangho Lee 等人的作品。Dezeen 挑了六個亮點，以下整理和平面、品牌、空間最相關的幾個：",
-    {
-     "list": [
-      "Box（21B Studio）：2021 年成立的東京工作室首次個展，在澀谷粗獷主義風格的 Tiers Gallery，展示用各種摺法和切口做出紙盒的可能性。宣傳海報本身是一張可以組裝的平板摺紙，組起來就像 Tiers Gallery 的幾何建築。",
-      "Forest: Perspectives（Oji Holdings × We+）：造紙公司王子控股（Oji Holdings）在銀座辦展，請設計師、木材專家、作家、廚師等九位專業者走進它管理的森林，各自回應。作品包括用落枝削成的湯匙、用類似和紙的製程以樹皮做成的木片；展場以「百科圖鑑式」陳列，由 Toshiya Hayashi 和 Hokuto Ando 創立的 We+ 設計。",
-      "Tempura Object（Cecil Nabenashi）：設計碩士生在東京中城展出「油炸」紙和纖維做成的花器與碗，用自己調配的非食用「麵衣」測試能否成為耐久的表面處理；他說下一步想炸一件衣服。",
-      "Industrial Romanticism：在港區 Axis Gallery（日本第一家設計專門藝廊，1981 年成立），由設計師 Yoshiki Matsuyama、Ryota Yokozeki 邀八家日本大廠的社內設計師做「熟悉產品的想像版原型」，參與者包括 Toto、Fujifilm；Yamaha 的 Ryusuke Baba 用原本會被淘汰的木料做了一台聲音古怪的鋼琴。"
-     ]
-    },
-    "另外兩件是產品類：Nomura 與 Aica Kogyo 合作、一拉就能拆的黏著膠帶 Pulling Apart（仍是原型），以及 Howdunit 能像手風琴一樣拉開的紗布檯燈 Peco Poco。"
-   ],
-   "why": "對平面和品牌工作者，21B Studio 那張「組起來就是展場建築」的摺紙海報最值得記：宣傳品本身就是作品，讓人帶回家還會動手。咖啡館的外帶盒、豆袋或活動傳單也可以這樣想，一張紙摺出店的樣子。\n\nOji Holdings 的展則是品牌溝通的好例子：一家造紙公司不講產品規格，而是邀九種職業的人去它的森林，用湯匙、樹皮紙片說「紙從哪裡來」。做空間的人可以參考 We+ 的圖鑑式陳列，把素材像標本一樣排開，很適合用在店內展示豆子產地或器物。",
-   "action": "試著把下一期活動傳單設計成能摺成小盒子或立牌的一張紙。",
-   "detail": [
-    "展期｜2026/10/30–11/8，東京多處。",
-    "規模｜約 150 個專案、13 個國家。",
-    "主場｜銀座舊東京高速道路（KK Line）原址。",
-    "Box｜21B Studio 首次個展，澀谷 Tiers Gallery。",
-    "Forest｜Oji Holdings 主辦、We+ 陳列設計，九位專業者參與。",
-    "Axis Gallery｜1981 年成立，日本第一家設計專門藝廊。"
-   ],
-   "note": "上一期已介紹的青年設計展 Alter 不在本文六選之列。展期到 11/8，讀者若人在東京只剩最後幾天。",
-   "link": "https://www.dezeen.com/2026/11/05/designart-tokyo-2026-highlights/",
-   "pub": "2026-11-06"
-  },
-  {
-   "id": "simonelli-science-driven-coffee-cup",
-   "sec": "skip",
-   "title": "Simonelli Group 與卡梅里諾大學辦咖啡科學研討會，11/19–20 舉行",
-   "orig": "Simonelli Group unveils Science Driven Coffee Cup programme",
-   "date": "2026/10/02",
-   "media": "Comunicaffè International",
-   "author": "",
-   "tier": "T2",
-   "read": 4,
-   "summary": "義大利咖啡機集團 Simonelli Group 和卡梅里諾大學（University of Camerino）透過合作的 Research & Innovation Coffee Hub（RICH），11 月 19–20 日在 Simonelli Group Campus 舉辦國際研討會「Science Driven Coffee Cup」，主題涵蓋化學、神經科學、AI、感官科學和咖啡技術，例如為什麼換杯子咖啡喝起來會比較甜。主持人包括 SCA 的 Eliana Cossio 和 ZHAW 的 Chahan Yeretzian；講者有 ZHAW Coffee Excellence Center 的 Samo Smrke、Suntory 的 Tomonori Suzuki，ICO 執行長 Vanúsia Nogueira 第二天開場。報名即可參加。",
-   "why": "這是廠商主辦的研討會議程公告，還沒有研究結果可以帶回吧台，所以先不放正刊；等會後有「杯子影響甜感」這類發表內容再追。",
-   "detail": [
-    "日期｜2026/11/19–20。",
-    "主辦｜Simonelli Group × 卡梅里諾大學（RICH）。"
-   ],
-   "note": "Global Coffee Report 原文網頁無法讀取，內容改用 Comunicaffè International 10/2 的議程報導。廠商主辦活動。",
-   "link": "https://www.gcrmag.com/simonelli-group-unveils-science-driven-coffee-cup-programme",
-   "extra_links": [
-    {
-     "t": "Comunicaffè：Science Driven Coffee Cup 2026",
-     "u": "https://www.comunicaffe.com/science-driven-coffee-cup-2026-simonelli-group-and-the-university-of-camerino-explore-the-future-of-coffee-through-science/"
-    }
-   ],
-   "pub": "2026-11-06"
-  },
-  {
-   "id": "matsu-vii-coffee-grounds-incense",
-   "sec": "skip",
-   "title": "連江縣 SBIR 輔導小柒咖啡：老酒酒香咖啡濃縮液加咖啡渣線香禮盒",
-   "orig": "",
-   "date": "2026/11/06",
-   "media": "台灣新聞雲（引述連江縣政府產業發展處）",
-   "author": "陳子榮",
-   "tier": "T3",
-   "read": 2,
-   "summary": "連江縣政府 114 年度 SBIR 計畫輔導小柒企業有限公司（小柒咖啡），推出「馬祖香循之道－老酒酒香咖啡濃縮液×咖啡渣線香零廢禮盒」：濃縮液以隨行萃設計，可冷泡、熱飲或調飲；線香用沖煮後的咖啡渣製成。禮盒已在小柒咖啡門市、南竿各 7-ELEVEN 等實體通路，以及小柒線上購、新光三越 SKM online、高鐵線上購販售。",
-   "why": "這是縣府輔導成果的宣傳稿，沒有製程、風味或銷量細節，所以沒選進正刊。咖啡渣做線香的點子可以記著，跟客人聊咖啡渣再利用時可以舉例。",
-   "detail": [
-    "計畫｜連江縣 114 年度地方產業創新研發推動計畫（SBIR）。"
-   ],
-   "note": "內容來自縣府產業發展處提供的新聞稿。",
-   "link": "https://886.news/archives/370046",
-   "pub": "2026-11-06"
   }
  ],
  "qa": [
