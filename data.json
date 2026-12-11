@@ -1,17 +1,16 @@
 {
  "edition": {
-  "id": "2026-12-11",
-  "no": 42,
-  "date": "2026-12-11",
-  "label": "12月11日 週五"
+  "id": "2026-12-12",
+  "no": 43,
+  "date": "2026-12-12",
+  "label": "12月12日 週六"
  },
  "intro": "第 {n} 期 cotori，傳送咖啡新知。按星星與留言回饋，讓 cotori 新知搜羅更準確；留言提問的，下一期就回答。",
  "keys": [
-  "25 種咖啡認證評分：最高只有 B、平均等於 F，卓越杯排最後；標章管的事各不相同，不要一概說成「永續」。",
-  "ICE 認證阿拉比卡庫存一個月翻倍到 38.2 萬袋，加上越南豐收，明年第一季生豆報價可能比較好談。",
-  "手搖飲麻古 12/17 賣耶加雪菲凍乾咖啡 80–95 元；連鎖咖啡冬季主打抹茶海苔、黑糖薑、草莓，咖啡只是基底。",
-  "哥倫比亞咖啡農女兒 Derlin Roa 拿下世界愛樂壓冠軍；美國青少年能量飲料 2018 年後回升，運動員約 35% 有喝。",
-  "ARTs：Hyperallergic 巴黎十大展覽、TOMICA 和島村同週換 logo、宜蘭「追光」映像節開展。"
+  "義式壓力超過 9 巴沒有幫助：華沙大學研究發現粉餅像海綿，5–6 巴後流速就持平，調濃縮先動研磨和粉量。",
+  "舊金山星巴克撤退、迷你獨立咖啡館接手；達拉斯 Houndstooth 開 12 年的店因房租傳漲三倍關門，租約是小店最大風險。",
+  "超商雙 12 咖啡寄杯把單杯壓到 30 元上下；foodpanda 一年送 5 千萬杯手搖飲，台中占五分之一。",
+  "ARTs：台中國際插畫博覽會 12/24–27、日本 12 月展覽清單、邁阿密 Reefline 海底藝術礁。"
  ],
  "weekly": null,
  "sections": [
@@ -41,6 +40,408 @@
   }
  ],
  "items": [
+  {
+   "id": "espresso-puck-poroelastic-9-bar-warsaw",
+   "sec": "science",
+   "title": "義式壓力超過 9 巴其實沒差：華沙大學物理學家發現粉餅像海綿，5–6 巴後流速就不再增加",
+   "orig": "A team of physicists set out to make the perfect coffee",
+   "date": "2026/12/06",
+   "media": "BBC Science Focus（引述 Physics of Fluids 論文）",
+   "author": "Hayley Bennett",
+   "tier": "T2",
+   "read": 6,
+   "summary": [
+    "波蘭華沙大學 Maciej Lisicki 和 Radost Waszkiewicz 團隊，向華沙咖啡公司 CoffeeLab 借了一台營業用義式機，在泵浦出口裝壓力感測器、用高精度秤即時秤咖啡液，再把新鮮和萃完的粉餅做 3D 掃描，前後做了幾百杯，結果發表在《Physics of Fluids》。",
+    {
+     "table": {
+      "cap": "研究發現",
+      "cols": [
+       "項目",
+       "結果"
+      ],
+      "rows": [
+       [
+        "粉餅性質",
+        "「多孔彈性」：會被壓縮，行為像海綿，不像沙子"
+       ],
+       [
+        "壓力與流速",
+        "約 5–6 巴以前，壓力越大流速越快；超過後粉餅被壓實，流速持平"
+       ],
+       [
+        "9 巴以上",
+        "Lisicki：「超過 9 巴其實沒那麼重要」，15–20 巴沒有額外好處"
+       ],
+       [
+        "9 巴標準",
+        "來自 1940 年代，根據的是較舊的研究"
+       ],
+       [
+        "脈衝萃取",
+        "反覆開關泵浦，可能增加通道效應"
+       ]
+      ]
+     }
+    },
+    "報導也引用咖啡 YouTuber James Hoffmann 的看法：9 巴是他建議的「絕對上限」，如果機器能調壓力，萃不好的時候「壓力低一點比較寬容」。"
+   ],
+   "why": "吧台調參數時，壓力常被當成「越高越萃得出來」，這份研究說法相反：粉餅會被壓實，壓力再高流速也不會跟著變快，反而可能更容易出現通道。實務上，調濃縮先動研磨、粉量和萃取時間，壓力維持 9 巴或略低就好；客人問「為什麼我家的 15 巴機器沒比較好喝」，可以用「粉餅像海綿」來解釋。",
+   "action": "找一支豆子，同研磨、同粉量，比較 9 巴和 7–8 巴（機器可調的話）的流速和口感。",
+   "detail": [
+    "研究團隊｜華沙大學 Maciej Lisicki、Radost Waszkiewicz",
+    "設備｜CoffeeLab 出借的營業用義式機",
+    "方法｜泵浦出口壓力感測、即時秤重、粉餅 3D 掃描"
+   ],
+   "note": "報導沒有寫論文的確切發表日期；這是一台機器、一種設定下的實驗結果。",
+   "link": "https://www.sciencefocus.com/science/one-change-home-coffee-taste-better",
+   "pub": "2026-12-12"
+  },
+  {
+   "id": "sf-tiny-indie-coffee-boom-2026",
+   "sec": "food",
+   "title": "舊金山新一波咖啡潮靠小店：星巴克關店，迷你獨立咖啡館一家家開，有店接手後營業額翻四倍",
+   "orig": "Blue Bottle started SF's last coffee boom. A wave of tiny indies is driving this one",
+   "date": "2026/12/08",
+   "media": "The San Francisco Standard",
+   "author": "Paolo Bicchieri",
+   "tier": "T2",
+   "read": 7,
+   "summary": [
+    "星巴克 9 月宣布關掉灣區十幾家店，卡斯楚區兩家大型連鎖咖啡都撤了；同一時間，舊金山冒出一批坪數很小的獨立咖啡館。",
+    {
+     "table": {
+      "cap": "報導裡的幾家店",
+      "cols": [
+       "店",
+       "特色"
+      ],
+      "rows": [
+       [
+        "Always Awake Coffee",
+        "老闆 2020 年買下、今年 4 月改成咖啡館；經理說營業額翻了四倍，「原本幾乎是快倒的店」"
+       ],
+       [
+        "Seiyun Yemeni Coffee",
+        "報導說是舊金山第一家女性經營的葉門咖啡館"
+       ],
+       [
+        "Le Mil's",
+        "專賣印度咖啡豆"
+       ],
+       [
+        "Adan Cafe",
+        "葉門咖啡館，週末開到晚上 10:30"
+       ],
+       [
+        "Hardware Coffee Co.",
+        "自己做數據：熱門區每 1,200 位居民就有一家獨立咖啡館，West Portal 一帶約 8,000 人才一家"
+       ],
+       [
+        "Corgi Cafe",
+        "今年開的 AI 支援連鎖，24 小時營業"
+       ]
+      ]
+     }
+    },
+    "報導歸納的原因：美國全國咖啡協會數據顯示喝咖啡的人是 2020 年 1 月以來最多；需求從一般商業豆轉向精品；咖啡館延伸到賣花、瑜伽、晚間營業；小坪數讓房租和人事成本壓得住；市政府也有「空店變活店」（Vacant to Vibrant）計畫幫創業者。"
+   ],
+   "why": "這篇對小店很有參考價值：連鎖撤退的地方，小而有個性的店反而接得住，例如專做葉門咖啡、印度豆，或晚上營業。我們可以想想自己的「一句話特色」是什麼，以及店內空間在晚間、週末有沒有其他用法。Hardware Coffee 算「每多少居民一家店」的做法，也是評估新店點的簡單方法。",
+   "detail": [
+    "星巴克｜9 月宣布關灣區十幾家店",
+    "Ember｜24 歲的 Ajay Vellayapan 在 Mission 區開店",
+    "小坪數例子｜Kissaten Hi-Fi、Black Jet Luncheonette、Abanico"
+   ],
+   "note": "報導提到高房租和咖啡價格上漲，但沒有給具體數字。",
+   "link": "https://sfstandard.com/2026/12/08/sf-independent-coffee-shop-boom/",
+   "pub": "2026-12-12"
+  },
+  {
+   "id": "houndstooth-dallas-henderson-closing-rent",
+   "sec": "industry",
+   "title": "房租傳漲三倍，達拉斯 Houndstooth 開了 12 年的創始店 12/13 熄燈",
+   "orig": "Houndstooth Will Close on Henderson on Dec. 13",
+   "date": "2026/12/03",
+   "media": "D Magazine；Daily Coffee News",
+   "author": "Caitlin Clark",
+   "tier": "T2",
+   "read": 2,
+   "summary": "德州精品咖啡 Houndstooth 在達拉斯 Henderson Avenue 的店，2014 年開到現在，12 月 13 日關門。D Magazine 報導，房租「據稱要漲三倍」；這棟建築 2022 年被不動產投資信託 Acadia Realty Trust 買下，Acadia 網站上的街區地圖已經沒有 Houndstooth，隔壁店家都還在。Daily Coffee News 的週報補充，關店是在 Instagram 上宣布，原因是租約沒談成；Houndstooth 在達拉斯還有 2 家、奧斯汀 5 家。",
+   "why": "精品咖啡館最大的風險常常不是生意，而是租約：房東換成大型不動產公司後，續約時漲價幅度可能一次就把店推出去。對我們的提醒是，租約到期前一兩年就要開始談、留好備案，並把「搬遷的成本」算進長期規劃。",
+   "detail": [
+    "開店｜2014 年",
+    "房東｜Acadia Realty Trust，2022 年買下建築",
+    "剩下的店｜達拉斯 2 家、奧斯汀 5 家"
+   ],
+   "note": "房租漲三倍是 D Magazine 的「據稱」說法，沒有房東或店家的正式數字。",
+   "link": "https://www.dmagazine.com/micropost/houndstooth-will-close-on-henderson-on-dec-13/",
+   "extra_links": [
+    {
+     "t": "Daily Coffee News 週報",
+     "u": "https://dailycoffeenews.com/2026/12/11/weekly-coffee-news-indies-fueling-san-francisco-boom-a-coffee-festival-expands/"
+    }
+   ],
+   "pub": "2026-12-12"
+  },
+  {
+   "id": "convenience-store-double-12-coffee-deals-2026",
+   "sec": "food",
+   "title": "超商雙 12 咖啡大戰：7-11 特大杯買 12 送 6、全家 2 杯 10 元、美廉社 22 杯 600 元",
+   "orig": "",
+   "date": "2026/12/11",
+   "media": "壹蘋新聞網",
+   "author": "莊偉祺",
+   "tier": "T3",
+   "read": 3,
+   "summary": [
+    "雙 12 前後各家超商的咖啡優惠：",
+    {
+     "table": {
+      "cap": "各家咖啡優惠",
+      "cols": [
+       "通路",
+       "優惠",
+       "期間"
+      ],
+      "rows": [
+       [
+        "7-ELEVEN",
+        "CITY CAFE 特大濃萃拿鐵／美式任選買 12 送 6（限量 8 萬組）；特大厚乳拿鐵、風味熱飲也買 12 送 6",
+        "12/13–12/20，APP 行動隨時取"
+       ],
+       [
+        "全家",
+        "阿里山優遊吧斯綜合美式、拿鐵、厚濃抹茶拿鐵 2 杯 10 元",
+        "12/11–12/15"
+       ],
+       [
+        "萊爾富",
+        "大杯特濃美式、拿鐵第 2 杯 5 元；特大杯第 2 杯 10 元；APP 大杯美式買 30 送 30",
+        "門市到 2027/1/5"
+       ],
+       [
+        "OKmart",
+        "大杯莊園美式＋2 顆茶葉蛋 49 元、拿鐵組 59 元",
+        "12/11–12/13"
+       ],
+       [
+        "美廉社",
+        "特大杯經典美式 22 杯 600 元、鮮奶拿鐵 22 杯 700 元",
+        "只有 12/12"
+       ]
+      ]
+     }
+    },
+    "美廉社的組合換算下來，美式每杯約 27.3 元、拿鐵約 31.8 元。"
+   ],
+   "why": "超商咖啡用寄杯把單杯壓到 30 元上下，接下來一兩週，客人手上都有「先買好的咖啡」。我們不必比價，反而是說明差異的好時機：豆子產地、烘焙日期、現場沖煮和可以調整的口味。也可以觀察這兩週來客數有沒有變化，作為明年檔期規劃的參考。",
+   "detail": [
+    "7-11 線上｜iOPEN Mall 結帳 3 單抽 365 杯 CITY CAFE",
+    "全家新品｜仙女穀粒醇奶茶、蕎麥穀粒醇奶茶嚐鮮價 59 元"
+   ],
+   "note": "單杯價多數是依原文總價換算；部分通路沒寫單杯原價。",
+   "link": "https://news.nextapple.com/life/20261211/AF354C62919F5A5EAF49C4B772035405",
+   "pub": "2026-12-12"
+  },
+  {
+   "id": "foodpanda-bubble-tea-50-million-cups-2026",
+   "sec": "food",
+   "title": "foodpanda 一年外送 5 千萬杯手搖飲：每分鐘 100 多杯，台中近 1 千萬杯居冠，最狂用戶年訂 600 次",
+   "orig": "",
+   "date": "2026/12/11",
+   "media": "三立新聞網",
+   "author": "賴俊佑",
+   "tier": "T3",
+   "read": 2,
+   "summary": "foodpanda 公布過去一年的手搖飲外送數據：至少 5 千萬杯，等於全年無休、每分鐘送出 100 多杯。台中市將近 1 千萬杯居全台之冠，大約每 5 張手搖飲訂單就有 1 張來自台中，桃園、新北緊追在後；全台最常點的用戶也在台中，一年訂了 600 次。\n\n同時 foodpanda 和《甄嬛傳》、大苑子推出 4 款聯名特調和 3 款盲盒，12/12 到 12/27 限定。",
+   "why": "手搖飲靠外送就有每分鐘 100 多杯的量，代表很多人習慣「在家、在辦公室等飲料來」。咖啡館如果有外送，可以想想哪些品項適合外送（冰的、不怕放的），包裝和封口也要能撐過送餐時間；聯名、盲盒這類話題操作，也是平台拉單的方式。",
+   "detail": [
+    "總量｜至少 5 千萬杯／年",
+    "城市｜台中近 1 千萬杯，其次桃園、新北"
+   ],
+   "note": "數據由 foodpanda 自行公布，報導沒有品項排行、時段或價格資料。",
+   "link": "https://setn.com/news/1953427",
+   "pub": "2026-12-12"
+  },
+  {
+   "id": "illustration-taichung-2026-expo",
+   "sec": "design",
+   "title": "台中國際插畫博覽會 12/24–27 移師台中國際會展中心：13 國創作者、60 多位韓國插畫家，主題「怪可愛」",
+   "orig": "",
+   "date": "2026/12/09",
+   "media": "新頭條 TheHubNews（主辦新聞稿）",
+   "author": "",
+   "tier": "T3",
+   "read": 3,
+   "summary": [
+    "2026 台中國際插畫博覽會（Illustration Taichung）由開翔國際展覽主辦，12 月 24 日到 27 日一連四天，第一次搬進台中國際會展中心。這是台北國際插畫博覽會 2025 年首度加開台中場後的第二屆。",
+    {
+     "table": {
+      "cap": "展覽資訊",
+      "cols": [
+       "項目",
+       "內容"
+      ],
+      "rows": [
+       [
+        "展期",
+        "2026/12/24（四）–12/27（日）"
+       ],
+       [
+        "地點",
+        "臺中國際會展中心"
+       ],
+       [
+        "主題",
+        "「怪可愛漫遊中 Stay Weird, Stay Cute」"
+       ],
+       [
+        "主視覺",
+        "鹿人（TWODEERMAN）"
+       ],
+       [
+        "參展",
+        "日本、韓國、泰國等 13 國海外創作者，韓國創作者 60 多位"
+       ],
+       [
+        "票券",
+        "ibon、ACCUPASS 早鳥到 12/18；有鹿人、變種吉娃娃（godgwawa）聯名公仔套票"
+       ],
+       [
+        "交通",
+        "展期有接駁車往返高鐵台中站、捷運文華高中站"
+       ]
+      ]
+     }
+    },
+    "展出原創插畫、角色 IP、圖像設計、潮流公仔、藝術玩具和文創商品，現場有塗鴉區、聯名拍貼、創作者似顏繪和留言牆。雙人快速通關套票限量 300 組，首日可提早 90 分鐘入場。"
+   ],
+   "why": "做插畫、角色 IP 的夥伴可以一次看到 13 國創作者的作品和周邊做法，也是觀察「插畫怎麼變成商品」的好地方：公仔、貼紙、包裝都有。韓國創作者這兩年在台灣插畫展的比重越來越高（12 月初的台北插畫藝術節也是），值得留意他們的風格和商品化方式。耶誕連假剛好在展期內。",
+   "detail": [
+    "主辦｜開翔國際展覽有限公司",
+    "早鳥截止｜12/18（五）",
+    "限量套票｜雙人快速通關雙公仔 300 組"
+   ],
+   "note": "新聞稿沒有寫一般票價和每日開放時間，請查主辦公告。",
+   "link": "https://www.thehubnews.net/archives/693493",
+   "pub": "2026-12-12"
+  },
+  {
+   "id": "japan-december-exhibitions-2026-bijutsutecho",
+   "sec": "design",
+   "title": "日本 12 月看什麼展：無人島野馬攝影、王澍與陸文宇「建築即庭園」、代代木公園免費戶外藝術",
+   "orig": "12月に見たい展覧会。岡田敦から萩尾望都、スタジオジブリ企画展まで",
+   "date": "2026/12/01",
+   "media": "美術手帖",
+   "author": "",
+   "tier": "T2",
+   "read": 5,
+   "summary": [
+    "日本藝術媒體《美術手帖》整理 12 月值得看的展覽，幾檔重點：",
+    {
+     "table": {
+      "cap": "12 月日本展覽",
+      "cols": [
+       "展覽",
+       "地點與展期",
+       "票價"
+      ],
+      "rows": [
+       [
+        "岡田敦「幻の馬 Yururi Island 1950–2026」：北海道根室外海無人島尤魯里島上的馬",
+        "東京都寫真美術館，12/1–2027/1/17，週一休",
+        "一般 1,200 日圓"
+       ],
+       [
+        "「コトバの重なる場所」：語言接觸和文化、支配的關係，今津景等參展",
+        "國立國際美術館（大阪），12/1–2027/3/14",
+        "一般 1,800 日圓，高中以下免費"
+       ],
+       [
+        "王澍＋陸文宇「建築すなわち庭」：中國建築師在日本首次完整個展",
+        "WATARI-UM 美術館（東京），12/4–2027/3/28",
+        "大人 1,500 日圓"
+       ],
+       [
+        "MEET YOUR ART FESTIVAL Annex：磯村暖、山內祥太、米澤柊的戶外計畫",
+        "代代木公園全景廣場，12/4–12/27",
+        "免費"
+       ]
+      ]
+     }
+    },
+    "同一篇的延伸閱讀也提到兩檔漫畫相關展：萩尾望都展「欧州への憧憬」在朝日集團大山崎山莊美術館，展出約 200 件原畫；吉卜力工作室企劃的「禪與吉卜力」在京都市京瓷美術館。"
+   ],
+   "why": "年底去日本的夥伴可以參考這份清單：喜歡攝影的看岡田敦，做空間的看王澍（他把「庭園」當成建築的思考方式，對店面動線和座位安排也有啟發），漫畫迷可以排萩尾望都的原畫展。代代木公園的戶外展免費，到東京順路就能看。",
+   "detail": [
+    "王澍｜2012 年普立茲克建築獎得主",
+    "萩尾望都｜代表作《波族傳奇》（ポーの一族）"
+   ],
+   "note": "萩尾望都展與吉卜力展的展期、票價，本文沒有寫，要看美術手帖另外的報導或主辦公告。",
+   "link": "https://bijutsutecho.com/magazine/news/exhibition/33393",
+   "pub": "2026-12-12"
+  },
+  {
+   "id": "reefline-miami-underwater-sculptures-2026",
+   "sec": "design",
+   "title": "沉到海底的雕塑長出生態：邁阿密 Reefline 藝術礁，汽車雕塑上生物量增加 379%，下一件是 26 噸鯨魚心臟",
+   "orig": "Habitats begin to grow on Reefline's sunken sculptures in Miami",
+   "date": "2026/12/11",
+   "media": "Dezeen",
+   "author": "Ellen Eberhardt",
+   "tier": "T2",
+   "read": 4,
+   "summary": [
+    "Reefline 是邁阿密海灘外海一條長 7 英里的「人工藝術礁」，由 Ximena Caminos 主導，預計要 10 到 15 年完成。第一期是阿根廷藝術家 Leandro Erlich 的一組汽車雕塑，去年底沉到海底。",
+    {
+     "list": [
+      "團隊說，雕塑沉下去之後，周圍生物量增加 379%、生物多樣性增加 153%",
+      "Erlich 的《Concrete Coral》表面長滿苔蘚蟲、海綿和黑海膽，看得到蝙蝠魚、鰻魚，也有護士鯊和魟魚出沒",
+      "邁阿密本地珊瑚實驗室用海堤上的珊瑚培育幼珊瑚，種到雕塑上"
+     ]
+    },
+    "下一期是倫敦藝術家 Petroc Sesti 的《Heart of the Okeanos》：一顆鯨魚心臟，長 17 英尺、重 26 公噸，延到明年 1 月中旬沉放；之後還有 OMA 和 Carlos Betancourt 與 Alberto Latorre 的作品。Caminos 也坦白說：「我們用的是海洋用混凝土，但混凝土本身是很糟的材料。」"
+   ],
+   "why": "這是裝置藝術「離開美術館」的極端例子：作品的完成要靠海洋生物慢慢長上去，觀眾要潛水才看得到。對做空間和裝置的夥伴，可以想想作品和時間、自然的關係；店裡的植栽、會隨時間變化的材質（木頭、黃銅），也是同樣的思路。",
+   "detail": [
+    "Sesti 的鯨心｜長 17 英尺、高 7.6 英尺、寬 9 英尺",
+    "Sesti｜「任何鯨魚擱淺都是悲劇，這件作品因此有詩意」"
+   ],
+   "note": "生物量和多樣性的數字是 Reefline 團隊自己的說法；報導也指出，人工礁的生態影響學界仍在研究。",
+   "link": "https://dezeen.com/2026/12/11/reefline-underwater-sculpture-habitats-miami-art-week-2026",
+   "pub": "2026-12-12"
+  },
+  {
+   "id": "skip-lavazza-tabli-target-2026",
+   "sec": "skip",
+   "title": "Lavazza 膠囊機 Tablì 進美國 Target：線上和 50 家 Super Target",
+   "orig": "Weekly Coffee News",
+   "date": "2026/12/11",
+   "media": "Daily Coffee News",
+   "author": "",
+   "tier": "T2",
+   "read": 1,
+   "summary": "Lavazza 的 Tablì 系統擴大到 Target 線上和 50 家 Super Target，是它在美國第一個實體零售通路。",
+   "why": "大品牌膠囊系統的美國通路消息，對我們沒有影響。",
+   "detail": [],
+   "link": "https://dailycoffeenews.com/2026/12/11/weekly-coffee-news-indies-fueling-san-francisco-boom-a-coffee-festival-expands/",
+   "pub": "2026-12-12"
+  },
+  {
+   "id": "skip-smile-tiger-alberta-franchise",
+   "sec": "skip",
+   "title": "加拿大 Smile Tiger 咖啡在亞伯達省簽 15 家加盟，合約中的展店數到 60 家",
+   "orig": "Weekly Coffee News",
+   "date": "2026/12/07",
+   "media": "Daily Coffee News（引述 Happy Belly Food Group 公告）",
+   "author": "",
+   "tier": "T2",
+   "read": 1,
+   "summary": "Happy Belly Food Group 宣布，旗下 Smile Tiger 透過既有加盟主在亞伯達省再簽 15 家店，合約中的展店數累計 60 家。",
+   "why": "上市公司的加盟展店公告，離我們遠。",
+   "detail": [],
+   "link": "https://dailycoffeenews.com/2026/12/11/weekly-coffee-news-indies-fueling-san-francisco-boom-a-coffee-festival-expands/",
+   "pub": "2026-12-12"
+  },
   {
    "id": "coffee-watch-certification-scorecard-2026",
    "sec": "industry",
@@ -16354,519 +16755,6 @@
    "note": "只讀到標題，未讀全文，可能屬於品牌宣傳稿。",
    "link": "https://sprudge.com/ny-based-colombian-coffee-roaster-devocion-releases-limited-edition-2026-holiday-blend-unveils-its-holiday-gift-guide-1600759.html",
    "pub": "2026-11-13"
-  },
-  {
-   "id": "black-sheep-robusta-85pct",
-   "sec": "industry",
-   "title": "英國連鎖 Black Sheep 押注精品羅布斯塔：約 150 家店，羅布斯塔占咖啡銷售約 85%",
-   "orig": "Specialty Robusta and Mastering Seasonal Launches w/ Gabriel Shohet of Black Sheep Coffee",
-   "date": "2026/11/11",
-   "media": "Fresh Cup",
-   "author": "Garrett Oden",
-   "tier": "T2",
-   "read": 12,
-   "summary": [
-    "Fresh Cup 的 Coffee Think Tank 播客訪問 Black Sheep Coffee 共同創辦人 Gabriel Shohet。Black Sheep 2013 年由 Shohet 和 Eirik Holth 創立，一開始就在英國街頭市集賣 100% 精品級羅布斯塔，當時羅布斯塔在精品圈「幾乎是髒話」。",
-    {
-     "table": {
-      "cap": "Black Sheep 現況（Shohet 自述）",
-      "cols": [
-       "項目",
-       "內容"
-      ],
-      "rows": [
-       [
-        "門市",
-        "約 150 家，分布英國、中東、美國"
-       ],
-       [
-        "招牌",
-        "robusta revival 濃縮，羅布斯塔約占咖啡銷售 85%"
-       ],
-       [
-        "展店",
-        "先用約 50 家直營店驗證模式，再開放加盟"
-       ],
-       [
-        "季節菜單",
-        "比其他高成長連鎖更早推香蕉、焙茶等口味"
-       ]
-      ]
-     }
-    },
-    "訪談談到：以前的羅布斯塔為什麼大多難喝、照精品阿拉比卡的方式處理後有什麼不同，以及為什麼羅布斯塔適合加奶的飲品，做濾杯就沒那麼好。Shohet 也說曾想把自家豆子放上英國的杯測桌和其他品牌、冠軍咖啡師一起比，卻被拒絕；最後說服他們的是街上客人的反應，不是咖啡圈的認可。Fresh Cup 團隊在奧斯汀門市喝到的 robusta revival，描述是厚重、順口，有巧克力和核桃調性。"
-   ],
-   "why": "這則接續先前「精品羅布斯塔」的問答：Black Sheep 是把精品羅布斯塔做成連鎖的實例，數字和說法都來自創辦人本人，屬於業者觀點。對吧台的啟發是「用途」：羅布斯塔放進拿鐵、牛奶飲品比做手沖更合理。客人問「羅布斯塔是不是比較差」時，可以說品質取決於處理方式，也看用在什麼飲品。",
-   "action": "有機會拿到精品級羅布斯塔時，和平常的拿鐵配方並排試一次，比較厚度和奶感。",
-   "detail": [
-    "新品測試｜他主張不要跟風競品上新品，要自己真的喜歡才推。",
-    "設備｜奧斯汀門市用 Eversys 全自動義式機出杯。"
-   ],
-   "note": "85%、150 家等數字是 Shohet 在訪談中的說法，沒有財報佐證。",
-   "link": "https://freshcup.com/specialty-robusta-and-mastering-seasonal-launches-w-gabriel-shohet-of-black-sheep-coffee/",
-   "pub": "2026-11-12"
-  },
-  {
-   "id": "taiwan-intl-coffee-show-2026",
-   "sec": "industry",
-   "title": "台灣國際咖啡展 11/13–16 南港展覽館 1 館：同場有創意飲品賽和拉花、世界盃沖煮冠軍秀",
-   "orig": "",
-   "date": "2026/11/12",
-   "media": "展昭國際（主辦單位官網）",
-   "author": "",
-   "tier": "T1",
-   "read": 3,
-   "summary": [
-    "2026 台灣國際咖啡展明天開幕。以下以主辦單位展昭國際官網為準：",
-    {
-     "table": {
-      "cap": "展覽資訊",
-      "cols": [
-       "項目",
-       "內容"
-      ],
-      "rows": [
-       [
-        "日期",
-        "11/13（五）–11/16（一）"
-       ],
-       [
-        "時間",
-        "10:00–18:00，最後一天 17:00 結束"
-       ],
-       [
-        "地點",
-        "台北南港展覽館 1 館（經貿二路 1 號）"
-       ],
-       [
-        "票務",
-        "現場售票"
-       ],
-       [
-        "同場活動",
-        "台灣咖啡師創意飲品競賽、台灣拉花與世界盃沖煮冠軍表演"
-       ],
-       [
-        "同期展",
-        "台灣國際茶業博覽會、台灣國際食品加工設備展、台北國際酒展"
-       ]
-      ]
-     }
-    },
-    "官網展品分類包括咖啡設備、咖啡原物料、濾掛與即溶、茶飲、吧台與廚房設備、烘焙甜點冰品設備、包材等。官網另外提醒：穿拖鞋不能入場，寵物除導盲犬外不能進場。"
-   ],
-   "why": "這是一年一次能一口氣看完磨豆機、義式機、包材和新豆商的場合。想看設備或找包材的同事，可以先挑好要逛的攤位類別；週一最後一天 17:00 就收，安排休假時要注意。",
-   "action": "去逛的人拍下有興趣的包材或小設備，回來放在群組一起討論。",
-   "detail": [
-    "入場提醒｜不能穿拖鞋。",
-    "外國買主｜要先線上登記取得 QR Code，每天一組。"
-   ],
-   "note": "媒體報導的參展家數、攤位數這次沒有在官網核對到，所以沒寫。",
-   "link": "https://www.chanchao.com.tw/coffee/en/visitor.asp",
-   "pub": "2026-11-12"
-  },
-  {
-   "id": "longer-fermentation-96-740-hours",
-   "sec": "science",
-   "title": "發酵從 8 小時拉到 740 小時：研究顯示時間越長不一定越高分，買豆該問溫度和氧氣",
-   "orig": "96 to 740 hours: The push for longer coffee fermentation",
-   "date": "2026/11/11",
-   "media": "Perfect Daily Grind",
-   "author": "",
-   "tier": "T2",
-   "read": 7,
-   "summary": [
-    "過去產地普遍把發酵控制在 8 小時左右，在哥倫比亞超過 20 小時就算「延長發酵」。現在精品菜單上常見發酵好幾天、甚至好幾週的批次。生產成本和價格波動是主因：長發酵不用大筆投資設備，就可能做出特殊風味、拿到高分和好價錢。",
-    {
-     "table": {
-      "cap": "文中的長發酵案例",
-      "cols": [
-       "案例",
-       "做法"
-      ],
-      "rows": [
-       [
-        "2026 德國咖啡師冠軍 Felix Hohlmann 比賽豆",
-        "哥倫比亞薇拉的藝伎：氧化 48 小時＋厭氧 48 小時＋密封水槽 72 小時，共 168 小時"
-       ],
-       [
-        "Finca San Luis（托利馬，2022）",
-        "整顆果實封袋 36 小時、日曬 4 天，再回袋發酵 29 天，共 740 小時"
-       ],
-       [
-        "印度 Kalledevarapura 莊園",
-        "720 小時黑蜜處理，晚收的 Chandragiri（SLN 13）果實"
-       ]
-      ]
-     }
-    },
-    "研究結果並不支持「越久越好」：",
-    {
-     "list": [
-      "Cenicafé 2025 年在《Foods》發表的試驗，Castillo 品種發酵到 192 小時，時間對杯測分數沒有顯著影響；72 小時後生豆物理品質反而下降，密封槽、96 小時以內的組合整體最好。",
-      "巴西研究的杯測分數在 185.5 小時達到高峰 83.24 分，200 小時以後下降。",
-      "超過 96 小時的研究本來就很少。"
-     ]
-    },
-    "風險也高：控制不好會出現醋酸、酒精味，整批報銷。740 小時那批剛做好時喝起來像巴薩米克醋和橄欖，要放好幾個月風味才穩定。處理顧問 Lucia Solis 認為，溫度、氧氣、用水、整顆果實還是去皮，都比時數重要；長發酵有時只是因為曬床不夠，先把豆子放在密封袋裡等。"
-   ],
-   "why": "菜單或豆袋上寫「發酵 300 小時」不等於比較好喝，也不能拿不同批次的時數互比。客人被長時數吸引時，可以把重點帶回杯中的風味；店裡挑豆時，跟進口商要的是溫度、氧氣、添加物、乾燥和熟成時間這些細節。",
-   "detail": [
-    "遮味｜長發酵也被用來蓋過 Castillo、Colombia 等抗病品種的植物味、金屬味。",
-    "時數灌水｜270 小時的共發酵加上前段密封，實際約 330 小時；部分乾燥期間的微生物活性也低很多。",
-    "可重現性｜同樣的五天處理換一座莊園做，喝起來就變平淡。",
-    "買家建議｜Solis 建議買家不論結果都承諾收購，和生產者分擔實驗風險。"
-   ],
-   "link": "https://perfectdailygrind.com/2026/11/the-push-for-longer-coffee-fermentation/",
-   "pub": "2026-11-12"
-  },
-  {
-   "id": "graphene-membrane-decaf-after-brew",
-   "sec": "science",
-   "title": "煮好再去咖啡因：澳洲團隊用氧化石墨烯膜過濾，咖啡因減少約 47%，還在早期階段",
-   "orig": "Researchers Make Membrane That Decaffeinates Liquid Coffee",
-   "date": "2026/11/11",
-   "media": "Daily Coffee News（引述 Journal of Membrane Science）",
-   "author": "Daily Coffee News Staff",
-   "tier": "T2",
-   "read": 4,
-   "summary": [
-    "新南威爾斯大學（UNSW）Yihan Tian 領導、和日本岡山大學合作的研究，9 月發表在《Journal of Membrane Science》。一般低因是在生豆階段用水、二氧化碳或溶劑去咖啡因；這個方法是直接過濾「已經沖好」的咖啡。",
-    "團隊用多層氧化石墨烯做膜，加入鈣離子和海藻來源的海藻酸鈉調整通道大小，讓咖啡因被攔下、其他成分留在液體裡。",
-    {
-     "table": {
-      "cap": "實驗條件與結果",
-      "cols": [
-       "項目",
-       "內容"
-      ],
-      "rows": [
-       [
-        "樣本",
-        "市售冷凍乾燥即溶咖啡稀釋液，每次 100 毫升"
-       ],
-       [
-        "過濾",
-        "室溫、真空，24 小時"
-       ],
-       [
-        "咖啡因",
-        "每毫克咖啡固形物 24.64 → 12.95 微克，減少 47.4%"
-       ],
-       [
-        "其他成分",
-        "葫蘆巴鹼等仍測得到，但多項濃度也下降"
-       ],
-       [
-        "風味",
-        "沒有做感官測試"
-       ]
-      ]
-     }
-    },
-    "作者自己說這是「早期展示」，在真實咖啡中的通量仍然偏低；過濾速度、堵塞、清洗重複使用和成本都還要研究。"
-   ],
-   "why": "目前離店裡用得到還很遠：過濾要 24 小時，也不知道會不會變難喝。客人問「有沒有煮好再去咖啡因的東西」，可以說有研究，但還在實驗室；2022 年西雅圖一家新創推過類似的濾包，現在網站已經關了。低因需求還是要靠好的低因生豆。",
-   "detail": [
-    "過去案例｜西雅圖 Decafino 2022 年宣稱 8 分鐘去除最多 80% 咖啡因，現況不明。",
-    "作者提醒｜膜的表現「不能只看單一指標」。"
-   ],
-   "link": "https://dailycoffeenews.com/2026/11/11/researchers-make-membrane-that-decaffeinates-liquid-coffee/",
-   "pub": "2026-11-12"
-  },
-  {
-   "id": "coffee-futures-fund-cafe-owners",
-   "sec": "food",
-   "title": "獨立咖啡館約六成撐不過 5 年：Coffee Futures Fund 說缺的不是好咖啡，是經營指導",
-   "orig": "Who’s Teaching Coffee Shop Owners How to Succeed?",
-   "date": "2026/11/11",
-   "media": "Barista Magazine",
-   "author": "",
-   "tier": "T2",
-   "read": 6,
-   "summary": [
-    "Barista Magazine 介紹 Coffee Futures Fund（CFF）。創辦人 Akshat Khandelwal 引用的數字是：大約每 10 家獨立咖啡館有 6 家撐不過前 5 年，原因多半不是咖啡或服務不好，而是在關鍵時刻沒有有經驗的人可以問。",
-    "他的說法是，精品咖啡 30 年來很會教人煮咖啡、杯測、烘豆，卻沒教老闆怎麼經營：開店前要準備多少資金、何時聘第一位店長、要不要簽第二家店的租約、怎麼讓團隊不靠老闆也能運作。CFF 提供導師輔導、社群、教育課程，部分個案也會投資，目標是讓獨立咖啡館長期存活的機率加倍。",
-    {
-     "list": [
-      "開一家精品咖啡館在美國含裝修、設備、周轉金，約需 10 萬到 30 萬美元。",
-      "Khandelwal 說最常見的障礙是「對頭三年沒有誠實的想像」；他開店前拜訪多位老闆，大多數人給的建議是「不要開」。",
-      "他認為網路影片可以教觀念，卻無法告訴你「你的狀況正不正常、漏了什麼、接下來會怎樣」。"
-     ]
-    }
-   ],
-   "why": "這篇講的是吧台以外的那一半工作。對想要哪天自己開店、或想往店長走的同事，值得想想：排班、成本、團隊交接這些事，平常在店裡就看得到、學得到。不懂的地方直接問，比自己摸索快。",
-   "detail": [
-    "CFF 定位｜認為經營指導和資金一樣有價值，不只是投資基金。",
-    "數字來源｜「六成五年內收」是 Khandelwal 的說法，文中沒列出研究出處。"
-   ],
-   "note": "文章介紹單一組織，內容以創辦人觀點為主。",
-   "link": "https://www.baristamagazine.com/whos-teaching-coffee-shop-owners-how-to-succeed/",
-   "pub": "2026-11-12"
-  },
-  {
-   "id": "borrow-ideas-not-the-look",
-   "sec": "food",
-   "title": "向別家咖啡館學什麼？學待客和思路，不要只抄裝潢和菜單",
-   "orig": "Smart Cafe Operators Know How to Borrow Ideas from Competitors",
-   "date": "2026/11/11",
-   "media": "Fresh Cup",
-   "author": "Julie Hanell",
-   "tier": "T2",
-   "read": 5,
-   "summary": [
-    "Fresh Cup 的 Operator Notes 專欄，作者是電子報 The Coffee Dispatch 的創辦人 Julie Hanell。她提到今年一項研究分析了第三波咖啡館越長越像的現象（裸磚、回收木、黑板、古董家具），認為照抄外觀或配方，卻不懂原店為什麼成功，很容易失敗。",
-    {
-     "list": [
-      "先研究再借：在喜歡的店坐一整天，記下每個細節，是音樂、店員打招呼的方式，還是托盤、杯子的材質。",
-      "借待客：外觀最容易抄，溫度最難抄；招呼和道別不用錢，可以教給現有團隊。",
-      "文化菜單別硬搬：她在印度輔導的連鎖常引進歐式甜點，例如巧克力可頌，當地客人不一定買單。",
-      "每個選擇都指向同一個概念：例如森林主題的店把集點卡印在可以種的種子紙上。"
-     ]
-    },
-    "她的結論是：值得留下的點子，是你說得出為什麼要做的那些，客人也會覺得真誠。"
-   ],
-   "why": "對門市最實用的是「借待客」這條：去別家店喝咖啡時，留意他們怎麼招呼、怎麼送客、怎麼介紹豆子，比拍裝潢更有用。回店裡分享時，順便說說為什麼那個做法適合或不適合我們。",
-   "action": "下次去別家店，記下一個讓你舒服的待客細節，回來跟大家說。",
-   "detail": [
-    "延伸閱讀｜同一專欄另一篇主張：配方一定會被抄，但有故事的飲品抄不走。"
-   ],
-   "link": "https://freshcup.com/smart-cafe-operators-know-how-to-borrow-ideas-from-competitors/",
-   "pub": "2026-11-12"
-  },
-  {
-   "id": "seven-weird-things-coffee-body",
-   "sec": "fun",
-   "title": "咖啡在身體裡的 7 件怪事：低因也會讓人想上廁所、配餐喝會影響鐵吸收",
-   "orig": "Seven of the Weirdest Things Coffee Does to Your Body",
-   "date": "2026/11/11",
-   "media": "Daily Coffee News（作者 Emma Beckett）",
-   "author": "Emma Beckett",
-   "tier": "T2",
-   "read": 5,
-   "summary": [
-    "咖啡不只是咖啡因溶在熱水裡，裡面有數百種生物活性物質，有些效果連低因也有。文章整理的 7 件事：",
-    {
-     "list": [
-      "想上廁所：一項研究中約十分之三的人喝完不久就有便意，一般和低因都會，所以不只是咖啡因；加的牛奶乳糖、部分代糖也可能有影響。",
-      "胃食道逆流、眼壓、耳朵：可能讓部分人逆流加重；青光眼或高眼壓者喝咖啡因眼壓可能暫時升高；偏頭痛方面，適量能緩解，太多或突然減量反而可能誘發。",
-      "和藥物互相影響：會降低甲狀腺藥 levothyroxine、骨鬆藥 alendronate 的吸收；抗生素 ciprofloxacin 會讓咖啡因代謝變慢。",
-      "膽固醇：咖啡醇（cafestol）和咖啡白醇（kahweol）會提高總膽固醇和 LDL，但短期試驗也看到脂蛋白(a)下降，整體對心血管的意義還不清楚。",
-      "腸道菌：部分綠原酸和梅納反應產物會到大腸被細菌分解，但證據還不足以稱咖啡為益生元。",
-      "鐵吸收：配餐喝咖啡會大幅降低植物性非血基質鐵的吸收，主因是多酚，不是咖啡因。",
-      "啟動消化：一般和低因咖啡都會刺激胰臟分泌胰蛋白酶。"
-     ]
-    }
-   ],
-   "why": "這些都是客人很常問的閒聊題，文章幫我們把「確定的」和「還不確定的」分開了。回答時避免給醫療建議：例如有客人說正在吃甲狀腺藥，可以建議他問醫師或藥師怎麼錯開喝咖啡的時間，而不是自己下結論。",
-   "detail": [
-    "低因也一樣｜便意和胰蛋白酶分泌，一般和低因都會。"
-   ],
-   "note": "這是科普整理文，原文沒有逐點附上研究出處，各點細節需另外查證。",
-   "link": "https://dailycoffeenews.com/2026/11/11/seven-of-the-weirdest-things-coffee-does-to-your-body/",
-   "pub": "2026-11-12"
-  },
-  {
-   "id": "cosmopolis-coffee-portland",
-   "sec": "food",
-   "title": "波特蘭新店 Cosmopolis Coffee：接手 12 年老店的 460 平方英尺小空間，墨西哥陶磚吧台",
-   "orig": "A World of Influences Converges at Cosmopolis Coffee in Portland",
-   "date": "2026/11/11",
-   "media": "Daily Coffee News",
-   "author": "Howard Bryman",
-   "tier": "T2",
-   "read": 5,
-   "summary": [
-    "美國波特蘭 Irvington 社區南端開了新店 Cosmopolis Coffee，位置原本是經營超過 12 年的 Saint Simon Coffee，6 月收掉 Broadway 店。空間約 460 平方英尺（約 13 坪），重新裝修得明亮許多：吧台正面貼墨西哥製的陶磚，搭配陶土吊燈、兩面窗、白牆白磚，吧台後方是白色 La Marzocco Linea。",
-    "創辦人 Conor Carrigan 的烘豆生意 2023 年從網路起家，後來進農夫市集，現在在 Buckman Coffee Factory 共享烘豆廠用 10 公斤 Proaster 烘全部的豆子。他說要做一家「以咖啡為主」的店，既是社區的店，也讓全市的人來試自家豆。他也和顧問一起做杯測與品管。"
-   ],
-   "why": "小坪數、共享烘豆廠、先網路和市集再開實體店，是很典型的小品牌成長路徑。對我們的參考是空間：一個材質（陶磚）加一個色系（白），就能讓小店有辨識度。",
-   "detail": [
-    "烘豆路徑｜先在 Curate Coffee Collective 共享烘豆廠，該廠收掉後換到其他共享設施，現在在 Buckman。"
-   ],
-   "link": "https://dailycoffeenews.com/2026/11/11/a-world-of-influences-converges-at-cosmopolis-coffee-in-portland/",
-   "pub": "2026-11-12"
-  },
-  {
-   "id": "npm-south-fishing-joy-2026",
-   "sec": "design",
-   "title": "故宮南院「漁樂圖—知漁之樂特展」：元唐棣、明唐寅國寶，26 組件展到 2027/2/14",
-   "orig": "",
-   "date": "2026/11/11",
-   "media": "中央社",
-   "author": "蔡智明",
-   "tier": "T2",
-   "read": 3,
-   "summary": [
-    "故宮南院（嘉義縣太保）推出「漁樂圖—知漁之樂特展」，共展出 26 組件國寶與院藏作品，展期到 2027 年 2 月 14 日。策展人是故宮書畫文獻處邱士華，展覽分成兩條脈絡：",
-    {
-     "table": {
-      "cap": "兩大主題與代表作",
-      "cols": [
-       "主題",
-       "代表作"
-      ],
-      "rows": [
-       [
-        "漁家生活之樂",
-        "元 唐棣〈霜浦歸漁圖〉：尺幅巨大，樹有李成、郭熙一路的蟹爪枝，山石用雲頭皴，畫三個漁夫談笑前行"
-       ],
-       [
-        "文人漁隱之樂",
-        "明 唐寅〈溪山漁隱〉山水長卷：文人在秋天水岸划船、對飲、吹笛、垂釣"
-       ]
-      ]
-     }
-    },
-    "邱士華說明，歷代畫家畫的是心中理想的漁人生活：江湖上撒網的小船、蘆葦深處垂釣的孤高漁父，以及漁暇時移舟相聚的宴飲。"
-   ],
-   "why": "週末到南部可以排進行程；想看古畫怎麼處理大尺幅構圖、長卷敘事，這檔很適合。〈溪山漁隱〉一路展開的「生活場景」，也是做插畫、店內長幅牆面或菜單插圖時可以參考的敘事方式。",
-   "detail": [
-    "展期｜即日起至 2027/2/14。",
-    "地點｜故宮南院。",
-    "票價與開放時間｜這次沒查到，請以故宮南院官網為準。"
-   ],
-   "link": "https://www.cna.com.tw/news/acul/202611110067.aspx",
-   "pub": "2026-11-12"
-  },
-  {
-   "id": "koto-giffgaff-signpost-rebrand",
-   "sec": "design",
-   "title": "Koto 為英國電信 Giffgaff 改品牌：把最後一個 f 做成箭頭，加入酸綠色和自訂字體 Giffsans",
-   "orig": "Koto points Giffgaff towards its next chapter with a signpost-led rebrand",
-   "date": "2026/11/11",
-   "media": "Creative Boom",
-   "author": "",
-   "tier": "T2",
-   "read": 5,
-   "summary": [
-    "英國行動電信 Giffgaff（會員超過 400 萬、2021 年起屬於 Virgin Media O2，仍自認是挑戰者品牌）請全球設計公司 Koto 改版。核心概念是「路標」：幫會員決定下一步。",
-    {
-     "table": {
-      "cap": "改版重點",
-      "cols": [
-       "元素",
-       "做法"
-      ],
-      "rows": [
-       [
-        "字標",
-        "最後一個 f 收尾成尖角，變成小箭頭；同一個形狀用在整套系統，指向價格、優惠"
-       ],
-       [
-        "色彩",
-        "原本的黑白加上酸綠色，避開電信業常見的藍、紅、紫"
-       ],
-       [
-        "字體",
-        "自訂 Giffsans：高、窄、有衝擊力的無襯線字，另有 gg 連字呼應舊標誌"
-       ],
-       [
-        "攝影",
-        "不用精修圖庫照，改用閃光燈、像隨手拍的 TikTok 感"
-       ],
-       [
-        "實體物",
-        "綠色封箱膠帶印「Your Next Move」，貼在牛皮紙箱上"
-       ]
-      ]
-     }
-    },
-    "網站和 App 建在 Giffgaff 既有的設計 token 上，可以直接開發，不是只停在提案簡報。新識別正逐步上線網站、App 和電子郵件，即將到來的黑色星期五活動是第一次大考驗。"
-   ],
-   "why": "這是「一個簡單符號貫穿整套識別」的好案例：箭頭同時是字標的一部分、版面上的指引、包裝膠帶上的圖案。對品牌設計的啟發是，好的識別元素要能在數位介面和實體物上都派得上用場；店裡的杯套、封口貼、菜單指標也可以這樣想。",
-   "detail": [
-    "改版難題｜改太多會失去原本個性，改太少又沒意義。",
-    "創意總監｜Koto 的 Joe Ling。",
-    "合作｜Koto 會持續負責 Giffgaff 的品牌策略與識別。"
-   ],
-   "link": "https://www.creativeboom.com/news/koto-points-giffgaff-towards-its-next-chapter-with-an-arrow-led-rebrand/",
-   "pub": "2026-11-12"
-  },
-  {
-   "id": "hilma-af-klint-ser-iii-no5-bukowskis",
-   "sec": "design",
-   "title": "希爾瑪・阿夫・克林特的抽象油畫罕見上拍：11/19 斯德哥爾摩 Bukowskis，估價 600–800 萬瑞典克朗",
-   "orig": "Hilma af Klint painting could break artist's record next month in Stockholm",
-   "date": "2026/10/20",
-   "media": "The Art Newspaper",
-   "author": "",
-   "tier": "T2",
-   "read": 5,
-   "summary": [
-    "瑞典抽象先驅希爾瑪・阿夫・克林特（Hilma af Klint，1862–1944）的〈Ser III No. 5〉將在 11 月 19 日由斯德哥爾摩拍賣行 Bukowskis 拍出，估價 600 萬到 800 萬瑞典克朗（約 60 萬到 80 萬美元）。",
-    {
-     "table": {
-      "cap": "作品資料",
-      "cols": [
-       "項目",
-       "內容"
-      ],
-      "rows": [
-       [
-        "年代",
-        "1920 年 1 月"
-       ],
-       [
-        "媒材尺寸",
-        "畫布油彩與石墨，38.5×29 公分"
-       ],
-       [
-        "來歷",
-        "1995 年基金會釋出，同一位私人藏家持有至今"
-       ],
-       [
-        "展歷",
-        "1986 年洛杉磯郡立美術館《The Spiritual in Art》"
-       ],
-       [
-        "目前紀錄",
-        "16 萬 5,825 美元（1931 年水彩〈The Power of the Spleen〉，2019 年）"
-       ]
-      ]
-     }
-    },
-    "阿夫・克林特的抽象作品由她姪子 1972 年成立的基金會嚴格控管，幾乎不進市場。Bukowskis 藝術部門主管 Louise Wrede 說，過去只有兩件抽象油畫上過拍賣，都在三十多年前。1920 年初她在幾個月內畫了 85 件幾何抽象，3 月突然停筆去研究歌德的色彩理論。2018 年古根漢的回顧展吸引超過 60 萬人次，是該館史上參觀人數最多的展覽，她的聲望從此大幅上升。"
-   ],
-   "why": "稀有供給遇上 2018 年後的高人氣，是觀察抽象藝術市場的好題目：11/19 落槌價會不會打破紀錄，值得追。對創作者來說，她 1920 年那批三角、圓、矩形的組合，也是看幾何抽象怎麼用少量元素做出變化的範例。",
-   "watch": "11/19 Bukowskis 拍賣結果，是否打破 16 萬 5,825 美元的作者紀錄。",
-   "note": "Artnet 11/10 也報導這場拍賣，但網站擋自動程式，這裡以 The Art Newspaper 10/20 的報導為準。",
-   "link": "https://theartnewspaper.com/2026/10/20/hilma-after-klint-painting-expected-to-make-800000-at-auction-in-stockholm",
-   "pub": "2026-11-12"
-  },
-  {
-   "id": "artnet-kalshi-prediction-markets",
-   "sec": "skip",
-   "title": "Artnet 和預測市場平台 Kalshi 合作，推出藝術產業的預測市場",
-   "orig": "Artnet and Kalshi Partner on Art Industry Prediction Markets",
-   "date": "2026/11/11",
-   "media": "Artnet News；Hyperallergic",
-   "author": "",
-   "tier": "T3",
-   "read": 3,
-   "summary": "Artnet 宣布和 Kalshi 合作，推出以藝術產業為題的預測市場。Hyperallergic 以評論口吻批評這項合作。",
-   "why": "對藝術市場是新玩法，但跟店裡工作和創作都沒有直接關係，先放路過。",
-   "detail": [],
-   "note": "Artnet 擋自動程式，只根據兩家媒體的標題與摘要，細節未讀到全文。",
-   "link": "https://news.artnet.com/market/artnet-kalshi-partner-art-prediction-markets-2832366",
-   "pub": "2026-11-12"
-  },
-  {
-   "id": "art-basel-paris-2026-compensation",
-   "sec": "skip",
-   "title": "巴黎 Art Basel 因抗議提前閉幕，主辦方給參展畫廊 20% 折扣補償",
-   "orig": "Art Basel Paris to Give Galleries a 20% Discount After Early Closure",
-   "date": "2026/11/11",
-   "media": "Hyperallergic；The Art Newspaper；Artnet News",
-   "author": "",
-   "tier": "T2",
-   "read": 3,
-   "summary": "三家藝術媒體同天報導：今年巴黎 Art Basel 因抗議活動提前閉幕，主辦方決定補償參展畫廊；Hyperallergic 的標題寫明是 20% 折扣。",
-   "why": "藝博會營運的新聞，對我們的工作和看展安排沒有影響，先放路過。",
-   "detail": [],
-   "note": "只根據各家標題與摘要，補償細節沒有讀全文核對。",
-   "link": "https://hyperallergic.com/art-basel-paris-to-give-galleries-a-20-discount-after-early-closure/",
-   "pub": "2026-11-12"
   }
  ],
  "qa": [
