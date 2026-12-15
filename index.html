@@ -126,6 +126,11 @@ main{max-width:var(--col);margin:0 auto}
 .byline .src.full{display:block}
 .orig{font-size:.875rem;color:var(--ink-3);margin:0 0 10px;line-height:1.5}
 .prose{font-size:1.0625rem;line-height:1.9;margin:0 0 14px}
+.figs{margin:4px 0 16px}
+.figs img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--line,#eee)}
+.figs .strip{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding-top:6px}
+.figs .strip.one{grid-template-columns:1fr}
+.figs figcaption{padding:6px 0 0;font-size:.75rem;color:var(--ink-3);line-height:1.5}
 .why{border-radius:14px;background:var(--accent-wash);padding:12px 14px;margin:0 0 14px;font-size:1rem;line-height:1.85}
 .why .owl{float:left;font-size:1.5rem;line-height:1;margin:.12em .35em 0 0}
 .why::after{content:"";display:block;clear:both}
@@ -354,10 +359,14 @@ function cardHTML(it){
   const orig=/[㐀-鿿]/.test(it.orig||'')?'':(it.orig?`<p class="orig">${esc(it.orig)}</p>`:'');
   const det=(it.detail||[]).length?`<details class="more"><summary>${it.detail.length} 個重點</summary><ul>${it.detail.map(x=>{const m=String(x).match(/^([^｜]{1,16})｜([\s\S]*)$/);return m?`<li><b>${esc(m[1])}</b>｜${esc(m[2])}</li>`:`<li>${esc(x)}</li>`}).join('')}</ul>${it.watch?`<p class="watch">${esc(it.watch)}</p>`:''}</details>`:'';
   const extra=(it.extra_links||[]).map(l=>`<a class="link-out" href="${esc(l.u)}" target="_blank" rel="noopener" data-src="${esc(it.id)}">${esc(l.t)} ↗</a>`).join('');
+  const ims=(it.images||[]).filter(x=>x&&x.u).slice(0,3);
+  const im=x=>`<img src="${esc(x.u)}" alt="${esc(x.cap||'')}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">`;
+  const c0=ims.length?ims[0].cap||'':'', c1=ims.map(x=>x.credit).filter((c,i,a)=>c&&a.indexOf(c)===i).join('、');
+  const figs=ims.length?`<figure class="figs">${im(ims[0])}${ims.length>1?`<div class="strip ${ims.length===2?'one':''}">${ims.slice(1).map(im).join('')}</div>`:''}${c0||c1?`<figcaption>${esc(c0)}${c0&&c1?'<br>':''}${c1?'圖：'+esc(c1):''}</figcaption>`:''}</figure>`:'';
   const stars=[1,2,3,4,5].map(n=>`<button type="button" class="star ${f.stars>=n?'on':''}" data-star="${esc(it.id)}" data-n="${n}" aria-label="${n} 顆星" aria-pressed="${f.stars===n}">★</button>`).join('');
   return `<article class="card" data-id="${esc(it.id)}">${sv?'<svg class="flag" aria-hidden="true"><use href="#mark"/></svg>':''}
   ${orig}<div class="byline"><span class="src" data-clamp>${esc(it.media)}${it.author?'・'+esc(it.author):''}</span><span>${esc(it.date)}</span></div>
-  <div class="prose blk">${blkHTML(it.summary)}</div>
+  ${figs}<div class="prose blk">${blkHTML(it.summary)}</div>
   <div class="why"><span class="owl" aria-label="${it.qa?'回答':'跟我們的關係'}">🦉</span><div class="blk">${blkHTML(it.why)}</div></div>
   ${it.action?`<div class="act"><span class="tl">試試看</span>${esc(it.action)}</div>`:''}
   ${det}${it.note?`<p class="note">${esc(it.note)}</p>`:''}

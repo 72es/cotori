@@ -104,7 +104,13 @@
    ],
    "note": "本文是財經媒體轉述 ICO 月報，沒讀到 ICO 原始報告；原文寫「7,250 萬袋、增加 15.1%」，但從 7,190 萬上調到 7,250 萬只增約 0.8%，15.1% 可能是指年增，原文表述不清。本文不提供投資建議。",
    "link": "https://hk.investing.com/news/commodities-news/article-1803404",
-   "pub": "2026-12-15"
+   "pub": "2026-12-15",
+   "images": [
+    {
+     "u": "https://content-media.investing.com/news/LYNXMPEM0R0Z4_1200_L.jpg",
+     "credit": "Reuters"
+    }
+   ]
   },
   {
    "id": "matcha-new-origins-india-us-2026",
@@ -152,7 +158,20 @@
     "Vale 門市｜西雅圖 1 家、2027 年再開 3 家，另有 20 台行動抹茶吧"
    ],
    "link": "https://perfectdailygrind.com/2026/12/india-us-growing-matcha-origin/",
-   "pub": "2026-12-15"
+   "pub": "2026-12-15",
+   "images": [
+    {
+     "u": "https://perfectdailygrind.com/wp-content/uploads/2026/12/India-US-matcha-article-cover.webp",
+     "cap": "印度上阿薩姆 Chota Tingrai 茶園採摘抹茶茶葉。",
+     "credit": "Chota Tingrai Tea Estate、Vale Matcha／Perfect Daily Grind"
+    },
+    {
+     "u": "https://perfectdailygrind.com/wp-content/uploads/2026/12/India-tea-farm.webp"
+    },
+    {
+     "u": "https://perfectdailygrind.com/wp-content/uploads/2026/12/Vale-Farms-planting-trees-1.webp"
+    }
+   ]
   },
   {
    "id": "its-nice-that-top-25-graphic-design-2026",
@@ -226,7 +245,21 @@
    ],
    "note": "頁面只有標題和短介紹，完整內容要點各篇原文。",
    "link": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-graphic-design-141226",
-   "pub": "2026-12-15"
+   "pub": "2026-12-15",
+   "images": [
+    {
+     "u": "https://m.itsnicethat.com/original_images/Arsenal_Rocastle_16x9_001.png?class=w1440",
+     "cap": "年度第一名：David Rudnick 與 Léa Bruneau 為兵工廠設計的 Rocastle 字型。",
+     "credit": "It's Nice That"
+    },
+    {
+     "u": "https://m.itsnicethat.com/original_images/Arsenal_Rocastle_16x9_010.png?class=w1080"
+    },
+    {
+     "u": "https://m.itsnicethat.com/original_images/12-05CDC.jpg?class=w1080",
+     "credit": "The New York Times"
+    }
+   ]
   },
   {
    "id": "luner-coffee-chengdu-lza-mirror-cafe",
@@ -258,7 +291,19 @@
     "家具｜Chengdu Vondero"
    ],
    "link": "https://designboom.com/architecture/mirror-polished-stainless-steel-curved-glazing-chengdu-cafe-lza-lakeside-foliage-luner-coffee",
-   "pub": "2026-12-15"
+   "pub": "2026-12-15",
+   "images": [
+    {
+     "u": "https://www.designboom.com/wp-content/dbsub/453783/2026-12-10/luner-coffee-by-lza-an-interior-shaped-by-light-and-reflection-1-6b1a177233750.jpg",
+     "credit": "Wu Jianquan／designboom"
+    },
+    {
+     "u": "https://www.designboom.com/wp-content/dbsub/453783/2026-12-10/luner-coffee-by-lza-an-interior-shaped-by-light-and-reflection-2-6b1a1772337cf.jpg"
+    },
+    {
+     "u": "https://www.designboom.com/wp-content/dbsub/453783/2026-12-10/luner-coffee-by-lza-an-interior-shaped-by-light-and-reflection-3-6b1a17723381e.jpg"
+    }
+   ]
   },
   {
    "id": "skip-dcn-guatemala-climate-quality-study",
@@ -274,7 +319,13 @@
    "why": "同一份研究 12/4 已經介紹過，這次只多了研究期間的實際分數變化。",
    "detail": [],
    "link": "https://dailycoffeenews.com/2026/12/14/study-climate-change-may-erode-coffee-quality-and-price-premiums/",
-   "pub": "2026-12-15"
+   "pub": "2026-12-15",
+   "images": [
+    {
+     "u": "https://dailycoffeenews.com/wp-content/uploads/2026/12/arabica-coffee.jpg",
+     "credit": "Nick Brown／Daily Coffee News"
+    }
+   ]
   },
   {
    "id": "skip-lady-falcon-sf-roastery",
@@ -291,7 +342,14 @@
    "detail": [],
    "note": "只讀到標題。",
    "link": "https://dailycoffeenews.com/2026/12/14/lady-falcon-coffee-club-swoops-into-new-san-francisco-roastery/",
-   "pub": "2026-12-15"
+   "pub": "2026-12-15",
+   "images": [
+    {
+     "u": "https://dailycoffeenews.com/wp-content/uploads/2026/12/Lady-Falcon-Coffee-3.jpg",
+     "cap": "Buffy Maguire 在舊金山 Ocean Beach 的新烘焙廠兼咖啡吧。",
+     "credit": "Lady Falcon Coffee Club"
+    }
+   ]
   },
   {
    "id": "barista-insider-50-brazil-nov-exports-fairer-futures",
