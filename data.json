@@ -1,15 +1,15 @@
 {
  "edition": {
-  "id": "2026-12-29",
-  "no": 60,
-  "date": "2026-12-29",
-  "label": "12月29日 週二"
+  "id": "2026-12-30",
+  "no": 61,
+  "date": "2026-12-30",
+  "label": "12月30日 週三"
  },
  "intro": "第 {n} 期 cotori，傳送咖啡新知。按星星與留言回饋，讓 cotori 新知搜羅更準確；留言提問的，下一期就回答。",
  "keys": [
-  "台灣競標優勝咖啡進機場：桃園、松山、高雄的子葉咖啡推出 6 款國產精品豆手沖，每款首批 500 杯。",
-  "ARTs：北美館 2027 年展覽表，馬修．巴尼亞洲首展、第 15 屆台北雙年展；展覽布幕剩料做成周邊。",
-  "ARTs：澳門繪本《口袋裡有個紅街市》只用一張大跨頁，鉛筆線條畫消失的攤位。"
+  "路易莎今天起漲價：飲品、餐點、甜點都貴 5 元，理由是原物料和基本工資；最暢銷的豆子不漲，早餐 11 點前折 5 元。",
+  "2026 烘豆機回顧：小批量、全電力是主流，300 克桌上機到 140 公斤大機都有新款。",
+  "ARTs：全球 18 間咖啡空間設計，首爾用漫畫原稿當隔板、清邁玻璃磚寶石店。"
  ],
  "weekly": null,
  "sections": [
@@ -39,6 +39,260 @@
   }
  ],
  "items": [
+  {
+   "id": "louisa-price-rise-dec-30-2026",
+   "sec": "food",
+   "title": "路易莎 12/30 起漲價：飲品、餐點、甜點都貴 5 元（平均約 3%），濾掛盒裝貴 10 元、部分半磅豆貴 15 元；理由是原物料和基本工資",
+   "orig": "",
+   "date": "2026/12/29",
+   "media": "聯合新聞網",
+   "author": "羅建怡",
+   "tier": "T2",
+   "read": 4,
+   "summary": [
+    "路易莎宣布 12/30 起調整部分售價，原因是「原物料及基本工資成本上漲」：",
+    {
+     "table": {
+      "cap": "路易莎調價內容",
+      "cols": [
+       "品項",
+       "調整"
+      ],
+      "rows": [
+       [
+        "飲品、餐點、甜點",
+        "各漲 5 元，平均漲幅約 3%"
+       ],
+       [
+        "濾掛咖啡盒裝",
+        "漲 10 元（黑卡買一送一，實際每盒約多 5 元）"
+       ],
+       [
+        "半磅咖啡豆（報導說 5 款）",
+        "每包漲 15 元（黑卡 7 折，實際約多 10 元）；報導列出水洗耶加雪菲科契爾 G1、肯亞精選小農、黃金曼特寧 G1、曼特寧"
+       ],
+       [
+        "不漲",
+        "最暢銷的完美日曬耶加雪菲 G1 咖啡豆"
+       ]
+      ]
+     }
+    },
+    "同時推早餐優惠到 2027/1/31：11 點前餐點加飲品折 5 元，所有客人都適用；黑卡會員美式 1 元升級、第二杯咖啡飲品半價照舊。另外推出 6 款新早餐和 5 款「異國主食」，例如松露奶油培根義大利麵 135 元、川味紅燒牛肉燴飯 145 元、千層麵 145 元。"
+   ],
+   "why": [
+    "這次漲價的理由寫的是原物料和基本工資，而不是豆價。國際豆價已經從高點跌了不少，但台灣的牛奶、人事、租金成本還在漲，連鎖店的定價壓力主要來自這裡。",
+    "路易莎的做法值得看：漲價同時用「早餐 11 點前折 5 元」把客人留在早上時段，並用 135–145 元的主食拉高客單價；最暢銷的豆子不漲，守住主力商品的價格印象。對我們調整價格時是很好的參考。"
+   ],
+   "detail": [
+    "生效日｜2026/12/30",
+    "早餐優惠｜到 2027/1/31",
+    "門市數｜報導沒寫",
+    "第五款漲價的豆子｜報導只列出四款"
+   ],
+   "link": "https://udn.com/news/story/7270/9968921",
+   "pub": "2026-12-30"
+  },
+  {
+   "id": "dcn-2026-roasting-equipment-small-batch-electric",
+   "sec": "industry",
+   "title": "2026 烘豆機回顧：小批量、全電力是主流，3,000 美元起的流化床機、140 公斤的大型滾筒機也有新款",
+   "orig": "2026 in Review: Coffee Roasting Equipment Big on Small Batches",
+   "date": "2026/12/28",
+   "media": "Daily Coffee News",
+   "author": "",
+   "tier": "T2",
+   "read": 5,
+   "summary": [
+    "Daily Coffee News 整理今年的烘豆設備，歸納出幾個趨勢：小型、全電力、給新創和店家用；價格和技術門檻降低；節能減少燃料；自動化和製程控制更聰明；多是漸進改良，不是大改款。",
+    {
+     "table": {
+      "cap": "今年的新烘豆機",
+      "cols": [
+       "機型",
+       "批量",
+       "重點"
+      ],
+      "rows": [
+       [
+        "Coffee Crafters Duo",
+        "200 克–2 磅",
+        "全電力流化床，240V 單相，起價 2,995 美元，每小時最多 10 磅"
+       ],
+       [
+        "Rex Roaster 旗艦",
+        "4 磅",
+        "電熱滾筒，加州設計、愛達荷製造"
+       ],
+       [
+        "P.R.C.E. Orbiter OB-1 Pro",
+        "300–1,200 克",
+        "桌上型電熱滾筒；2025 年在中國、澳洲上市，2026 年進泰國"
+       ],
+       [
+        "Roast Master FAB 第四代",
+        "300 克、1、2.5、6 公斤",
+        "流化床，新增 300 克機型"
+       ],
+       [
+        "Sivetz 電熱流化床",
+        "4、9 公斤",
+        "Sivetz 與 Peachey Roasters 合併後推出"
+       ],
+       [
+        "Ikawa Go",
+        "—",
+        "價格較低的樣品烘豆機"
+       ],
+       [
+        "Mill City Roasters M 系列",
+        "6、10、20 公斤",
+        "保溫結構加自動化，減少燃料和人力"
+       ],
+       [
+        "Diedrich DR-140",
+        "70–140 公斤",
+        "CR-140 的後繼機，改善加熱、氣流、滾筒轉速控制和自動化"
+       ]
+      ]
+     }
+    },
+    "另外還有：美國新墨西哥州桑迪亞國家實驗室和 Michael Thomas Coffee 測試用岩床儲存太陽熱能來加熱滾筒烘豆機（研究，不是商品）；烘豆廠營運軟體 Roasting Partner 月費 449 美元起。"
+   ],
+   "why": [
+    "對自家烘焙的店，今年最明顯的是「電」：從 300 克的桌上機到 2 磅的流化床，全電力機種變多。不用接瓦斯，在店面安裝可能比較單純（這是我們的看法，原文沒有討論法規）。",
+    "如果之後要加一台小機器做樣品烘焙或小批量限定豆，Ikawa Go、Orbiter 這一級的機器值得比較。價格、台灣代理和電壓規格原文大多沒寫，要另外查。"
+   ],
+   "detail": [
+    "Coffee Crafters Duo 起價｜2,995 美元（原文唯一列出的烘豆機價格）",
+    "趨勢｜小型電力機、價格降低、節能、自動化"
+   ],
+   "link": "https://dailycoffeenews.com/2026/12/28/2026-in-review-coffee-roasting-equipment-big-on-small-batches/",
+   "images": [
+    {
+     "u": "https://dailycoffeenews.com/wp-content/uploads/2026/04/Roast-Master-coffee-roaster-FAB-4.jpg",
+     "cap": "Roast Master FAB 系列（World of Coffee 聖地牙哥）；下圖為 Diedrich DR-140、Mill City Roasters（2026 精品咖啡展）。",
+     "credit": "Howard Bryman／Daily Coffee News、Diedrich、Nick Brown／Daily Coffee News"
+    },
+    {
+     "u": "https://dailycoffeenews.com/wp-content/uploads/2026/10/Diedrich-DR-140-12.png",
+     "cap": "Diedrich DR-140"
+    },
+    {
+     "u": "https://dailycoffeenews.com/wp-content/uploads/2026/12/Mill-City-Roaster.jpg",
+     "cap": "Mill City Roasters"
+    }
+   ],
+   "pub": "2026-12-30"
+  },
+  {
+   "id": "dcn-2026-art-of-the-coffee-space-18",
+   "sec": "design",
+   "title": "2026 全球 18 間咖啡空間設計：首爾用漫畫原稿當旋轉隔板、清邁玻璃磚寶石店、孟買一條陶土步道串起廚房和後院",
+   "orig": "2026 in Review: The Art of the Coffee Space",
+   "date": "2026/12/28",
+   "media": "Daily Coffee News",
+   "author": "",
+   "tier": "T2",
+   "read": 6,
+   "summary": [
+    "Daily Coffee News 年度設計回顧，選出 18 間世界各地的咖啡空間，每一間都有寫設計團隊：",
+    {
+     "table": {
+      "cap": "幾間值得看的",
+      "cols": [
+       "店",
+       "地點",
+       "設計",
+       "概念與材料"
+      ],
+      "rows": [
+       [
+        "LEBOM",
+        "首爾",
+        "Unseenbird",
+        "旋轉隔板，參考漫畫原稿頁"
+       ],
+       [
+        "Yeonheun Roasters",
+        "首爾",
+        "Sherpa",
+        "保留時間痕跡：修復的磨石子、回收木料、韓國傳統木工"
+       ],
+       [
+        "The Facets",
+        "泰國清邁",
+        "BBWorkspace",
+        "把寶石轉成建築：透明玻璃磚加會變色的虹彩量體"
+       ],
+       [
+        "Project Hum",
+        "印度孟買",
+        "Kaviar:collaborative",
+        "一條連續的陶土步道串起廚房、工作區和後院，表達從產地到餐桌"
+       ],
+       [
+        "Café On-Site",
+        "中國溫州",
+        "aptdotapt",
+        "滑動家具、可移動展架、軌道上的弧形門，讓「移動」成為店的識別"
+       ],
+       [
+        "DOT. Coffee & Matcha",
+        "波蘭華沙",
+        "YOD Group",
+        "舊發電廠裡，用街道標線、回收木料和階梯座位"
+       ],
+       [
+        "Fuglen Kyoto",
+        "京都",
+        "Fuglen",
+        "前街坊點心店，配挪威中世紀家具，像客廳"
+       ],
+       [
+        "% Arabica 上海",
+        "上海",
+        "Nguyen Khai Architects",
+        "半透明白網包覆的亭子，保留看城市的視線"
+       ],
+       [
+        "Six Coffee + Wine",
+        "哈薩克阿拉木圖",
+        "NAAW",
+        "五個相連房間，從早上咖啡走到晚上紅酒；彩繪玻璃"
+       ]
+      ]
+     }
+    },
+    "其他入選：清奈 Eventide Coffee、沙烏地阿拉伯 Peacock Coffee（岩石地形塑造建築）、巴塞隆納 Cinnamood、巴黎 Café Shin Marais（有電影院式放映室）、墨爾本 Contraband Coffee（太陽能烘豆）、雅典 Moden Café、伊朗 Zest Café、瓦倫西亞 MIKSI、雅加達 Hygge Cafe BSD。"
+   ],
+   "why": [
+    "這份清單很適合做空間和品牌的人收藏：每間都有設計團隊名字，可以順著去看作品集。LEBOM 把漫畫原稿變成隔板、Café On-Site 讓家具會移動，都是「一個概念貫穿整間店」的做法。",
+    "Six Coffee + Wine 從早到晚換場景、Project Hum 用一條步道說產地故事，則是空間怎麼支撐營運和品牌敘事的例子。"
+   ],
+   "detail": [
+    "入選數｜18 間",
+    "台灣｜這次沒有入選",
+    "前一篇｜12/23、12/26 的美國年度新咖啡館"
+   ],
+   "link": "https://dailycoffeenews.com/2026/12/28/2026-in-review-the-art-of-the-coffee-space/",
+   "images": [
+    {
+     "u": "https://dailycoffeenews.com/wp-content/uploads/2026/09/Lebom-Cafe-Korea-1.jpg",
+     "cap": "首爾 LEBOM；下圖為清邁 The Facets、首爾 Yeonheun Roasters。",
+     "credit": "Han Sunghoon、Rungkit Charoenwat、In and Out（Daily Coffee News 刊出）"
+    },
+    {
+     "u": "https://dailycoffeenews.com/wp-content/uploads/2026/12/028_THE-FACETS©-Rungkit-Charoenwat.jpg",
+     "cap": "The Facets"
+    },
+    {
+     "u": "https://dailycoffeenews.com/wp-content/uploads/2026/10/Yeonheun-Roasters-1.jpg",
+     "cap": "Yeonheun Roasters"
+    }
+   ],
+   "pub": "2026-12-30"
+  },
   {
    "id": "taiwan-auction-coffee-airports-ziye-2026",
    "sec": "industry",
