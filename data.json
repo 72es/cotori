@@ -1,15 +1,15 @@
 {
  "edition": {
-  "id": "2026-12-31",
-  "no": 62,
-  "date": "2026-12-31",
-  "label": "12月31日 週四"
+  "id": "2027-01-01",
+  "no": 63,
+  "date": "2027-01-01",
+  "label": "1月1日 週五"
  },
  "intro": "第 {n} 期 cotori，傳送咖啡新知。按星星與留言回饋，讓 cotori 新知搜羅更準確；留言提問的，下一期就回答。",
  "keys": [
-  "2026 生豆業回顧：兩大公平貿易體系都把最低價拉到每磅 2 美元；Rabobank 估 25 年內兩成阿拉比卡產區不再適合種植。",
-  "超商精品咖啡網路討論一年多 49%，CITY PRIMA 的討論近一半在聊聯名；客人最常說「順口不苦」。",
-  "ARTs：國美館 2027，臺展百年的陳進、林玉山大展，杉本博司「色即是空」夏天在台中。"
+  "EUDR 上路後各產國準備差距大：烏干達只測繪約 43% 地塊",
+  "釜山 Demer 用光與白色材質轉譯「海」",
+  "畫廊協會新理事長張凱廸；邦瀚斯亞太逾 8.9 億港元"
  ],
  "weekly": null,
  "sections": [
@@ -39,6 +39,275 @@
   }
  ],
  "items": [
+  {
+   "id": "eudr-producers-uneven-prospects-2027",
+   "sec": "industry",
+   "title": "EUDR 上路後誰準備好了？哥倫比亞建檔 66 萬座農場，烏干達只測繪了約 43% 地塊",
+   "orig": "As EUDR Takes Effect, Coffee Producers Face Uneven Prospects",
+   "date": "2026-12-31",
+   "media": "Daily Coffee News",
+   "author": "Nick Brown",
+   "tier": "T1",
+   "read": 4,
+   "summary": [
+    "歐盟零毀林法規（EUDR）12/30 起對大中型業者生效（我們 12/22 寫過上路細節），微型與小型業者到 2027 年 6 月 30 日。DCN 這篇是兩集系列的第一集，整理各產國的準備程度：差距很大。",
+    {
+     "table": {
+      "cap": "產國準備程度（DCN 整理）",
+      "cols": [
+       "產國",
+       "狀況"
+      ],
+      "rows": [
+       [
+        "哥倫比亞",
+        "咖啡生產者協會（FNC）資料庫超過 66.2 萬座農場、200 萬個已測繪地塊"
+       ],
+       [
+        "巴西",
+        "Cecafé 建共享監測平台；但出口商記錄到約 1,000 件巴西與歐洲毀林監測系統不一致的案例"
+       ],
+       [
+        "哥斯大黎加",
+        "2024 年 3 月起試行，已出口經驗證的零毀林咖啡到歐盟，工具開放全產業使用"
+       ],
+       [
+        "烏干達",
+        "估計 400 萬個咖啡地塊只測繪約 43%，登記延長到 2027 年 4 月"
+       ],
+       [
+        "巴布亞紐幾內亞",
+        "歐洲森林研究所 11 月評估：溯源系統零散"
+       ]
+      ]
+     }
+    },
+    "成本和價格方面，進口商 Belco 估計自家加上衣索比亞出口商的合規成本合計每磅 7–12 美分；越南方面說，符合 EUDR 的越南咖啡在歐洲 7 月的溢價約每公噸 50 美元。",
+    "小農端的代價：",
+    {
+     "list": [
+      "秘魯：Fairtrade 委託研究發現部分合作社為了地理座標資料，行政成本翻倍，有的挪用 Fairtrade 溢價金來做合規，買家出錢協助的情況不多",
+      "衣索比亞：Sidama 咖啡農合作社聯盟把 40% 的會員合作社排除在歐盟出口之外（ODI Global，10 月）",
+      "宏都拉斯、秘魯：衛星森林圖產生大量「誤報」，遮蔭種植的咖啡可能被誤判為森林，影響進入市場"
+     ]
+    },
+    "另外，Trase 9 月分析（2020 年資料）顯示，可辨識進口商的全球咖啡量中，79% 經手的公司也供應歐盟；輸美咖啡也有近一半是同一批公司經手。Trase 研究員 Mark Titley 說，這部法規的影響力可能「遠超出歐盟本身的份量」。"
+   ],
+   "why": [
+    "接下來三個日期值得記：2027 年 3 月起 ICE 期貨對缺少盡職調查資料的歐洲倉庫庫存開始累進折價；4 月烏干達登記截止；6 月 30 日小型業者適用。",
+    "台灣不在歐盟，但如果多數出口商同時供應歐洲，產地端的合規成本和溯源資料最後可能反映在全球生豆價格與報價單上。這是我們的推論，原文沒有直接談亞洲市場。"
+   ],
+   "detail": [
+    "生效｜大中型 2026/12/30；小型 2027/6/30",
+    "合規成本｜Belco 估每磅 7–12 美分",
+    "烏干達｜約 43% 地塊已測繪",
+    "Sidama｜40% 會員合作社被排除在歐盟出口外"
+   ],
+   "note": "系列第二集尚未刊出。",
+   "link": "https://dailycoffeenews.com/2026/12/31/as-eudr-takes-effect-coffee-producers-face-uneven-prospects/",
+   "images": [
+    {
+     "u": "https://dailycoffeenews.com/wp-content/uploads/2026/12/coffee-landscape-EUDR.jpg",
+     "cap": "咖啡產區景觀（原文配圖）",
+     "credit": "Daily Coffee News"
+    },
+    {
+     "u": "https://dailycoffeenews.com/wp-content/uploads/2026/12/coffee-farming-picking.jpg",
+     "cap": "採收咖啡櫻桃（原文配圖）",
+     "credit": "Daily Coffee News"
+    }
+   ],
+   "pub": "2027-01-01"
+  },
+  {
+   "id": "demer-coffee-busan-station-sea-of-light",
+   "sec": "design",
+   "title": "把「海上的陽光」做成咖啡館：釜山 Demer 釜山站店，白色馬賽克、螢光碎石水磨石和一盞大燈",
+   "orig": "Design Details: A Sea of Light at Demer Coffee Roasters in Busan",
+   "date": "2026-12-30",
+   "media": "Daily Coffee News",
+   "author": "",
+   "tier": "T1",
+   "read": 3,
+   "summary": [
+    "韓國釜山烘豆品牌 Demer Coffee Roasters 的第三家店，在釜山站附近，96 平方公尺，2025 年完工。設計是釜山的 Design by 83（主持人 Minseok Kim）。店名 Demer 取自法文 de mer，「海的」。",
+    "設計團隊說，他們想把海的意象轉進空間，最後選擇「以光為核心」。所以這裡沒有船錨、漁網這類直白的海洋裝飾，而是用材質和光來處理：",
+    {
+     "list": [
+      "外觀：白色馬賽克磚、特殊塗裝，店招是發柔光的波浪形 logo；立面貼一排內凹的長條磚",
+      "室內：以白為主，塗裝牆、木皮，地坪是摻螢光碎片的環氧樹脂水磨石；入口地面和一段牆用特調色，把內外連起來",
+      "線條：刻意用直線，不用曲線",
+      "吧台：壓克力和 Jesmonite 面板、霧面壓克力，工作區用金屬；上方懸出一盞大型 Barrisol 膜材燈具",
+      "細節：只容一掌的扁平金屬門把、麂皮商品陳列、軟墊沙發、印 logo 的衣架"
+     ]
+    }
+   ],
+   "why": [
+    "「主題不直接畫出來」是這個案子最值得看的地方：海只透過光、反射和白色材質暗示。對做品牌空間或視覺的人來說，是把品牌名轉成空間語言的一個乾淨示範。",
+    "門把、衣架這些小物都被設計到，也說明一家小店（不到 30 坪）怎麼靠細節撐起品牌感。"
+   ],
+   "detail": [
+    "地點｜韓國釜山站附近",
+    "面積｜96 m²",
+    "設計｜Design by 83（Minseok Kim）",
+    "攝影｜Donggyu Kim"
+   ],
+   "note": "",
+   "link": "https://dailycoffeenews.com/2026/12/30/design-details-a-sea-of-light-at-demer-coffee-roasters-in-busan/",
+   "images": [
+    {
+     "u": "https://dailycoffeenews.com/wp-content/uploads/2026/11/Demer-Coffee-Shop-Busan-01.jpg",
+     "cap": "Demer 釜山站店",
+     "credit": "Donggyu Kim／Daily Coffee News"
+    },
+    {
+     "u": "https://dailycoffeenews.com/wp-content/uploads/2026/11/Demer-Coffee-Shop-Busan-2.jpg",
+     "cap": "Demer 釜山站店室內",
+     "credit": "Donggyu Kim／Daily Coffee News"
+    },
+    {
+     "u": "https://dailycoffeenews.com/wp-content/uploads/2026/11/Demer-Coffee-Shop-Busan-3.jpg",
+     "cap": "Demer 釜山站店細部",
+     "credit": "Donggyu Kim／Daily Coffee News"
+    }
+   ],
+   "pub": "2027-01-01"
+  },
+  {
+   "id": "art-brief-gallery-assoc-chair-bonhams-apac-2026",
+   "sec": "design",
+   "title": "藝聞摘要：畫廊協會新理事長是阿波羅畫廊張凱廸；邦瀚斯亞太 2026 年逾 8.9 億港元，王俊傑《晝 2》最高",
+   "orig": "中華民國畫廊協會第十七屆理監事改選，阿波羅畫廊張凱廸接任理事長／邦瀚斯亞太區2026年度斬獲近9億港元",
+   "date": "2026-12-29",
+   "media": "典藏 ARTouch",
+   "author": "ARTouch 編輯部",
+   "tier": "T1",
+   "read": 3,
+   "summary": [
+    "一、畫廊協會換屆",
+    "中華民國畫廊協會 12/29 召開第十七屆第一次會員大會，選出 15 名理事、5 名監事。第一次理事會選出阿波羅畫廊負責人張凱廸擔任理事長，藝星藝術中心王雪沼擔任副理事長。",
+    "張凱廸擁有奧地利維也納應用美術大學博士及維也納大學藝術史碩士學位，2012 年接手 1978 年創立的阿波羅畫廊，是第二代經營者。協會 1992 年成立，主辦 ART TAIPEI、ART TAICHUNG、ART TAINAN，2024 年起推出台北藝術週。",
+    {
+     "table": {
+      "cap": "常務理監事",
+      "cols": [
+       "職務",
+       "姓名（畫廊）"
+      ],
+      "rows": [
+       [
+        "常務理事",
+        "張凱廸（阿波羅畫廊）、王色瓊（琢璞藝術中心）、王雪沼（藝星藝術中心）、李宜勳（亞洲藝術中心）、蕭博中（索卡藝術）"
+       ],
+       [
+        "常務監事",
+        "陳仁壽（晴山藝術中心）"
+       ]
+      ]
+     }
+    },
+    "二、邦瀚斯亞太區 2026 年度業績",
+    "香港與澳洲的拍賣加私人洽購總額超過 8.9 億港元，較 2022 年增長 52%。千禧世代和 Z 世代買家佔邦瀚斯全球買家 24%，在亞太區佔 33%。",
+    {
+     "table": {
+      "cap": "幾件代表性成交",
+      "cols": [
+       "作品",
+       "成交價（港元）"
+      ],
+      "rows": [
+       [
+        "王俊傑（Matthew Wong）《晝 2》（2018），亞太區藝術品最高",
+        "2,631.8 萬"
+       ],
+       [
+        "草間彌生《南瓜》（2000）",
+        "2,220 萬"
+       ],
+       [
+        "元／明《銅鎏金觀音坐像》",
+        "1,018.6 萬"
+       ],
+       [
+        "山崎 50 年 Club Natsume 特別裝瓶（單瓶日本威士忌世界拍賣紀錄）",
+        "825 萬"
+       ],
+       [
+        "張大千《墨荷》",
+        "551 萬"
+       ],
+       [
+        "于非闇《大富貴益壽考》",
+        "320 萬"
+       ]
+      ]
+     }
+    }
+   ],
+   "why": [
+    "畫廊協會掌管 ART TAIPEI 等三個博覽會和台北藝術週，理事長換人，2027 年博覽會的方向值得留意；文章只說新團隊會延續會員服務、國際交流和支持藝術產業，沒有具體新計畫。",
+    "邦瀚斯的數字裡，年輕買家比例和威士忌、腕錶的紀錄並列，說明拍賣行的「藝術品」邊界持續擴大。"
+   ],
+   "detail": [
+    "畫廊協會｜理事長張凱廸、副理事長王雪沼",
+    "邦瀚斯亞太｜逾 8.9 億港元，較 2022 年 +52%",
+    "年輕買家｜亞太區 33%"
+   ],
+   "note": "兩則都是 ARTouch 編輯部稿；邦瀚斯數字為拍賣行自行公布。",
+   "link": "https://artouch.com/?p=310516",
+   "extra_links": [
+    {
+     "t": "邦瀚斯亞太區 2026 年度業績（ARTouch）",
+     "u": "https://artouch.com/?p=310271"
+    }
+   ],
+   "images": [
+    {
+     "u": "https://artouch.com/wp-content/uploads/2026/12/310516-00.jpg",
+     "cap": "社團法人中華民國畫廊協會第十七屆理監事團隊合照",
+     "credit": "社團法人中華民國畫廊協會提供"
+    },
+    {
+     "u": "https://artouch.com/wp-content/uploads/2026/12/Matthew-Wong-Day-2-s-1.jpg",
+     "cap": "王俊傑的《晝 2》以 2,631.8 萬港元成交，為邦瀚斯 2026 年亞太區藝術品拍賣最高成交作品",
+     "credit": "邦瀚斯提供"
+    },
+    {
+     "u": "https://artouch.com/wp-content/uploads/2026/12/Yayoi-Kusama-Pumpkin-2000-1.jpg",
+     "cap": "草間彌生的《南瓜》以 2,220 萬港元成交",
+     "credit": "邦瀚斯提供"
+    }
+   ],
+   "pub": "2027-01-01"
+  },
+  {
+   "id": "skip-dcn-copenhagen-gut-study-repeat",
+   "sec": "skip",
+   "title": "DCN 也寫「常喝咖啡的人腸道菌較豐富」：還是 11/16 寫過的哥本哈根膠囊研究",
+   "orig": "Coffee Drinkers Show Differences in Gut Bacteria and Intestinal Movement",
+   "date": "2026-12-30",
+   "media": "Daily Coffee News",
+   "author": "",
+   "tier": "T1",
+   "read": 1,
+   "summary": [
+    "哥本哈根大學 61 名健康成人的觀察研究（48 名常喝、13 名很少喝），我們 11/16 已寫過。DCN 這篇補了兩點：沒有證據顯示咖啡加快腸道通過時間，作者呼籲做對照的停喝咖啡試驗；通訊作者 Roager 揭露與雀巢有顧問關係。"
+   ],
+   "why": [
+    "觀察研究、樣本小、原本不是為咖啡設計，不能推出因果或健康效益。"
+   ],
+   "detail": [],
+   "note": "",
+   "link": "https://dailycoffeenews.com/2026/12/30/coffee-drinkers-show-differences-in-gut-bacteria-and-intestinal-movement/",
+   "images": [
+    {
+     "u": "https://dailycoffeenews.com/wp-content/uploads/2026/11/pourover-coffee-1.jpg",
+     "cap": "手沖咖啡（原文配圖）",
+     "credit": "Daily Coffee News"
+    }
+   ],
+   "pub": "2027-01-01"
+  },
   {
    "id": "dcn-2026-green-coffee-review-fairtrade-minimum",
    "sec": "industry",
@@ -10930,610 +11199,6 @@
    ],
    "link": "https://sprudge.com/la-marzocco-made-a-toy-espresso-machine-for-the-future-baristas-1711364.html",
    "pub": "2026-12-03"
-  },
-  {
-   "id": "kenya-flavor-map-expo-3000-visitors-484-samples",
-   "sec": "industry",
-   "title": "肯亞風味地圖杯測結束：173 位杯測師、484 支豆、6 萬多個風味詞，開放版 2027 年初公布",
-   "orig": "Kenya Coffee Flavor Map & Origin Expo Draws 3,000 Visitors As Country Builds Its First National Coffee Flavor Atlas",
-   "date": "2026/11/23",
-   "media": "Sprudge（刊登主辦單位新聞稿）",
-   "author": "",
-   "tier": "T1",
-   "read": 5,
-   "summary": [
-    "之前追過的肯亞全國咖啡風味地圖，主辦單位發了展後新聞稿：11 月 14–16 日在奈洛比 Shamba Events Centre 舉辦的 Kenya Coffee Flavor Map & Origin Expo，三天約 3,000 人參加。主辦是肯亞政府、肯亞咖啡局（Coffee Board of Kenya）和聯合國糧農組織（FAO）駐肯亞辦公室，合作單位有 Kenya Coffee Platform 和 UNIDO；技術架構由 Torch Coffee 提供（它在 2021–2024 年做過四版雲南咖啡風味地圖）。",
-    {
-     "table": {
-      "cap": "這次杯測的實際數字",
-      "cols": [
-       "項目",
-       "數字"
-      ],
-      "rows": [
-       [
-        "杯測師",
-        "173 位（肯亞與非洲、亞洲、中東、歐洲、北美、大洋洲）"
-       ],
-       [
-        "樣品",
-        "484 支，其中水洗 459 支"
-       ],
-       [
-        "涵蓋",
-        "22 個產咖啡的郡，分成 11 個區域組"
-       ],
-       [
-        "風味詞",
-        "60,465 個（香氣、風味、酸質等）"
-       ],
-       [
-        "紀錄工具",
-        "Cropster 為這個計畫專做的杯測 App"
-       ]
-      ]
-     }
-    },
-    "11 個區域組是：Nyeri、Kirinyaga、Kiambu、Murang’a、Embu、Upper Eastern、Machakos、Kericho 和 Nandi、North Rift、Western、Nyanza。",
-    "初步結果：在 459 支水洗豆裡，肯亞本地和國際杯測師都有約一半的評分寫到柑橘調，用詞不同但方向一致；各產區也看得出不同的風味特徵（新聞稿沒有公布各區的具體描述）。主辦方 Stephen Vick 說，杯測時「不是在評品質，而是在記錄肯亞咖啡裡實際有什麼」。",
-    "接下來會做資料驗證和分析，做成可列印的靜態地圖和可點選的互動地圖，把風味連到產地、品種、處理法和生長條件，之後還要加入土壤與氣候適宜性資料。開放版地圖和資料庫預定 2027 年初免費公開。"
-   ],
-   "why": "這一系列我們從 11 月中追到現在，結論是：地圖還沒出來，但「肯亞水洗約一半會被喝到柑橘」這個初步結果已經可以用。跟客人介紹肯亞豆時，可以從「柑橘」講起，再說明不同郡會有差異，等 2027 年初地圖公布，我們再把店裡肯亞豆的郡別和我們自己的杯測描述拿去對照。",
-   "detail": [
-    "人數有變｜展前說 34 郡、約 500 支、目標 300 位杯測師，實際是 22 郡、484 支、173 位",
-    "柑橘調｜本地與國際杯測師都在約 50% 的水洗評分寫到",
-    "不是比賽｜杯測只記錄風味，不打品質分數",
-    "工具｜Cropster 專用 App 記錄"
-   ],
-   "watch": "2027 年初開放版地圖與資料庫上線；各郡風味描述公布後，整理成對照表。",
-   "note": "這是主辦單位新聞稿，不是獨立報導；各區風味的具體結果還沒公布。展前報導的郡數、樣品數和杯測師人數跟展後數字不同，以展後新聞稿為準。",
-   "link": "https://sprudge.com/kenya-coffee-flavor-map-origin-expo-draws-3000-visitors-as-country-builds-its-first-national-coffee-flavor-atlas-1716261.html",
-   "pub": "2026-12-02"
-  },
-  {
-   "id": "coffees-of-nagaland-hornbill-2026",
-   "sec": "industry",
-   "title": "印度那加蘭邦推「Coffees of Nagaland」：阿拉比卡、羅布斯塔各設試點，產量 3 年從 21 噸到約 73 噸",
-   "orig": "Hornbill Festival 2026: Coffees of Nagaland formally launched at Kisama",
-   "date": "2026/12/01",
-   "media": "Eastern Mirror；那加蘭邦政府新聞處",
-   "author": "",
-   "tier": "T1",
-   "read": 4,
-   "summary": [
-    "印度東北的那加蘭邦（Nagaland）在今年的犀鳥節（Hornbill Festival，會場在 Kisama）正式推出咖啡品牌「Coffees of Nagaland」。這個計畫 2026 年 5 月 18 日已由印度東北地區發展部長 Jyotiraditya M. Scindia 線上啟動，全名是「那加蘭咖啡價值鏈群聚發展計畫」。",
-    {
-     "table": {
-      "cap": "邦政府新聞稿裡的計畫內容",
-      "cols": [
-       "項目",
-       "內容"
-      ],
-      "rows": [
-       [
-        "經費",
-        "4.948 億盧比（₹49.48 crore）"
-       ],
-       [
-        "阿拉比卡試點",
-        "Kohima 縣 Tuophema 村"
-       ],
-       [
-        "羅布斯塔試點",
-        "Niuland 縣 Ghotovi"
-       ],
-       [
-        "建設",
-        "高科技苗圃、擴種 400 公頃、水洗站、烘焙與研磨設備、農場住宿觀光"
-       ],
-       [
-        "品牌",
-        "Coffees of Nagaland – Taste of Eminence，搭配數位行銷與電商"
-       ]
-      ]
-     }
-    },
-    "首席部長 Neiphiu Rio 說，那加蘭從 2014–15 年重新發展咖啡，產量從 2021–22 年的 21 公噸增加到 2024–25 年的近 73 公噸，目標 2047 年種植面積擴大到 5 萬公頃。官方也把咖啡當作取代游耕（jhum）、保護山林的農林混作方式。"
-   ],
-   "why": "這是一個「小產區從零做品牌」的例子：同時發展阿拉比卡和羅布斯塔，從苗圃、水洗站一路做到烘焙和觀光，跟台灣產區走的路有點像。產量很小（每年幾十噸），短期不會出現在我們的生豆清單上，但可以當作精品羅布斯塔與新興產區的觀察名單。",
-   "detail": [
-    "規模｜2024–25 年產量近 73 公噸",
-    "兩條線｜阿拉比卡、羅布斯塔各一個試點",
-    "目標｜2047 年 5 萬公頃"
-   ],
-   "watch": "犀鳥節之後有沒有公開杯測或出口的消息。",
-   "note": "犀鳥節正式推出的報導（Eastern Mirror）這次沒讀到全文；計畫內容和數字取自那加蘭邦政府 5 月的新聞稿。",
-   "link": "https://ipr.nagaland.gov.in/node/20662",
-   "extra_links": [
-    {
-     "t": "Tuophema 村啟動活動（邦政府新聞稿）",
-     "u": "https://ipr.nagaland.gov.in/node/20663"
-    }
-   ],
-   "pub": "2026-12-02"
-  },
-  {
-   "id": "pdg-coffee-trends-2027-home-rtd-matcha",
-   "sec": "industry",
-   "title": "2027 咖啡趨勢：在家喝的人變多、杯子變小，即飲與機能飲料靠年輕人撐起",
-   "orig": "Coffee trends to watch out for in 2027",
-   "date": "2026/12/01",
-   "media": "Perfect Daily Grind",
-   "author": "",
-   "tier": "T2",
-   "read": 8,
-   "summary": [
-    "Perfect Daily Grind 整理 2027 年要注意的咖啡趨勢，主要訪問洛杉磯 Mad Lab Coffee 創辦人 Andrew Sinclair 和 Stereoscope Coffee（洛杉磯、首爾）創辦人 Leif An。",
-    {
-     "table": {
-      "cap": "文中引用的數字",
-      "cols": [
-       "項目",
-       "數字"
-      ],
-      "rows": [
-       [
-        "阿拉比卡期貨高點（2025）",
-        "每磅 4.41 美元"
-       ],
-       [
-        "美國零售咖啡價（2026/1）",
-        "年增 18.3%；4 月平均每磅 9.72 美元，創紀錄"
-       ],
-       [
-        "全球產量預估（USDA，2026/27）",
-        "1 億 8,970 萬袋，增 6%，創紀錄"
-       ],
-       [
-        "前一天有喝咖啡的美國人",
-        "83% 是在家喝（NCA）"
-       ],
-       [
-        "美國即飲咖啡買家",
-        "Z 世代加千禧世代占一半以上"
-       ],
-       [
-        "機能選項",
-        "影響 15% 的咖啡飲用場合（Nestlé Professional）"
-       ],
-       [
-        "碾茶價格",
-        "到 2025 年 5 月一年漲約 170%"
-       ]
-      ]
-     }
-    },
-    "供給雖然在恢復，StoneX 分析師仍提醒認證庫存偏緊、可能出現聖嬰現象，2027 年價格波動不會停。Sinclair 認為真正的壓力是營運成本：消費者是對「六年來一路漲」有反應，不是只對今年。",
-    "Leif An 說拿鐵有一個客人能接受的價格上限，人事和物料一直漲，卻沒辦法照比例調價，洛杉磯很多店因此縮小杯量；Stereoscope 用分級菜單，高價手沖和日常款並存。兩人都建議菜單要聚焦：品項太多會拖累庫存和現金流。",
-    "客群也在分化：一群人會記莊園名、追競標批次，另一群把咖啡館當甜點店，衝著奶蓋和甜飲來。抹茶方面，碾茶缺貨讓不少店改推焙茶，但 Leif 觀察客人還沒有轉向：「抹茶已經是必備品」。"
-   ],
-   "why": "這篇幾個觀察都能直接對照我們：客人在家喝得更多，所以店裡要提供「家裡做不到的東西」，例如引導式品飲或吧台上的對話；成本漲但價格難調時，比起亂加品項，先檢查菜單是否太散、庫存是否壓太多。抹茶仍然是年輕客人的基本款，焙茶可以當備案，但不必急著換。",
-   "detail": [
-    "客人在家喝｜店要給家裡做不到的理由",
-    "杯量縮小｜洛杉磯常見的漲價替代做法",
-    "菜單聚焦｜品項太多傷庫存與現金流",
-    "抹茶｜仍是必備，焙茶尚未取代"
-   ],
-   "note": "文中市場規模、社群聲量等數字多引自市調公司，原文沒有附完整方法。",
-   "link": "https://perfectdailygrind.com/2026/12/coffee-trends-2027/",
-   "pub": "2026-12-02"
-  },
-  {
-   "id": "coffee-aroma-mood-showa-pharma-20-people",
-   "sec": "science",
-   "title": "聞咖啡香 5 分鐘心情變好？日本研究只有 20 人、沒有對照組",
-   "orig": "Small Study Finds Mood Improves After Five Minutes of Coffee Aroma",
-   "date": "2026/12/01",
-   "media": "Daily Coffee News（引述《Nutrients》論文）",
-   "author": "Daily Coffee News Staff",
-   "tier": "T2",
-   "read": 4,
-   "summary": [
-    "東京昭和藥科大學（Showa Pharmaceutical University）的團隊 9 月 9 日在期刊《Nutrients》發表一項小研究：受試者聞剛煮好的咖啡 5 分鐘後，自評的緊張焦慮、疲勞、困惑和沮喪都明顯下降。",
-    {
-     "list": [
-      "受試者：20 位 20–29 歲健康成人（男 8、女 12）。",
-      "做法：咖啡放在約 20 英吋（約 50 公分）外，正常呼吸 5 分鐘；咖啡用標準滴濾，20 克粉、400 毫升、約 185°F（約 85°C）的水。",
-      "測量：前後填標準化情緒問卷，並用穿戴裝置量腦波、心率和心率變異。"
-     ]
-    },
-    "結果：負面情緒下降，但「活力」沒有顯著改變；腦波中一項與放鬆有關的指標小幅上升，作者也提醒這麼小的變化不代表真的進入放鬆狀態；心率和心率變異都沒有顯著改變。",
-    "最大的限制是沒有對照組：作者自己說，無法判斷效果來自咖啡香，還是只是安靜坐 5 分鐘、重複測驗、期待心理或適應實驗室環境。研究沒有外部經費，作者聲明無利益衝突。",
-    "過去也有類似研究：2018 年 Stevens Institute of Technology 發現在有咖啡味的房間做分析題表現較好，部分可能來自「咖啡會讓人清醒」的期待；2019 年一項 80 人的隨機試驗發現聞咖啡香 5 分鐘，部分工作記憶與警覺指標比對照香味好，但壓力荷爾蒙和心率沒差。"
-   ],
-   "why": "咖啡香讓人放鬆是很多人的直覺，這篇只能算「方向一致的小訊號」，不是證據。跟客人聊可以說「有小研究這樣觀察，但還沒排除只是坐下來休息的效果」。實務上倒是提醒我們：店裡的香氣本身就是體驗的一部分，磨豆、沖煮的味道能不能自然飄到座位區，值得注意。",
-   "detail": [
-    "樣本｜20 人，全是 20 多歲",
-    "沒變的｜活力、心率、心率變異",
-    "最大限制｜沒有對照組",
-    "利益｜無外部經費、無利益衝突"
-   ],
-   "link": "https://dailycoffeenews.com/2026/12/01/small-study-finds-mood-improves-after-five-minutes-of-coffee-aroma/",
-   "pub": "2026-12-02"
-  },
-  {
-   "id": "instant-vs-ground-coffee-uk-biobank-recirculating",
-   "sec": "fun",
-   "title": "「即溶不如手沖」又在傳：其實是 2022 年近 45 萬人的觀察研究，即溶也和較低風險有關",
-   "orig": "",
-   "date": "2022/09/27",
-   "media": "ScienceDaily（歐洲心臟病學會新聞稿）；TVBS 健康 2.0",
-   "author": "",
-   "tier": "T1",
-   "read": 4,
-   "summary": [
-    "這兩天自由健康網、三立、TVBS、中時等多家台灣媒體都在發「即溶咖啡 vs. 手沖／研磨咖啡」與死亡風險的新聞。回頭查，源頭是 2022 年 9 月發表在《European Journal of Preventive Cardiology》的研究，不是新研究。",
-    "研究用英國生物資料庫（UK Biobank）資料，納入 449,563 位一開始沒有心律不整或心血管疾病的成人，年齡中位數 58 歲，追蹤中位數 12.5 年。問卷只問「每天喝幾杯」和「平常喝即溶、研磨（例如卡布奇諾、濾泡咖啡）還是低咖啡因」。",
-    {
-     "table": {
-      "cap": "每天 2–3 杯，和不喝咖啡的人相比",
-      "cols": [
-       "類型",
-       "全死因死亡",
-       "心血管疾病"
-      ],
-      "rows": [
-       [
-        "研磨",
-        "低 27%",
-        "低 10%"
-       ],
-       [
-        "低咖啡因",
-        "低 14%",
-        "低 6%"
-       ],
-       [
-        "即溶",
-        "低 11%",
-        "低 9%"
-       ]
-      ]
-     }
-    },
-    "受試者裡平常喝即溶的有 44.1%，研磨 18.4%，低咖啡因 15.2%，不喝咖啡的 22.4%。心律不整方面，即溶每天 2–3 杯、研磨 4–5 杯和風險較低有關，低咖啡因則看不出關聯。"
-   ],
-   "why": "重點有兩個。第一，這是觀察性研究，只能說「有關聯」，不能說喝研磨咖啡讓人長壽；三種咖啡都和較低風險有關，所以「即溶好處都沒了」的標題是誇大。第二，研究裡的「研磨咖啡」包含卡布奇諾和濾泡咖啡，不等於手沖。客人問起時，可以說：每天 2–3 杯、不管哪種，都和較低風險有關，選自己喜歡的就好。",
-   "detail": [
-    "不是新研究｜2022 年 9 月發表",
-    "研究設計｜觀察性，問卷只問種類和杯數",
-    "研磨≠手沖｜研究的研磨包含卡布奇諾、濾泡",
-    "即溶也有關聯｜死亡風險低 11%"
-   ],
-   "note": "心血管疾病的三個百分比取自 TVBS 健康 2.0 的整理（ScienceDaily 摘要中這段沒有讀完整）；台灣本週各篇報導沒有逐篇讀全文，只核對了研究原始數字。",
-   "link": "https://sciencedaily.com/releases/2022/09/220926200838.htm",
-   "extra_links": [
-    {
-     "t": "TVBS 健康 2.0（2022）",
-     "u": "https://health.tvbs.com.tw/medical/335464"
-    },
-    {
-     "t": "UK Biobank 論文頁",
-     "u": "https://www.ukbiobank.ac.uk/publications/the-impact-of-coffee-subtypes-on-incident-cardiovascular-disease-arrhythmias-and-mortality-long-term-outcomes-from-the-uk-biobank/"
-    }
-   ],
-   "pub": "2026-12-02"
-  },
-  {
-   "id": "sparrow-coffee-clarendon-hills-per-drink-shots",
-   "sec": "food",
-   "title": "芝加哥 Sparrow Coffee 新店：每杯飲料都重新萃取專用濃縮，餐點不跟大型食材商進貨",
-   "orig": "Sparrow Coffee Spares No Details at Second Cafe Outside Chicago",
-   "date": "2026/12/01",
-   "media": "Daily Coffee News",
-   "author": "Howard Bryman",
-   "tier": "T2",
-   "read": 4,
-   "summary": [
-    "芝加哥的 Sparrow Coffee 10 月 21 日在郊區 Clarendon Hills 開了第二家店，兩層樓、挑高、白牆配黑色鋼梁和背光金色飾梁。",
-    {
-     "list": [
-      "吧台中島背對背放兩台 La Marzocco：三孔 Leva 和三孔 Strada X，各自負責不同風格的濃縮。",
-      "磨豆機有多台 Weber Workshops EG-1、La Marzocco Swan、Victoria Arduino Mythos MyOne，依配方調研磨參數。",
-      "兩台 Poursteady PS2 自動沖單品。"
-     ]
-    },
-    "創辦人 Chris Chacko 說，他們不是萃一支標準濃縮再拿去做各種飲料，而是「倒推」：每杯飲料依各自比例、必要時用不同溫度、甚至不同磨豆機轉速萃取專用的 shot。「我們現在沒有 10 家店，就是因為這樣做非常難。」",
-    "Sparrow 2012 年從批發起家，專做米其林等高級餐廳的客製咖啡，2018 年 1 月在 Naperville 開第一家店。新店供應全日早午餐，主廚 Gray Washburn 曾在已歇業的芝加哥三星餐廳 Grace 工作；Chacko 說他們沒有跟 Sysco、US Foods 這類大型食材商開帳戶，盡量直接向小農採購。新店的起點是 2023 年得知鎮上的星巴克要關店。"
-   ],
-   "why": "「每杯飲料用專屬濃縮」是很極端的做法，我們不一定要學，但思路值得參考：拿鐵、美式、純濃縮適合的粉量、比例、溫度本來就不同。可以先從一兩款招牌飲品試著獨立調參數，看客人喝不喝得出差異，再評估吧台流程能不能負擔。",
-   "detail": [
-    "一杯一個 shot｜依飲品調比例、溫度、磨豆轉速",
-    "設備｜兩台 La Marzocco 背對背、兩台 Poursteady",
-    "食材｜不走大型食材商，盡量向小農採購"
-   ],
-   "link": "https://dailycoffeenews.com/2026/12/01/sparrow-coffee-spares-no-details-at-second-cafe-outside-chicago/",
-   "pub": "2026-12-02"
-  },
-  {
-   "id": "facets-chiang-mai-gem-cafe-design",
-   "sec": "food",
-   "title": "清邁寶石店裡的咖啡館 The Facets：玻璃磚和變色膜做出寶石感，吧台包鏡面鋁",
-   "orig": "Design Details: The Essence of Gemstones at The Facets in Chiang Mai",
-   "date": "2026/12/01",
-   "media": "Daily Coffee News",
-   "author": "Daily Coffee News Staff",
-   "tier": "T2",
-   "read": 3,
-   "summary": [
-    "泰國清邁 San Kamphaeng 一家寶石店的園區裡，BBWorkspace 設計了咖啡館 The Facets，室內約 200 平方公尺，另有庭園。設計從鑽石、蛋白石、紫水晶、石榴石、祖母綠、海藍寶、藍寶石、黃水晶的形狀、顏色和反光取材。",
-    {
-     "list": [
-      "舊建築翻新：用兩種尺寸的透明玻璃磚交錯排出水晶般的外牆，晚上室內透光，像展示櫃裡發亮的寶石。",
-      "新增棟：仿切割鑽石的刻面，鋼構外掛貼了二色性（dichroic）膜的壓克力板，顏色隨太陽角度和時間變化。",
-      "室內：牆面做成石洞、地層紋理；刻面造型吧台包鏡面鋁，上方懸吊壓克力板會隨風輕晃。",
-      "在地材料：用手工黏土磚砌出微彎的牆，加上自由形狀的水池和植栽，柔化尖銳幾何。"
-     ]
-    }
-   ],
-   "why": "這家店把「母公司是寶石店」直接轉成空間語言，是品牌延伸的好例子。對我們來說，可以想想店的故事能不能落在一兩個具體材質上；另外懸吊壓克力、鏡面吧台這種會隨光線變化的元素，用小面積也能做出記憶點，不一定要整間改。",
-   "detail": [
-    "面積｜約 200 平方公尺加庭園",
-    "設計｜BBWorkspace",
-    "材質｜玻璃磚、二色性膜、鏡面鋁、手工黏土磚"
-   ],
-   "link": "https://dailycoffeenews.com/2026/12/01/design-details-the-essence-of-gemstones-at-the-facets-in-chiang-mai/",
-   "pub": "2026-12-02"
-  },
-  {
-   "id": "zest-cafe-iran-villa-social-hub",
-   "sec": "food",
-   "title": "伊朗廢棄度假別墅改成青年咖啡館：拆掉圍牆感，加兩個「共創盒」「交流盒」",
-   "orig": "Design Details: Turning a Private Villa Inside Out at Zest Café in Iran",
-   "date": "2026/11/30",
-   "media": "Daily Coffee News",
-   "author": "Daily Coffee News Staff",
-   "tier": "T2",
-   "read": 3,
-   "summary": [
-    "伊朗馬贊德蘭省 Shahsavar 的 Karimabad 是季節性度假別墅區，住戶來來去去、平常很冷清。德黑蘭的 Vahid Joudi Studio 把一棟廢棄的出租別墅改成 Zest Café：室內 320 平方公尺，基地 670 平方公尺。",
-    "業主原本只要一家一般的咖啡館，設計團隊把重點放在「私人和公共的關係」：把店和鄰里之間的邊界做成可穿透的一層，讓路過的人會自然停下來、聚在一起。",
-    {
-     "list": [
-      "Co-Creation Box：彈性空間，辦合作活動和參與式活動。",
-      "Social Box：給聊天、交流、在地互動用。",
-      "動線從集中式改成分散式，讓人在社交區、獨處角落、室內外和半戶外之間移動。",
-      "現場原有的生鏽鷹架、金屬管、金屬網和鋁板，都回收用在室內。"
-     ]
-    }
-   ],
-   "why": "這家店把「咖啡館是鄰里客廳」做成具體的空間：一塊可以辦活動的地方、一塊讓人聊天的地方、一些獨處的角落。我們辦講座、杯測或小市集時，也可以想想現有座位能不能快速變成這種彈性空間。",
-   "detail": [
-    "面積｜室內 320、基地 670 平方公尺",
-    "設計｜Vahid Joudi Studio",
-    "再利用｜鷹架、金屬管、金屬網、鋁板"
-   ],
-   "link": "https://dailycoffeenews.com/2026/11/30/design-details-turning-a-private-villa-inside-out-at-zest-cafe-in-iran/",
-   "pub": "2026-12-02"
-  },
-  {
-   "id": "pantone-2027-aqua-splash",
-   "sec": "design",
-   "title": "Pantone 2027 年度代表色「Aqua Splash」：繼咖啡色、白色之後，選了藍綠色",
-   "orig": "Pantone names Aqua Splash its Colour of the Year for 2027, and colour is officially back",
-   "date": "2026/12/01",
-   "media": "Creative Boom",
-   "author": "",
-   "tier": "T2",
-   "read": 4,
-   "summary": [
-    "Pantone 公布 2027 年度代表色 PANTONE 14-4812 Aqua Splash，一種介於藍和綠之間的水色。前兩年分別是 2025 的 Mocha Mousse（摩卡慕斯）和 2026 的 Cloud Dancer（白色），Creative Boom 說這是三年來第一個「真正算得上顏色」的選擇；Forbes 先前調查 55 位設計與色彩專家，有 22 位押綠色。",
-    "Pantone 色彩研究所執行長 Leatrice Eiseman 形容它像遼闊海水，「鼓勵我們對改變保持開放」；Pantone 說它在實體和數位都好用，帶一點復古又有科技感。",
-    {
-     "list": [
-      "螢幕：建議當焦點色，放在深色背景上。",
-      "印刷：建議搭配反光金屬色和珠光紙，模擬水的流動感；GF Smith 的 Colorplan 紙會出 Aqua Splash 限量紙色。",
-      "公益：首次和非營利組織 Water.org 合作，連結海洋回收和水域生態保護。",
-      "發表活動：12 月 3 日在邁阿密 Rubell Museum，免費開放。",
-      "聯名：Bulova 手錶、TwoPages 亞麻窗簾、波司登羽絨、Bath & Body Works 蠟燭、Mozi 洗衣精等。"
-     ]
-    }
-   ],
-   "why": "做品牌、包裝、網站的人明年一定會被客戶問到這個顏色。Pantone 自己給的用法很實際：數位當重點色放深底、印刷配珠光或金屬紙。對店裡來說，藍綠色和咖啡的棕色是互補色，冬季菜單、杯套或季節飲品的視覺可以試著用一點點 Aqua Splash 當點綴，不必整面鋪滿。",
-   "detail": [
-    "色號｜PANTONE 14-4812 Aqua Splash",
-    "前兩年｜2025 Mocha Mousse、2026 Cloud Dancer",
-    "數位用法｜深色背景上的焦點色",
-    "印刷用法｜金屬色、珠光紙；Colorplan 出限量紙"
-   ],
-   "link": "https://www.creativeboom.com/news/pantones-colour-of-the-year-for-2027/",
-   "pub": "2026-12-02"
-  },
-  {
-   "id": "colossal-taipei-public-art-walk",
-   "sec": "design",
-   "title": "用策展人的眼光走台北：捷運站、市場、污水處理廠裡的公共藝術路線",
-   "orig": "Journey Through Taipei with a Curator’s Eye",
-   "date": "2026/11/30",
-   "media": "Colossal（台灣視覺藝術協會撰文）",
-   "author": "Association of the Visual Arts in Taiwan",
-   "tier": "T2",
-   "read": 5,
-   "summary": [
-    "國際藝術媒體 Colossal 刊出一篇介紹台北公共藝術的文章，建議旅人花一天找作品、自己安排順序，「每一次選擇都是一次策展」。文章依市府不同單位的公共藝術計畫，串起幾個可以走的點：",
-    {
-     "table": {
-      "cap": "文中提到的作品與地點",
-      "cols": [
-       "地點",
-       "作品／計畫"
-      ],
-      "rows": [
-       [
-        "青年、健康社區",
-        "都發局「Artful Living: Home in the Making」，藝術家駐地與居民合作"
-       ],
-       [
-        "捷運大安森林公園站",
-        "Lin Shuen-long〈Spring Light Appears〉，青蛙、荷葉和馬賽克水紋"
-       ],
-       [
-        "捷運沿線",
-        "〈Autumn Leaf Travelers〉，以落葉和軌道意象表現乘客移動"
-       ],
-       [
-        "敦化藝術廊道",
-        "Huang Ming-che〈The Eastern District Soars〉，一抹紅色"
-       ],
-       [
-        "迪化污水處理廠",
-        "Yen Ming-hung〈Anfassen = Touch〉，紅磚加上居民的指紋"
-       ],
-       [
-        "環南市場",
-        "ARNO Coenen〈Auspicious Dragon〉，龍身布滿蔬果魚肉"
-       ]
-      ]
-     }
-    },
-    "環南市場的兩件作品都有讓公眾參與：〈Auspicious Dragon〉納入學生的創作和台灣工匠的技術；同系列的〈Taste of Huannan〉由攤商和民眾投票決定設計元素。出發前可以先上「台北公共藝術」網站查作品位置，挑同一區或同一條捷運線上的幾件串成路線。"
-   ],
-   "why": "週末不用買票就能看的展：挑一條捷運線，一次走兩三件作品。對做空間和品牌的人，迪化污水廠用居民指紋做紅磚、環南市場讓攤商投票選設計，都是「讓在地的人留下痕跡」的好例子，店裡做牆面、杯墊或社區活動時也能借用這個思路。",
-   "action": "休假時挑一件離家最近的作品去看，拍一張照片分享在店裡群組。",
-   "detail": [
-    "免費｜公共藝術隨時可看",
-    "參與式｜指紋紅磚、攤商投票選設計",
-    "查詢｜台北公共藝術網站可找作品位置"
-   ],
-   "note": "作者署名為台灣視覺藝術協會，照片由臺北市文化局提供，屬於推廣性質的文章；外文人名保留原文。",
-   "link": "https://www.thisiscolossal.com/2026/11/journey-through-taipei-with-a-curators-eye/",
-   "pub": "2026-12-02"
-  },
-  {
-   "id": "haku-national-crafts-achievement-award-2026",
-   "sec": "design",
-   "title": "卑南族頭目哈古獲國家工藝成就獎，首位原民工藝師；台灣工藝獎「積光」拿一等獎",
-   "orig": "",
-   "date": "2026/12/01",
-   "media": "中央社",
-   "author": "王寶兒",
-   "tier": "T2",
-   "read": 3,
-   "summary": [
-    "國家工藝成就獎今年第 20 屆，25 名資深工藝從業者參選，卑南族藝師 Haku 哈古（陳文生）獲獎，是第一位得到這個獎的原住民族工藝師。哈古 1943 年出生，是卑南族建和部落（Kasavakan）第 69 代頭目，1985 年開始木雕創作，至今超過 40 年；11 月剛被文化部認定為重要傳統工藝「卑南族 tu’tu’ 木雕」保存者（人間國寶）。",
-    "他用漂流木、風倒木刻族人、祖先和日常故事，例如 921 地震受難者、夫妻吵架的模樣。1994 年在台東市成立哈古木雕工作室，1998 年設立建和木雕藝術村，用部落教室培育年輕工藝人才。領獎時他特別感謝妻子，在他想放棄創作時一再鼓勵他把部落故事記錄下來。",
-    {
-     "table": {
-      "cap": "同場頒發的台灣工藝獎（315 件報名）",
-      "cols": [
-       "獎項",
-       "得獎"
-      ],
-      "rows": [
-       [
-        "創作獎工藝美術組一等獎",
-        "黃世昌〈積光〉"
-       ],
-       [
-        "創作獎工藝設計組二等獎",
-        "曾靖驍〈牡丹剔花流璇茶器系列〉"
-       ],
-       [
-        "協作獎",
-        "天染工坊有限公司（陳景林、馬毓秀）"
-       ],
-       [
-        "台灣綠工藝認證",
-        "44 組作品"
-       ]
-      ]
-     }
-    }
-   ],
-   "why": "做插畫、品牌的人可以看看哈古的作品怎麼把族群故事變成一眼就懂的造型。工藝設計組得獎的是一組茶器，提醒我們器物設計和飲品體驗是連在一起的：選杯具時，除了好不好用，也可以多認識台灣工藝師的作品。",
-   "detail": [
-    "首位｜原民工藝師獲國家工藝成就獎",
-    "人間國寶｜11 月認定為卑南族 tu’tu’ 木雕保存者",
-    "工藝設計組｜得獎作品是茶器系列"
-   ],
-   "link": "https://www.cna.com.tw/news/acul/202612010200.aspx",
-   "pub": "2026-12-02"
-  },
-  {
-   "id": "openbook-awards-2026",
-   "sec": "design",
-   "title": "Openbook 好書獎揭曉：台語詩集《日花閃爍》、利格拉樂．阿𡠄《隱隱微光》獲年度中文創作",
-   "orig": "",
-   "date": "2026/12/01",
-   "media": "中央社（引述 Openbook 閱讀誌新聞稿）",
-   "author": "邱祖胤",
-   "tier": "T2",
-   "read": 2,
-   "summary": [
-    "Openbook 好書獎 12 月 1 日公布，四大獎項「年度中文創作」「年度翻譯書」「年度生活書」「年度童書／青少年圖書」共選出 40 本書。詩人温若喬的台語詩集《日花閃爍》，以及 Liglav A-wu 利格拉樂．阿𡠄追索白色恐怖時期原住民受難者生命經歷的《隱隱微光》，都獲年度中文創作。",
-    {
-     "list": [
-      "評選期間：2025 年 11 月到 2026 年 10 月 31 日。",
-      "每週選書小組讀了 2,051 本，初選 450 本，另有童書與青少年圖書 202 本。",
-      "16 位複選評審選出 208 本入圍，再由決選評審團選出 40 本。",
-      "贈獎典禮 12 月 5 日在台北西門紅樓 2 樓。"
-     ]
-    },
-    "新聞稿說，本屆得獎作品從台語詩、原住民族書寫、歷史記憶，到全球政治與環境變遷、自然觀察和兒少成長，完整名單在 Openbook 閱讀誌網站。"
-   ],
-   "why": "年底找書的好清單。40 本裡有生活書和童書，店裡選書架上的書、或休息時想讀點東西，可以從這份名單挑；做書籍設計、插畫的人也可以看看得獎書的封面和裝幀。",
-   "detail": [
-    "年度中文創作｜《日花閃爍》《隱隱微光》等",
-    "規模｜讀 2,051 本，選出 40 本",
-    "典禮｜12/5 西門紅樓"
-   ],
-   "note": "中央社只列出年度中文創作其中兩本，其他得獎書請看 Openbook 名單。",
-   "link": "https://www.cna.com.tw/news/acul/202612010122.aspx",
-   "extra_links": [
-    {
-     "t": "Openbook 得獎名單",
-     "u": "https://www.openbook.org.tw/article/p-100227"
-    }
-   ],
-   "pub": "2026-12-02"
-  },
-  {
-   "id": "bialetti-cuor-di-zucchero-moka",
-   "sec": "skip",
-   "title": "Bialetti 推糖果條紋摩卡壺系列「Cuor di Zucchero」",
-   "orig": "The Moka Pot Goes To Candyland With This New Set From Bialetti",
-   "date": "2026/12/01",
-   "media": "Sprudge",
-   "author": "Zac Cadwalader",
-   "tier": "T2",
-   "read": 2,
-   "summary": "Bialetti 推出 Cuor di Zucchero（意思是「糖心」）系列：三杯份 Moka Express 漆成粉紅和櫻桃紅條紋，搭配糖果棒造型的咖啡杯（粉、藍、橘、綠，有把手和無把手款）、糖罐和餅乾罐，在官網販售。",
-   "why": "節慶周邊商品，看看就好，對沖煮沒有新東西。",
-   "detail": [],
-   "link": "https://sprudge.com/the-moka-pot-goes-to-candyland-with-this-new-set-from-bialetti-1683551.html",
-   "pub": "2026-12-02"
-  },
-  {
-   "id": "sprudge-gift-guide-2026",
-   "sec": "skip",
-   "title": "Sprudge 2026 咖啡迷送禮指南",
-   "orig": "The Sprudge Gift Guide For Coffee Nerds (And Those Who Love Them)",
-   "date": "2026/12/01",
-   "media": "Sprudge",
-   "author": "",
-   "tier": "T2",
-   "read": 5,
-   "summary": "Sprudge 的年底送禮清單，整理咖啡器材與周邊給咖啡愛好者。上期已介紹過 Perfect Daily Grind 的同類清單。",
-   "why": "性質和上期的送禮指南重複，屬於購物清單，不選進正刊。",
-   "detail": [],
-   "link": "https://sprudge.com/the-sprudge-gift-guide-for-coffee-nerds-and-those-who-love-them-1697205.html",
-   "pub": "2026-12-02"
-  },
-  {
-   "id": "barista-mag-dec-2026-jan-2027-issue",
-   "sec": "skip",
-   "title": "Barista Magazine 2026 年 12 月／2027 年 1 月號出刊",
-   "orig": "Out Now: The December 2026 + January 2027 Issue of Barista Magazine!",
-   "date": "2026/12/01",
-   "media": "Barista Magazine",
-   "author": "",
-   "tier": "T2",
-   "read": 2,
-   "summary": "Barista Magazine 新一期紙本雜誌出刊的公告。",
-   "why": "只是出刊通知，內容要等個別文章上網再看值不值得介紹。",
-   "detail": [],
-   "link": "https://www.baristamagazine.com/out-now-the-december-2026-january-2027-issue-of-barista-magazine/?utm_source=rss&utm_medium=rss&utm_campaign=out-now-the-december-2026-january-2027-issue-of-barista-magazine",
-   "pub": "2026-12-02"
   }
  ],
  "qa": [
