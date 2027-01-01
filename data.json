@@ -1,15 +1,15 @@
 {
  "edition": {
-  "id": "2027-01-01",
-  "no": 63,
-  "date": "2027-01-01",
-  "label": "1月1日 週五"
+  "id": "2027-01-02",
+  "no": 64,
+  "date": "2027-01-02",
+  "label": "1月2日 週六"
  },
  "intro": "第 {n} 期 cotori，傳送咖啡新知。按星星與留言回饋，讓 cotori 新知搜羅更準確；留言提問的，下一期就回答。",
  "keys": [
-  "EUDR 上路後各產國準備差距大：烏干達只測繪約 43% 地塊",
-  "釜山 Demer 用光與白色材質轉譯「海」",
-  "畫廊協會新理事長張凱廸；邦瀚斯亞太逾 8.9 億港元"
+  "2026 咖啡科學回顧：手摸到光滑材質，咖啡喝起來比較不酸；「濃」對每個人意思不同。",
+  "台灣星巴克紫山藥 UBE 系列上市，中杯 170 元。",
+  "ARTs：台北當代藝術館 12/31 暫別，整修約三年，4–6 月短暫開放。"
  ],
  "weekly": null,
  "sections": [
@@ -39,6 +39,193 @@
   }
  ],
  "items": [
+  {
+   "id": "dcn-2026-coffee-science-review",
+   "sec": "science",
+   "title": "2026 咖啡科學回顧：DCN 整理 32 篇研究，挑出跟吧台和客人最有關的 8 篇",
+   "orig": "2026 in Review: Coffee Science Challenges Conventional Wisdom",
+   "date": "2026-12-30",
+   "media": "Daily Coffee News",
+   "author": "",
+   "tier": "T1",
+   "read": 4,
+   "summary": [
+    "Daily Coffee News 年底把 2026 年報導過的 32 篇咖啡研究整理成一篇，從品種、氣候、萃取到健康都有。全部列出太長，我們挑出對門市、吧台和客人對話最有用的幾篇：",
+    {
+     "table": {
+      "cap": "跟門市最有關的 2026 研究（DCN 整理）",
+      "cols": [
+       "主題",
+       "發現",
+       "出處"
+      ],
+      "rows": [
+       [
+        "濃縮的壓力",
+        "壓力越高不一定流得越快，因為通道效應和流量調節",
+        "DCN 9/8"
+       ],
+       [
+        "粉餅水流模型",
+        "用研磨粗細和填壓密度預測水流，可用來理解調磨",
+        "Royal Society Open Science"
+       ],
+       [
+        "手摸到的材質",
+        "矇眼受試者摸光滑材質時，覺得咖啡比較不酸",
+        "Multisensory Research"
+       ],
+       [
+        "「濃」是什麼意思",
+        "巴西 35 位受訪者的「濃」可能指苦、顏色、香氣或咖啡因",
+        "Journal of Sensory Studies"
+       ],
+       [
+        "獨立咖啡館長一樣",
+        "美加獨立咖啡館設計高度相似，幾乎成了一種共同品牌",
+        "DCN 3/20"
+       ],
+       [
+        "燕麥奶設為預設",
+        "英國研究：預設燕麥奶讓植物奶使用增加，每杯奶類碳排可能降 25–34%",
+        "Global Environmental Psychology"
+       ],
+       [
+        "加糖就沒了",
+        "不加糖的咖啡和較低心血管風險有關，加糖或代糖後這個關聯消失",
+        "DCN 4/29"
+       ],
+       [
+        "美國咖啡飲料熱量",
+        "2003–2018 年咖啡量差不多，熱量卻增加近 40%，主要來自植物性奶精",
+        "DCN 10/26"
+       ]
+      ]
+     }
+    },
+    "健康類還有幾篇大型研究：美國心臟協會聲明多數成人每天 5 杯以內是安全的；JAMA 研究（逾 13 萬人）含咖啡因咖啡攝取最高的四分之一，失智風險低 18%；英國生物銀行 35 萬多人追蹤中位數 13 年，喝咖啡和較好的肝臟健康有關。"
+   ],
+   "why": [
+    "「觸感影響酸度」和「濃的定義因人而異」兩篇，對吧台很實用：客人說「太酸」「不夠濃」時，背後可能是完全不同的感受，值得多問一句。",
+    "健康研究多半是觀察性，只能說「有關」，不能說「喝咖啡會讓你更健康」。跟客人聊時用「研究發現有關聯」比較準確。"
+   ],
+   "detail": [
+    "研究數｜32 篇",
+    "最實用｜觸感與酸度、「濃」的定義",
+    "健康研究｜多為觀察性，只能說關聯"
+   ],
+   "note": "表格是我們從 32 篇中挑選；完整清單見原文。",
+   "link": "https://dailycoffeenews.com/2026/12/30/2026-in-review-coffee-science-challenges-conventional-wisdom/",
+   "images": [
+    {
+     "u": "https://dailycoffeenews.com/wp-content/uploads/2026/12/coffee-science.png",
+     "cap": "2026 咖啡科學回顧（原文配圖）",
+     "credit": "Daily Coffee News"
+    }
+   ],
+   "pub": "2027-01-02"
+  },
+  {
+   "id": "starbucks-tw-ube-series-dec-2026",
+   "sec": "food",
+   "title": "台灣星巴克推紫山藥 UBE 系列：紫耀那堤、紫耀抹茶那堤，中杯 170 元",
+   "orig": "紫山藥遇上咖啡與抹茶…星巴克UBE紫耀系列登場 這些人搶先喝",
+   "date": "2026-12-28",
+   "media": "三立新聞網（Yahoo 新聞）",
+   "author": "李鴻典",
+   "tier": "T2",
+   "read": 2,
+   "summary": [
+    "台灣星巴克 12/29 起星禮程會員搶先喝、12/30 全門市上市「UBE 紫耀」系列，主角是紫山藥（UBE）奶霜：",
+    {
+     "table": {
+      "cap": "品項與價格",
+      "cols": [
+       "品項",
+       "內容",
+       "價格（中／大／特大）"
+      ],
+      "rows": [
+       [
+        "星巴克紫耀那堤",
+        "濃縮咖啡＋牛奶，上面覆紫山藥奶霜，冰熱皆可",
+        "170／185／200 元"
+       ],
+       [
+        "星巴克紫耀抹茶那堤",
+        "抹茶＋同款紫山藥奶霜，冰熱皆可",
+        "170／185／200 元"
+       ]
+      ]
+     }
+    },
+    "同步推出松露厚牛雙起司可頌（159 元）。DREAM PLAZA 門市買 UBE 系列飲品送限量貼紙；1/4–1/19 每天 14:00–18:00 有互動舞台，玩一分鐘並打卡標記官方帳號，可換一杯中杯美式，每天限 20 名。"
+   ],
+   "why": [
+    "UBE 是菲律賓常見的紫山藥，紫色很上相。大品牌把它放進奶霜而不是咖啡本體，是用顏色做季節話題的做法，咖啡味道不受影響。"
+   ],
+   "detail": [
+    "上市｜12/29 會員、12/30 全門市",
+    "價格｜中杯 170 元",
+    "搭配｜松露厚牛雙起司可頌 159 元"
+   ],
+   "note": "UBE 的背景說明是我們補充，原文沒寫。",
+   "link": "https://tw.news.yahoo.com/%E7%B4%AB%E5%B1%B1%E8%97%A5%E9%81%87%E4%B8%8A%E5%92%96%E5%95%A1%E8%88%87%E6%8A%B9%E8%8C%B6-%E6%98%9F%E5%B7%B4%E5%85%8Bube%E7%B4%AB%E8%80%80%E7%B3%BB%E5%88%97%E7%99%BB%E5%A0%B4-%E9%80%99%E4%BA%9B%E4%BA%BA%E6%90%B6%E5%85%88%E5%96%9D-105500320.html",
+   "images": [
+    {
+     "u": "https://s.yimg.com/lo/mysterio/api/8d914cc0d13f599a15d0af20b1c703ef6bf25c43cca255a03b2d385259106cfb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fsetn.com.tw%2F23d5e184b9ee0596ad1cc119199b54fd.jpg",
+     "cap": "星巴克 UBE 紫耀系列",
+     "credit": "品牌業者提供"
+    }
+   ],
+   "pub": "2027-01-02"
+  },
+  {
+   "id": "moca-taipei-farewell-closure-three-years",
+   "sec": "design",
+   "title": "台北當代藝術館 12/31 暫別：樂舞巡禮送別，紅磚館舍整修約三年，期間移到士林、松菸",
+   "orig": "當紅磚大門暫時合上：台北當代藝術館歲末樂舞巡禮暫別，以「美術館之後」翻開展場背面",
+   "date": "2026-12-31",
+   "media": "典藏 ARTouch",
+   "author": "李靜（Adaline Li）",
+   "tier": "T1",
+   "read": 3,
+   "summary": [
+    "續報：我們 11/28 介紹過當代館整修前最後兩檔展覽。12/31 閉館當天全日免費，下午是大大樹音樂圖像策劃的「當代館，晚點見：一場音樂與舞蹈的暫別巡禮」，鍾玉鳳（琵琶）、游柏彥（佛朗明哥吉他與打擊）、謝杰廷、雲力思、史孟航（Yathi Ensemble）、李律（佛朗明哥舞）六位表演者在展間移動演出。閉館時刻，工作人員、志工、藝術家和觀眾一起走到戶外廣場，以限量紀念啤酒乾杯。",
+    "接下來的安排：",
+    {
+     "list": [
+      "市定古蹟修復及再利用工程：屋面與部分木構件修繕，全面更新空調、機電與消防設施，工期約三年",
+      "正式動工前，只在 2027 年 4 月至 6 月配合市府專案展覽短暫開放",
+      "代理館長詹話字說，整修期間以「文化服務不中斷」為原則，進駐士林區臺北數位藝術基地，也會在松菸展場和校園出現"
+     ]
+    },
+    "最後一檔《美術館之後》（25 週年壓軸，林映穎、劉怡均策展，14 位國內外藝術家）把焦點放在展場背面：勞動、建築設施和觀看慣例。文中提到的作品包括 SIDE CORE《KAIROS》、林南宏《太空漫步》、王詠翔《展間側寫》等。"
+   ],
+   "why": [
+    "館舍是長安西路上 1921 年的紅磚市定古蹟。接下來三年要看當代館的展，得改去士林或松菸；4–6 月那檔短暫開放，是整修前最後一次進館機會。"
+   ],
+   "detail": [
+    "整修｜約三年",
+    "短暫開放｜2027 年 4–6 月",
+    "替代場地｜臺北數位藝術基地（士林）、松菸"
+   ],
+   "note": "4–6 月專案展的內容文章沒寫。",
+   "link": "https://artouch.com/art-news/content-318878.html",
+   "images": [
+    {
+     "u": "https://artouch.com/wp-content/uploads/2026/12/%E3%80%8C%E7%95%B6%E4%BB%A3%E9%A4%A8%EF%BC%8C%E6%99%9A%E9%BB%9E%E8%A6%8B%EF%BC%9A%E4%B8%80%E5%A0%B4%E9%9F%B3%E6%A8%82%E8%88%87%E8%88%9E%E8%B9%88%E7%9A%84%E6%9A%AB%E5%88%A5%E5%B7%A1%E7%A6%AE%E3%80%8D%E6%AD%B2%E6%9C%AB%E9%9F%B3%E6%A8%82%E6%B4%BB%E5%8B%95-1-1600x1067.jpg",
+     "cap": "「當代館，晚點見：一場音樂與舞蹈的暫別巡禮」歲末音樂活動",
+     "credit": "台北當代藝術館提供"
+    },
+    {
+     "u": "https://artouch.com/wp-content/uploads/2026/12/%E9%96%89%E9%A4%A8%E6%99%82%E5%88%BB%E8%A7%80%E7%9C%BE%E9%9A%A8%E8%97%9D%E8%A1%93%E5%AE%B6%E9%9B%A2%E9%A4%A8-1-1024x683.jpg",
+     "cap": "閉館時刻觀眾隨藝術家離館",
+     "credit": "台北當代藝術館提供，攝影：黃煌智"
+    }
+   ],
+   "pub": "2027-01-02"
+  },
   {
    "id": "eudr-producers-uneven-prospects-2027",
    "sec": "industry",
@@ -10804,401 +10991,6 @@
    "note": "Fresh Cup 是轉述 Daily Coffee News；cotori 先前已刊〈fair-trade-usa-minimum-price-2027〉報導同一調價，本則主要補「與國際組織重新對齊」的脈絡。未另找到 Fair Trade USA 官方新聞稿。",
    "link": "https://freshcup.com/fair-trade-usa-ends-its-gap-with-fairtrade-international-on-coffee-minimums/",
    "pub": "2026-12-04"
-  },
-  {
-   "id": "taipei-coffee-fest-2026-yuanshan-60-brands",
-   "sec": "industry",
-   "title": "續報：臺北咖啡節今天開幕到 12/6，7 家亞太百大名單和逛展時間、票價整理",
-   "orig": "",
-   "date": "2026/12/02",
-   "media": "Bella 儂儂、蕃薯藤旅遊",
-   "author": "",
-   "tier": "T3",
-   "read": 5,
-   "summary": [
-    "之前預告過的《2026 臺北咖。啡節》今天（12/3）在圓山花博開幕，到 12/6。這篇補上開幕前公布的時間、現場票價和參展名單重點：主題「Flavor Beyond Borders」，台灣和日本、韓國、泰國、印尼、新加坡、香港等地超過 60 家品牌，13 家首次來台；首度同時用花海廣場和環形廣場，搭大型篷房，場外每天 8 台餐車輪替。",
-    {
-     "table": {
-      "cap": "逛展資訊",
-      "cols": [
-       "項目",
-       "內容"
-      ],
-      "rows": [
-       [
-        "時間",
-        "12/3 12:00–18:00；12/4–12/6 10:00–18:00"
-       ],
-       [
-        "地點",
-        "花博公園花海廣場、環形廣場（捷運圓山站）"
-       ],
-       [
-        "票價",
-        "一般單日票 250 元、雙日套票 590 元（含 12/3–12/4 入場與限定色啜飲杯）"
-       ],
-       [
-        "注意",
-        "門票和試飲費分開算；Klook 售票，活動期間也有現場售票"
-       ]
-      ]
-     }
-    },
-    "媒體列出 7 家主辦單位引述「2026 亞太區百大咖啡館」入選的參展店：日本 ULT Coffee Roaster（第 3 名）、香港 Urban Coffee Roaster（第 15）與 Roastwork（第 73）、新加坡 Alchemist（第 36）與 Homeground（第 38）、首爾 Brewing Ceremony（第 58），台灣是 Coffee Sind（第 60）。",
-    {
-     "list": [
-      "日本首訪：沖繩 Lumi Umi、名古屋 SHRUB COFFEE、兵庫 CINEMA COFFEE ROASTERS、京都 KAZETO、仙台 KEYAKI、札幌 NODE",
-      "東南亞與韓國：日惹 Space Roastery、泰國 Y’EST WORKS 與 Brave Roasters、新加坡 PPP Coffee 與 Kyuukei、首爾 Center Coffee Korea",
-      "限定飲品：LIWEI TOKYO 拉花冠軍同台；香港 BLOSSOM 以芒果糯米飯為靈感的甜點式調飲；P.COFFEE ROASTER 用日曬豆加無酒精紅酒做咖啡氣泡飲"
-     ]
-    }
-   ],
-   "why": "這是本週末台北最集中的一次「不用出國就能喝到日本、東南亞名店」的機會。吧台夥伴可以把它當同業觀摩：看各店怎麼排隊動線、怎麼用啜飲杯小份量讓客人一次喝多支，還有冠軍特調怎麼把甜點概念做進咖啡。12/3、12/4 平日人比較少。",
-   "action": "去的人回來分享一杯印象最深的豆子或特調，寫在店裡的白板上。",
-   "detail": [
-    "主辦｜有趣餐飲行銷",
-    "場地｜首度雙場域：花海廣場＋環形廣場",
-    "餐車｜場外每天 8 台輪替",
-    "百大名次｜是主辦引述的榜單，不是現場比賽"
-   ],
-   "note": "兩篇都是生活媒體的活動整理，內容大多來自主辦單位；熱門品項是否售完以現場公告為準。",
-   "link": "https://www.bella.tw/articles/travel&foodies/61221/2026-taipei-coffee",
-   "extra_links": [
-    {
-     "t": "蕃薯藤旅遊：13 家海外首訪品牌整理",
-     "u": "https://travel.yam.com/article/141662"
-    }
-   ],
-   "pub": "2026-12-03"
-  },
-  {
-   "id": "el-nino-2026-smallholders-coffee-colombia",
-   "sec": "industry",
-   "title": "史上強烈的聖嬰來了：哥倫比亞咖啡今年已估損 2–3 成，專家說小農最缺支援",
-   "orig": "Millions of Smallholders Lack Support as Historic El Niño Arrives",
-   "date": "2026/12/02",
-   "media": "Daily Coffee News",
-   "author": "Sean Mowbray",
-   "tier": "T2",
-   "read": 9,
-   "summary": [
-    "Daily Coffee News 報導，2026–2027 年的聖嬰現象預計 12 月達到高峰、影響延續到 2027 年深處。聯合國估計可能讓額外 4,900 萬人陷入嚴重飢餓，非洲南部和中美洲最嚴重，稻米、玉米和可可、咖啡、棕櫚油等作物供應都可能大幅減少。薩爾瓦多、宏都拉斯、巴拿馬、玻利維亞、秘魯已發布聖嬰緊急狀態。",
-    {
-     "table": {
-      "cap": "哥倫比亞咖啡和聖嬰（Solidaridad 咖啡計畫負責人 Carlos Isaza）",
-      "cols": [
-       "年份",
-       "咖啡減產"
-      ],
-      "rows": [
-       [
-        "1997–1998",
-        "單位產量最多減 60%"
-       ],
-       [
-        "2015–2016",
-        "收成約減 50%"
-       ],
-       [
-        "2026（至今）",
-        "團隊調查約減 20–30%，之後幾個月可能更糟"
-       ]
-      ]
-     }
-    },
-    "機制很清楚：高溫和乾旱傷害咖啡樹和咖啡豆、降低品質，也讓病蟲害增加。Fairtrade America 執行長 Amanda Archila 說，合作的生產者已經看到影響，「過去 20 年大家一直說咖啡、可可、香蕉的未來有風險，現在是即時發生」。",
-    "專家建議的因應：短期是聖嬰預警、覆蓋物保住土壤水分、灌溉和集雨；長期是作物多樣化，咖啡和可可則靠種遮蔭樹做混農林（Isaza 說哥倫比亞的研究顯示遮蔭樹能大幅減少產量損失）。他們呼籲政府和農企業從「出事再救」改成事先準備。"
-   ],
-   "why": "這則跟前幾天印度、巴西減產的消息是同一條線：明年哥倫比亞、中美洲的豆子可能量少、品質不穩。烘豆和採購要有心理準備，明年同一個產區的豆子風味可能和今年不一樣，也可能更早斷貨或漲價；跟客人解釋時可以說「氣候讓產地今年很辛苦」。",
-   "detail": [
-    "高峰｜預計 12 月，影響延續到 2027 年",
-    "聯合國估計｜可能新增 4,900 萬人嚴重飢餓",
-    "緊急狀態｜薩爾瓦多、宏都拉斯、巴拿馬、玻利維亞、秘魯",
-    "最有效的長期做法｜遮蔭樹與混農林"
-   ],
-   "watch": "哥倫比亞、中美洲 2026/27 產量估計是否下修；生豆報價變化。",
-   "note": "文中的減產數字來自 Solidaridad 團隊調查與受訪者說法，不是官方統計。",
-   "link": "https://dailycoffeenews.com/2026/12/02/millions-of-smallholders-lack-support-as-historic-el-nino-arrives/",
-   "pub": "2026-12-03"
-  },
-  {
-   "id": "coffee-barometer-germany-2026",
-   "sec": "industry",
-   "title": "歐洲最大咖啡市場德國受檢視：11 家大烘豆商和通路，沒有一家公開收購價格結構",
-   "orig": "New Report Sheds Light on Germany, Europe’s Largest Coffee Market",
-   "date": "2026/12/02",
-   "media": "Barista Magazine（報導 Coffee Barometer 2026 德國版）",
-   "author": "Bhavi Patel",
-   "tier": "T2",
-   "read": 5,
-   "summary": [
-    "《Coffee Barometer 2026：Germany in Focus》是這個系列第一次只看單一國家，11 月由 Conservation International、Solidaridad 和 VOCAL 發布、Ethos Agriculture 研究。它檢視 6 家烘豆商（Tchibo、JDE Peet’s、Dallmayr、Melitta、J.J. Darboven、Nestlé）和 5 家零售集團（EDEKA、REWE、Schwarz 集團、ALDI Nord、ALDI Süd），看它們的永續承諾有沒有可驗證的行動。",
-    {
-     "table": {
-      "cap": "報告重點數字",
-      "cols": [
-       "項目",
-       "內容"
-      ],
-      "rows": [
-       [
-        "德國進口量",
-        "2025 年約 100 萬噸，約占歐盟進口三分之一"
-       ],
-       [
-        "超市促銷",
-        "約一半的包裝咖啡靠促銷賣出"
-       ],
-       [
-        "通路集中",
-        "5 大零售集團控制約四分之三食品零售"
-       ],
-       [
-        "認證標章",
-        "德國賣出的咖啡只有約五分之一有認證"
-       ],
-       [
-        "Melitta",
-        "認證與驗證比例從 2020 年近 25% 降到 2024 年約 9%"
-       ],
-       [
-        "Darboven",
-        "2025 年採購 50,272 噸，15.4% 有認證（少數公開數量的）"
-       ]
-      ]
-     }
-    },
-    "主要發現：沒有任何一家公開定價結構或風險分擔安排；零售商多半用「產品數」而不是「噸數」報告；烘豆商從第三方認證轉向自己做驗證；沒有一家設定咖啡的生活收入目標。",
-    "法規正在追上：2026 年 9 月起歐盟《賦權消費者指令》要求永續宣稱要具體、可驗證；歐盟零毀林法規（EUDR）12 月 30 日起適用。但德國自己的供應鏈法正在放寬。作者建議公開噸數、簽多年合約、少做深度促銷，並改革每年收入超過 10 億歐元的咖啡稅。"
-   ],
-   "why": "這份報告提醒的是「說了什麼」和「證明了什麼」的差別。我們跟客人介紹豆子時，能講出產地、處理廠、收購方式這些可查證的細節，比一句「永續」更有說服力。EUDR 12/30 上路，之後進口生豆的文件要求也可能影響採購時程。",
-   "detail": [
-    "發布單位｜Conservation International、Solidaridad、VOCAL",
-    "資料截止｜2026 年 8 月 31 日",
-    "生活收入目標｜11 家都沒有",
-    "EUDR｜2026 年 12 月 30 日起適用"
-   ],
-   "note": "這是 NGO 報告的媒體摘要，沒有讀報告原文；公司數字以報告為準。",
-   "link": "https://www.baristamagazine.com/new-report-sheds-light-on-germany-europes-largest-coffee-market/",
-   "pub": "2026-12-03"
-  },
-  {
-   "id": "yardstick-manila-no-espresso-concentrates",
-   "sec": "science",
-   "title": "沒有義式機的咖啡館：馬尼拉 Yardstick 九成賣冰飲，改用 20 分鐘萃取濃縮液做所有飲品",
-   "orig": "No Espresso Machine, No Problem: Inside Yardstick’s Iced Coffee Revolution",
-   "date": "2026/12/02",
-   "media": "Fresh Cup",
-   "author": "",
-   "tier": "T2",
-   "read": 7,
-   "summary": [
-    "馬尼拉精品咖啡連鎖 Yardstick 目前有 12 家店。共同創辦人 Andre Chanco 說，數據顯示全部門市約 90% 的飲品是冰飲，所以第 10 家店 Aguirre 乾脆不放義式機，改把一大桶冰放在吧台正中間，菜單圍繞冰飲設計，用調酒吧的思路把咖啡當成一種材料。",
-    {
-     "list": [
-      "濃縮液：用 ColdPerk 冷萃系統，過去要放一夜，現在約 20 分鐘就好，所以一天分批做，不一次備一週（咖啡會氧化）",
-      "出杯：用 Linkbar 機器定量出冷熱咖啡、茶和牛奶，也能打奶泡，幾乎沒有浪費",
-      "備料：樓上小備料室有離心機和冷藏冷凍，所有東西預先量好、秤好、批次做好，吧台伸手可及",
-      "工具：用氮氣罐和舒肥快速入味或做口感；每杯附一張寫材料、靈感和風味的飲品卡"
-     ]
-    },
-    "最暢銷的是「澄清煙燻海鹽拿鐵」（各店數據中海鹽冰拿鐵本來就最受歡迎）。另一杯「Look ma, no matcha」是因為抹茶價格高、品質不穩：做成抹茶拿鐵後加一點糖和酸平衡，再澄清，不管抹茶來自韓國、中國或日本都能做出一致的味道，上面加奶泡補回客人期待的綿密感。",
-    "Chanco 說這種做法還不是主流，連內部說服股東和咖啡師都不容易；這家店是他們的研發室，經驗會慢慢搬到其他店，例如新開的甜甜圈店也用同一套設備、不放義式機，讓甜點和咖啡同時出餐。"
-   ],
-   "why": "台灣夏天長、冰飲比例也高，這家店把「預先批次備料」做到極致，好處是出杯快、浪費少、成本好控。我們不一定要拿掉義式機，但可以想想：哪些冰飲能改成事先備好的濃縮液或基底，尖峰時段少一個瓶頸。澄清抹茶的做法也提供一個思路：原料品質不穩時，用配方把結果拉回一致。",
-   "action": "記一週冰飲占總杯數的比例，看看尖峰時段哪一杯最拖慢出餐。",
-   "detail": [
-    "冰飲比例｜全部門市約 90%",
-    "萃取時間｜ColdPerk 約 20 分鐘",
-    "最暢銷｜澄清煙燻海鹽拿鐵",
-    "飲品卡｜取代口頭長篇介紹，也成了客人的紀念品"
-   ],
-   "note": "這是專訪，設備品牌和效果是業者自述，沒有第三方數據。",
-   "link": "https://freshcup.com/no-espresso-machine-no-problem-inside-yardsticks-iced-coffee-revolution/",
-   "pub": "2026-12-03"
-  },
-  {
-   "id": "freshcup-barista-creator-program",
-   "sec": "food",
-   "title": "咖啡館經營專欄：與其請網紅，不如讓想拍片的咖啡師當創作者，按觀看數付費",
-   "orig": "Starting a Creator Marketing Program? Start With Your Baristas",
-   "date": "2026/12/02",
-   "media": "Fresh Cup",
-   "author": "Garrett Oden",
-   "tier": "T2",
-   "read": 6,
-   "summary": [
-    "Fresh Cup 發行人 Garrett Oden 在每週經營專欄寫道：大家追蹤的是人，不是品牌。老闆親自拍片很有效，但老闆時間有限；員工也能做輕鬆、真實的內容，這叫「員工倡議」，在咖啡業還很少見。他舉的例子是 Kat Melheim 在 Black & White Coffee Roasters 當烘豆師時經營 RoasterKat 帳號，替烘豆廠帶來數百萬觀看；Morgan Eckroth 也常在影片裡用雇主 Onyx Coffee Lab 的豆子。他引述一項分析超過 50 萬則員工 LinkedIn 貼文的研究：用員工自己語氣寫的貼文，互動是公司統一內容的 9 倍。",
-    {
-     "list": [
-      "老闆先做：老闆還沒開始發，員工不會自在上鏡",
-      "自願參加、規則講清楚：例如每月發 2 次、至少露出店一次、說明自己在這裡工作、發文前給店家看",
-      "按觀看付費：用每千次觀看（CPM）計酬，餐飲業廣告 CPM 約 4–20 美元",
-      "從低開始、設上限：200 萬觀看 × 5 美元 CPM 就是 1 萬美元，要設每月上限",
-      "先定隱私規則：不想露臉、不想公開班表的人要被保護"
-     ]
-    }
-   ],
-   "why": "幻猻家如果想在社群多一點「人的聲音」，這篇給了一個不強迫的做法：只找自己想拍的夥伴，規則先講好、隱私先保護。對吧台夥伴來說，把每天的拉花、沖煮、試新豆拍成短片，本身就是很好的分享內容。",
-   "detail": [
-    "9 倍｜員工自己語氣的貼文互動（LinkedIn 研究）",
-    "CPM 行情｜餐飲業約 4–20 美元",
-    "關鍵｜自願、揭露雇傭關係、保護不想上鏡的人"
-   ],
-   "note": "作者觀點專欄；9 倍數據只來自 LinkedIn。",
-   "link": "https://freshcup.com/starting-a-creator-marketing-program-start-with-your-baristas/",
-   "pub": "2026-12-03"
-  },
-  {
-   "id": "kaladi-brothers-anchorage-roastery-2026",
-   "sec": "food",
-   "title": "阿拉斯加 Kaladi Brothers 新烘豆廠開幕：坪數翻倍，把烘豆從幕後搬到客人面前",
-   "orig": "Kaladi Brothers Opens Bigger Roastery and Tasting Bar in Anchorage",
-   "date": "2026/12/02",
-   "media": "Daily Coffee News",
-   "author": "Howard Bryman",
-   "tier": "T2",
-   "read": 4,
-   "summary": [
-    "阿拉斯加安克拉治的 Kaladi Brothers Coffee 11 月中開了新烘豆廠和品飲吧。新廠 12,000 平方英尺，約是舊廠兩倍，用兩台 70 公斤 Loring S70 Peregrine 烘豆機，也換了新的配豆、混合和包裝系統。它在阿拉斯加另有 13 家門市。",
-    "總裁 Michele Parkhurst 說，烘豆一直在幕後，這次設計的核心是「怎麼把烘豆體驗分享給社區」。空間用拋光水泥地、松木牆板、大窗採光，掛上 1986 年第一家店的原始招牌；二樓用回收貨櫃做通道，比喻咖啡從熱帶到阿拉斯加的路程。32 英尺長的吧台用石英石面，配 La Marzocco 義式機和 Mazzer 磨豆機（兩個都是 Kaladi 在阿拉斯加代理的品牌），杯測用 Mahlkönig EK43。",
-    "這裡之後會是批發客戶杯測、公開導覽和感官體驗活動的據點。公司起源是 1984 年創辦人 Brad Bigelow 和父親做的濃縮咖啡推車。"
-   ],
-   "why": "把烘豆和杯測變成客人看得到的體驗，是讓客人理解「豆子從哪裡來、怎麼烘」最直接的方法。我們辦杯測或分享會時，也可以想想怎麼讓客人看見平常看不到的工作。",
-   "detail": [
-    "新廠面積｜12,000 平方英尺，約舊廠兩倍",
-    "烘豆機｜2 台 Loring S70 Peregrine（70 公斤）",
-    "門市｜阿拉斯加另有 13 家",
-    "歷史｜1984 年從推車起家，1986 年開第一家店"
-   ],
-   "link": "https://dailycoffeenews.com/2026/12/02/kaladi-brothers-opens-bigger-roastery-and-tasting-bar-in-anchorage/",
-   "pub": "2026-12-03"
-  },
-  {
-   "id": "chiu-tsai-hsing-hong-gah-museum-dies-86",
-   "sec": "design",
-   "title": "鳳甲美術館創辦人邱再興辭世，享壽 86 歲：免費開放 20 多年，推動錄像與科技藝術",
-   "orig": "",
-   "date": "2026/12/02",
-   "media": "中央社",
-   "author": "王寶兒",
-   "tier": "T2",
-   "read": 3,
-   "summary": [
-    "鳳甲美術館 12 月 2 日證實，創辦人邱再興辭世，享壽 86 歲。他 1940 年出生，年少賣過枝仔冰、水果、當過碼頭搬運工，1963 年台大電機系畢業；1969 年創立環宇電子，是台灣第一家微電子公司，被視為台灣開發整流器、積體電路的先驅。",
-    "藝術方面，他和小學同學、音樂家馬水龍合作，在邱再興文教基金會下創立「春秋樂集」，為國內作曲家提供舞台，1998 年獲首屆文馨獎；隔年（1999 年）在北投成立鳳甲美術館，從社區關係切入，所有訪客不收門票，經營全靠基金會贊助。",
-    "美術館在臉書說，20 多年來持續支持藝術家創作，推動國際交流、科技藝術與錄像藝術，並保存研究傳統刺繡工藝。他在自傳《捨得》裡說：「藝術要走入人群、走入社會，才會是活的。」"
-   ],
-   "why": "鳳甲是台灣錄像藝術的重要據點，免費入館又在北投，是很好親近當代藝術的地方。一位科技業創辦人用 20 多年支持冷門的當代藝術，也提醒我們：社區裡一間持續免費開放的空間，影響力可以很長遠。想紀念他，最好的方式就是去看一檔鳳甲的展。",
-   "detail": [
-    "成立｜1999 年，北投",
-    "入館｜免費，經費來自基金會",
-    "重點｜錄像、科技藝術、傳統刺繡",
-    "音樂｜與馬水龍創立「春秋樂集」"
-   ],
-   "link": "https://www.cna.com.tw/news/acul/202612020303.aspx",
-   "pub": "2026-12-03"
-  },
-  {
-   "id": "artgraft-suki-os-clinical-ai-brand",
-   "sec": "design",
-   "title": "品牌案例：倫敦 Art&Graft 替醫療 AI 做上市，策略是「說少一點」，用醫學史影像拉近距離",
-   "orig": "How Art&Graft made clinical AI feel human",
-   "date": "2026/12/02",
-   "media": "Creative Boom",
-   "author": "",
-   "tier": "T2",
-   "read": 6,
-   "summary": [
-    "加州公司 Suki 2017 年以「醫療版 Siri」起家，今年推出 Suki OS，用 AI 協助醫護寫看診紀錄、整理病歷和處理行政。在一片吵雜的 AI 市場裡，品牌任務是「靠少說來脫穎而出」，交給以動態影像聞名的倫敦工作室 Art&Graft（2010 年成立，客戶有 Apple、Google DeepMind、Meta、Virgin）。這次他們不只做動畫，從策略、文案一路做到 90 秒上市影片和活動設計工具包。",
-    {
-     "list": [
-      "先做探索：研究競品，訪談 Suki 的品牌、產品、臨床團隊，找出三方都認同的定位",
-      "平台概念「Here to Health」：用「在這裡」表達隨時在場；「Here」也是醫學語言——「是這裡痛嗎？這裡？還是這裡？」",
-      "不說空話：產品畫面在影片裡占很大比例，因為 AI 能力越強，要求使用者的信任越多",
-      "視覺：混合歷史醫學圖像和當代攝影，連結醫學的古老使命和新科技",
-      "沿用既有識別：Suki 原本的品牌識別保留，在上面延伸"
-     ]
-    }
-   ],
-   "why": "這是很典型的「品牌不是改 logo」案例：真正的工作在找一個能讓不同部門都說得出口的一句話。做品牌和網站的人可以參考「一個字兼具多層意思」的文案手法；回到咖啡館，介紹豆子時也是一樣，與其堆形容詞，不如把實際的產地、處理和風味秀出來。",
-   "detail": [
-    "工作室｜Art&Graft，倫敦，2010 年成立",
-    "交付｜策略、文案、90 秒影片、活動工具包",
-    "平台｜Here to Health",
-    "原則｜少承諾、多展示產品"
-   ],
-   "link": "https://www.creativeboom.com/news/how-artgraft-made-clinical-ai-feel-human/",
-   "pub": "2026-12-03"
-  },
-  {
-   "id": "kristin-field-81-garden-pigments",
-   "sec": "design",
-   "title": "一個夏天在自家花園種出 81 種顏料：芝加哥藝術家 Kristin Field 用 77 種植物做水彩",
-   "orig": "Meet the Artist Who Spent One Summer Growing 81 Natural Pigments in Her Chicago Garden",
-   "date": "2026/12/02",
-   "media": "Colossal",
-   "author": "",
-   "tier": "T2",
-   "read": 4,
-   "summary": [
-    "編織與纖維藝術家 Kristin Field 從 2025 年 5 月到 10 月，在芝加哥自家花園種了 77 種植物——水仙、馬利筋、薄荷、龍艾、蒲公英、羅勒、向日葵等——收成後做出 81 種顏料。她仔細記錄每種植物何時發芽、開花、枯萎，以及採收的是葉、根、莖、果還是花。",
-    {
-     "list": [
-      "做法：植物萃取液加入金屬鹽或蘇打灰，讓色素沉澱成固體，再讓水分蒸發或用紙、布過濾",
-      "成品：乾燥後的粉末研磨調成水彩，做成一整盒 81 色水彩和色票",
-      "展示：把彩色粉末放進蜂巢的蠟格、裝進小陶器排在木板上，像一塊畫家調色盤",
-      "《slightly greener》：她為此學了做書和裝訂，把每種顏料、來源植物和製程做成完整圖錄"
-     ]
-    },
-    "因為是天然色素，很多顏色會隨時間褪去，她把這當成作品的一部分：「植物會保存記憶，能瞬間把你帶回過去。」她今年在人行道旁種了棉花，下一步是自己種出作為創作材料的纖維。"
-   ],
-   "why": "做插畫和平面的人，平常用的是軟體裡的色票；這個計畫把「顏色從哪裡來」整個攤開，色票本身就是作品。對店裡也有啟發：咖啡渣、茶葉、果皮其實都能萃色，可以做成店卡、包裝或季節活動的小手作，讓客人看見原料的另一種樣子。",
-   "action": "用沖煮後的咖啡渣泡水試染一張紙，看能做出幾種深淺的褐色。",
-   "detail": [
-    "期間｜2025 年 5–10 月",
-    "數量｜77 種植物、81 種顏料",
-    "固色｜金屬鹽或蘇打灰",
-    "特性｜天然色會褪色，作者視為作品的一部分"
-   ],
-   "link": "https://www.thisiscolossal.com/2026/12/kristin-field-garden-pigments/",
-   "pub": "2026-12-03"
-  },
-  {
-   "id": "pdg-equipment-longevity-pallo-sponsored",
-   "sec": "skip",
-   "title": "PDG：設備壽命是長期投資，清潔例行公事要簡單（Pallo 贊助內容）",
-   "orig": "Why equipment longevity is a long-term investment for coffee shops",
-   "date": "2026/12/02",
-   "media": "Perfect Daily Grind",
-   "author": "",
-   "tier": "T3",
-   "read": 9,
-   "summary": "文章談義式機、磨豆機提早故障的隱藏成本（尖峰停機、少賣、客人流失），主張保養要排進營運計畫，礦物質、咖啡油和乾掉的牛奶是主要元凶。文中直接介紹清潔刷品牌 Pallo 的產品和訓練。",
-   "why": "觀念沒錯，但屬於品牌合作內容，沒有新數據，所以只放路過。",
-   "detail": [
-    "性質｜品牌合作內容"
-   ],
-   "link": "https://perfectdailygrind.com/2026/12/coffee-equipment-longevity-investment/",
-   "pub": "2026-12-03"
-  },
-  {
-   "id": "la-marzocco-future-baristas-toy",
-   "sec": "skip",
-   "title": "La Marzocco 出兒童玩具義式機：仿 Linea Mini 的木製 12 件組 125 美元",
-   "orig": "La Marzocco Made A Toy Espresso Machine For The Future Baristas",
-   "date": "2026/12/02",
-   "media": "Sprudge（La Marzocco 贊助專案）",
-   "author": "",
-   "tier": "T3",
-   "read": 3,
-   "summary": "La Marzocco 推「Future Baristas」系列：和 Artpresso Design 合作、外型像 Linea Mini 的木製玩具義式機（12 件組，含把手、填壓器、杯子、拉花鋼杯），另有繪本《The Little Barista》、獅子玩偶和杯組，價格從繪本 45 美元到玩具機 125 美元。",
-   "why": "很可愛，但是品牌贊助的節日商品稿，跟工作無關。",
-   "detail": [
-    "性質｜La Marzocco 贊助專案"
-   ],
-   "link": "https://sprudge.com/la-marzocco-made-a-toy-espresso-machine-for-the-future-baristas-1711364.html",
-   "pub": "2026-12-03"
   }
  ],
  "qa": [
